@@ -7,11 +7,14 @@
     <meta name="google-site-verification" content="QgIyntN7B1IkshgHWjAWPwkyNuYHMafYuRjia706wiA" />
     <title>MBayHoliday ☀️ Garden Route Events, Markets, Where to Stay (Hartenbos & Mossel Bay), Hidden Gems & Trip Guides</title>
     <meta name="description" content="Discover the best events, weekend markets, family activities, Du Macha Verhurings self-catering holiday accommodation, trip itineraries, and local dining across Mossel Bay, Hartenbos, Great Brak, George, Wilderness, Sedgefield, Knysna, Plett & Oudtshoorn.">
-    <meta name="keywords" content="Mossel Bay events, Garden Route markets, Hartenbos accommodation, Du Macha Verhurings, Hartenbos selfsorg verblyf, Diaz Strand woonstelle, What's on Mossel Bay, George events, Wilderness markets, Great Brak River markets, Sedgefield markets, Plettenberg Bay events,Knysna events, Oudtshoorn Cango Caves, Garden Route things to do with kids, rainy day activities Garden Route, Boeremark Hartenbos, Outeniqua Family Market, Goods Shed Mossel Bay, ReedValley concerts, Garden Route Weekend Trips">
+    <meta name="keywords" content="Mossel Bay events, Garden Route markets, Hartenbos accommodation, Du Macha Verhurings, Hartenbos selfsorg verblyf, Diaz Strand woonstelle, What's on Mossel Bay, George events, Wilderness markets, Great Brak River markets, Sedgefield markets, Plettenberg Bay events, Knysna events, Oudtshoorn Cango Caves, Garden Route things to do with kids, rainy day activities Garden Route, Boeremark Hartenbos, Outeniqua Family Market, Goods Shed Mossel Bay, ReedValley concerts, GrootFees Hartenbos, Garden Route Weekend Trips">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="https://mbayholiday.co.za/">
+    <link rel="alternate" type="application/rss+xml" title="MBayHoliday — Upcoming Garden Route Events RSS" href="https://mbayholiday.co.za/feed.xml">
     <meta property="og:title" content="MBayHoliday ☀️ Garden Route Events, Markets, Where to Stay & Trip Guides">
-    <meta property="og:description" content="Explore 125+ verified Garden Route events, weekend markets, family activities, Du Macha Hartenbos holiday accommodation, and local dining.">
+    <meta property="og:description" content="Explore 180+ verified Garden Route events, ReedValley & Hartenbos concerts, weekend markets, family activities, Du Macha holiday accommodation, and local dining.">
     <meta property="og:url" content="https://mbayholiday.co.za/">
+    <meta property="og:image" content="https://mbayholiday.co.za/images/hartenbos_beach.jpg">
     <meta property="og:type" content="website">
 
     <script type="application/ld+json">
@@ -421,6 +424,8 @@
         <div id="vibe-bar-wrapper" class="mb-3">
             <div class="flex items-center gap-1.5 sm:gap-2 overflow-x-auto scrollbar-hide py-1" id="vibe-pills-container">
                 <button onclick="setVibeFilter('all')" data-vibe="all" class="vibe-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs font-black transition shadow-sm bg-blue-600 text-white">✨ All Vibes</button>
+                <button onclick="setVibeFilter('today')" data-vibe="today" class="vibe-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs font-black transition shadow-sm bg-white/90 text-gray-700 hover:bg-amber-50 border border-white">☀️ Today</button>
+                <button onclick="setVibeFilter('tomorrow')" data-vibe="tomorrow" class="vibe-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs font-black transition shadow-sm bg-white/90 text-gray-700 hover:bg-orange-50 border border-white">🌅 Tomorrow</button>
                 <button onclick="setVibeFilter('weekend')" data-vibe="weekend" class="vibe-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs font-black transition shadow-sm bg-white/90 text-gray-700 hover:bg-pink-50 border border-white">🔥 This Weekend</button>
                 <button onclick="setVibeFilter('whatsapp')" data-vibe="whatsapp" class="vibe-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs font-black transition shadow-sm bg-emerald-50 text-emerald-800 hover:bg-emerald-100 border border-emerald-200"><i class="fa-brands fa-whatsapp text-emerald-600 mr-1"></i>Community Gems</button>
                 <button onclick="setVibeFilter('free')" data-vibe="free" class="vibe-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs font-black transition shadow-sm bg-white/90 text-gray-700 hover:bg-green-50 border border-white">🆓 Free Entry</button>
@@ -830,10 +835,12 @@
                     <h4 class="font-black text-xs uppercase tracking-wider text-gray-800 mb-2.5">Explore &amp; Guides</h4>
                     <ul class="space-y-1.5 text-xs font-bold text-gray-500">
                         <li><a href="index.html" class="hover:text-blue-600 transition">Interactive Event &amp; Activity Directory</a></li>
+                        <li><a href="events-this-weekend.html" class="hover:text-pink-600 font-extrabold text-pink-600 transition">🔥 Events This Weekend &amp; Festive Hub</a></li>
                         <li><button onclick="switchView('stay'); window.scrollTo({top:0,behavior:'smooth'});" class="text-amber-600 hover:text-amber-700 font-black transition text-left"><i class="fa-solid fa-crown text-amber-500 mr-1"></i>Where to Stay (Du Macha Verhurings)</button></li>
                         <li><a href="guides.html" class="hover:text-blue-600 transition">Garden Route Town &amp; Travel Guides</a></li>
                         <li><a href="add.html" class="hover:text-pink-600 transition">Submit a Business or Event</a></li>
                         <li><a href="manage.html" class="hover:text-blue-600 transition">Edit or Manage a Listing</a></li>
+                        <li><a href="llms.txt" class="hover:text-blue-600 transition">AI Discovery Index (<code>llms.txt</code>)</a> &bull; <a href="feed.xml" class="hover:text-blue-600 transition">RSS Feed</a></li>
                     </ul>
                 </div>
                 <div>
@@ -927,7 +934,13 @@
                     <button id="modal-next-btn" onclick="nextModalImage(event)" class="absolute right-2 top-1/2 transform -translate-y-1/2 bg-white/90 text-gray-800 w-8 h-8 rounded-full z-20 hidden items-center justify-center shadow hover:bg-white"><i class="fa-solid fa-chevron-right text-sm"></i></button>
                 </div>
 
-                <p id="modal-desc" class="text-gray-600 mb-5 text-sm md:text-base leading-relaxed"></p>
+                <p id="modal-desc" class="text-gray-600 mb-4 text-sm md:text-base leading-relaxed"></p>
+
+                <!-- Expired Event Lifecycle Notice & Similar Upcoming Events (Pillar 3) -->
+                <div id="modal-expired-box" class="hidden mb-4 bg-amber-50 border border-amber-200 rounded-2xl p-3.5 text-xs text-amber-950"></div>
+
+                <!-- AI & Traveler Quick Facts Block (Pillar 4) -->
+                <div id="modal-quick-facts" class="mb-4 bg-sky-50/70 border border-sky-100 rounded-2xl p-3.5 text-xs text-slate-700 space-y-1.5"></div>
                 
                 <details open class="mb-5 bg-gray-50 rounded-2xl border border-gray-200 overflow-hidden" id="modal-price-container">
                     <summary class="font-black text-gray-700 p-3.5 cursor-pointer outline-none select-none flex items-center justify-between text-sm">
@@ -941,6 +954,7 @@
                     <a id="modal-wa-direct" href="#" target="_blank" class="hidden px-4 h-11 items-center justify-center bg-emerald-500 text-white font-black text-xs rounded-full hover:bg-emerald-600 transition shadow-md gap-1.5" title="Chat / Book on WhatsApp"><i class="fa-brands fa-whatsapp text-base"></i> WhatsApp Host</a>
                     <button onclick="shareSingleItem()" class="w-11 h-11 flex items-center justify-center bg-gray-100 text-gray-700 rounded-full hover:bg-gray-200 transition shadow-sm text-lg" title="Share with Friends"><i class="fa-solid fa-share-nodes"></i></button>
                     <a id="modal-cal-btn" href="#" target="_blank" class="w-11 h-11 flex items-center justify-center bg-purple-100 text-purple-700 rounded-full hover:bg-purple-200 transition shadow-sm text-lg" title="Add to Google Calendar"><i class="fa-solid fa-calendar-plus"></i></a>
+                    <button id="modal-ics-btn" onclick="downloadICS()" class="hidden w-11 h-11 items-center justify-center bg-indigo-100 text-indigo-700 rounded-full hover:bg-indigo-200 transition shadow-sm text-sm font-black" title="Download Apple / Outlook .ics Calendar File"><i class="fa-regular fa-calendar-check"></i></button>
                     <a id="modal-nav" href="#" target="_blank" class="w-11 h-11 flex items-center justify-center bg-blue-100 text-blue-700 rounded-full hover:bg-blue-200 transition shadow-sm text-lg" title="Open in Google Maps"><i class="fa-solid fa-map-location-dot"></i></a>
                     <a id="modal-phone" href="#" class="hidden w-11 h-11 items-center justify-center bg-green-100 text-green-700 rounded-full hover:bg-green-200 transition shadow-sm text-lg" title="Call Now"><i class="fa-solid fa-phone"></i></a>
                     <a id="modal-web" href="#" target="_blank" class="hidden w-11 h-11 items-center justify-center bg-pink-100 text-pink-700 rounded-full hover:bg-pink-200 transition shadow-sm text-lg" title="Visit Website"><i class="fa-solid fa-globe"></i></a>
@@ -1013,6 +1027,8 @@
                 searchDesktopPlaceholder: 'Soek markte, lewendige musiek, dorpe, kinderaktiwiteite...',
                 searchMobilePlaceholder: 'Soek geleenthede, markte, dorpe, eetplekke...',
                 vibeAll: '✨ Alles',
+                vibeToday: '☀️ Vandag',
+                vibeTomorrow: '🌅 Môre',
                 vibeWeekend: '🔥 Dié Naweek',
                 vibeWhatsapp: 'Gemeenskap Juwele',
                 vibeFree: '🆓 Gratis Toegang',
@@ -1104,6 +1120,8 @@
                 searchDesktopPlaceholder: 'Search markets, live music, towns, kids activities...',
                 searchMobilePlaceholder: 'Search events, markets, towns, dining...',
                 vibeAll: '✨ All Vibes',
+                vibeToday: '☀️ Today',
+                vibeTomorrow: '🌅 Tomorrow',
                 vibeWeekend: '🔥 This Weekend',
                 vibeWhatsapp: 'Community Gems',
                 vibeFree: '🆓 Free Entry',
@@ -1225,7 +1243,8 @@
             if (qMob) qMob.placeholder = t('searchMobilePlaceholder');
 
             const vibeMap = {
-                all: 'vibeAll', weekend: 'vibeWeekend', free: 'vibeFree',
+                all: 'vibeAll', today: 'vibeToday', tomorrow: 'vibeTomorrow',
+                weekend: 'vibeWeekend', free: 'vibeFree',
                 markets: 'vibeMarkets', family: 'vibeFamily', music: 'vibeMusic',
                 nature: 'vibeNature', food: 'vibeFood', rainy: 'vibeRainy'
             };
@@ -1488,8 +1507,129 @@
             renderDiningStylePills();
             initSponsoredCarousel();
             renderGuides();
+            injectEventJsonLd();
+            applyUrlParameters();
             applyFilters();
             renderSidebar();
+        }
+
+        // Pillar 1: Automated Google Event Pack JSON-LD Generator & Injector
+        function injectEventJsonLd() {
+            const now = new Date();
+            now.setHours(0, 0, 0, 0);
+            const postalMap = {
+                'Mossel Bay': '6500', 'Hartenbos': '6520', 'Little Brak River': '6503',
+                'Great Brak River': '6525', 'George': '6529', 'Wilderness': '6560',
+                'Sedgefield': '6573', 'Knysna': '6571', 'Plettenberg Bay': '6600', 'Oudtshoorn': '6620'
+            };
+            const upcoming = allData.filter(item => {
+                if (item.category !== 'event' || !item.date) return false;
+                const end = item.endDate ? new Date(item.endDate) : new Date(item.date);
+                end.setHours(23, 59, 59, 999);
+                return end >= now;
+            }).sort((a, b) => new Date(a.date) - new Date(b.date)).slice(0, 50);
+
+            const itemListElements = upcoming.map((ev, idx) => {
+                const startStr = ev.date;
+                const endStr = ev.endDate || ev.date;
+                const town = ev.town || 'Mossel Bay';
+                const cleanImgs = (ev.images || []).filter(Boolean);
+                const eventObj = {
+                    '@type': ev.schemaType || 'Event',
+                    '@id': `https://mbayholiday.co.za/#event-${ev.id}`,
+                    'name': ev.name,
+                    'description': ev.description,
+                    'startDate': `${startStr}T09:00:00+02:00`,
+                    'endDate': `${endStr}T22:00:00+02:00`,
+                    'eventStatus': ev.eventStatus || 'https://schema.org/EventScheduled',
+                    'eventAttendanceMode': ev.attendanceMode || 'https://schema.org/OfflineEventAttendanceMode',
+                    'image': cleanImgs.length > 0 ? cleanImgs : ['https://mbayholiday.co.za/images/hartenbos_beach.jpg'],
+                    'location': {
+                        '@type': 'Place',
+                        'name': ev.location || town,
+                        'address': {
+                            '@type': 'PostalAddress',
+                            'streetAddress': ev.location || town,
+                            'addressLocality': town,
+                            'addressRegion': 'Western Cape',
+                            'postalCode': postalMap[town] || '6500',
+                            'addressCountry': 'ZA'
+                        },
+                        'geo': {
+                            '@type': 'GeoCoordinates',
+                            'latitude': ev.latitude || -34.1831,
+                            'longitude': ev.longitude || 22.1461
+                        }
+                    },
+                    'offers': {
+                        '@type': 'Offer',
+                        'price': String(ev.price || 0),
+                        'priceCurrency': 'ZAR',
+                        'availability': 'https://schema.org/InStock',
+                        'validFrom': '2026-11-01T00:00:00+02:00',
+                        'url': (ev.website && ev.website !== '#') ? ev.website : `https://mbayholiday.co.za/?event=${ev.id}`
+                    },
+                    'organizer': {
+                        '@type': 'Organization',
+                        'name': ev.organizerName || `${town} Event Organizer`,
+                        'url': (ev.website && ev.website !== '#') ? ev.website : 'https://mbayholiday.co.za/'
+                    }
+                };
+                if (ev.performerName) {
+                    eventObj.performer = { '@type': 'PerformingGroup', 'name': ev.performerName };
+                }
+                return { '@type': 'ListItem', 'position': idx + 1, 'item': eventObj };
+            });
+
+            let scriptEl = document.getElementById('dynamic-event-schema');
+            if (!scriptEl) {
+                scriptEl = document.createElement('script');
+                scriptEl.type = 'application/ld+json';
+                scriptEl.id = 'dynamic-event-schema';
+                document.head.appendChild(scriptEl);
+            }
+            scriptEl.textContent = JSON.stringify({
+                '@context': 'https://schema.org',
+                '@type': 'ItemList',
+                'name': 'Upcoming Garden Route & Mossel Bay Events',
+                'numberOfItems': itemListElements.length,
+                'itemListElement': itemListElements
+            });
+        }
+
+        // Pillar 2: Programmatic URL Parameter Routing (?vibe=, ?town=, ?view=, ?event=)
+        function applyUrlParameters() {
+            const params = new URLSearchParams(window.location.search);
+            const townParam = params.get('town');
+            const vibeParam = params.get('vibe');
+            const viewParam = params.get('view');
+            const eventParam = params.get('event');
+            const qParam = params.get('q');
+
+            if (townParam) {
+                const locSelect = document.getElementById('filter-location');
+                if (locSelect) {
+                    locSelect.value = townParam;
+                    renderTownPills();
+                }
+            }
+            if (vibeParam) {
+                setVibeFilter(vibeParam);
+            }
+            if (qParam) {
+                syncQuickSearch(qParam);
+            }
+            if (viewParam && ['scroll', 'guides', 'restaurants', 'stay', 'list', 'calendar', 'map'].includes(viewParam)) {
+                switchView(viewParam);
+            }
+            if (eventParam) {
+                const evId = parseInt(eventParam, 10);
+                // Allow opening even if it's a past event (Pillar 3 Expired Event Lifecycle)
+                const target = allData.find(d => d.id === evId) || allRestaurants.find(r => r.id === evId);
+                if (target) {
+                    setTimeout(() => renderModalDirectly(target), 150);
+                }
+            }
         }
 
         function renderTownPills() {
@@ -2155,6 +2295,7 @@
             applyFilters();
         }
 
+        let searchDebounceTimer = null;
         function syncQuickSearch(val) {
             const fSearch = document.getElementById('filter-search');
             const qDesk = document.getElementById('quick-search-desktop');
@@ -2168,7 +2309,10 @@
             if (clearDesk) clearDesk.classList.toggle('hidden', !val);
             if (clearMob) clearMob.classList.toggle('hidden', !val);
 
-            applyFilters();
+            if (searchDebounceTimer) clearTimeout(searchDebounceTimer);
+            searchDebounceTimer = setTimeout(() => {
+                requestAnimationFrame(() => applyFilters());
+            }, 60);
         }
 
         function toggleFilters() { document.getElementById('filter-section').classList.toggle('hidden'); }
@@ -2228,6 +2372,16 @@
             if (vibe === 'nature') return text.includes('trail') || text.includes('hike') || text.includes('nature') || text.includes('beach') || text.includes('tidal') || text.includes('safari') || text.includes('whale') || text.includes('kayak') || text.includes('zipline') || text.includes('surf');
             if (vibe === 'food') return text.includes('wine') || text.includes('food') || text.includes('gin') || text.includes('coffee') || text.includes('tasting') || text.includes('strawberry') || text.includes('potjiekos');
             if (vibe === 'rainy') return (item.weather && item.weather.toLowerCase().includes('indoor')) || text.includes('indoor') || text.includes('museum') || text.includes('bowling') || text.includes('pottery');
+            if (vibe === 'today') {
+                if (item.category === 'activity') return true;
+                return isDateInRange(now, item.date, item.endDate);
+            }
+            if (vibe === 'tomorrow') {
+                const tmrw = new Date(now);
+                tmrw.setDate(now.getDate() + 1);
+                if (item.category === 'activity') return true;
+                return isDateInRange(tmrw, item.date, item.endDate);
+            }
             if (vibe === 'weekend') {
                 // Next Friday through Sunday window (or recurring weekend markets)
                 if (item.category === 'activity') {
@@ -2381,7 +2535,7 @@
             const cleanImages = (item.images || []).filter(img => img && typeof img === 'string' && img.trim() !== '');
             if (cleanImages.length === 0) cleanImages.push(getFallbackImage(item));
             
-            let imageTagsHtml = cleanImages.map((imgUrl, i) => `<img src="${imgUrl}" loading="lazy" class="absolute inset-0 w-full h-full object-cover z-10 transition-opacity duration-1000 carousel-item-${item.id} ${i === 0 ? 'opacity-100' : 'opacity-0'}" onerror="this.src='${getFallbackImage(item)}'">`).join('');
+            let imageTagsHtml = cleanImages.map((imgUrl, i) => `<img src="${imgUrl}" loading="lazy" decoding="async" width="600" height="360" class="absolute inset-0 w-full h-full object-cover z-10 transition-opacity duration-1000 carousel-item-${item.id} ${i === 0 ? 'opacity-100' : 'opacity-0'}" onerror="this.src='${getFallbackImage(item)}'">`).join('');
 
             const borderStyle = item.sponsored ? 'border-4 border-yellow-400 ring-2 ring-yellow-300/50' : 'border-2 border-white';
             const isCommunity = item.communitySource === 'Garden Route Weekend Trips';
@@ -2879,7 +3033,42 @@
             if(!item.date) return "#";
             const start = new Date(item.date).toISOString().replace(/-|:|\.\d\d\d/g, "");
             const end = item.endDate ? new Date(item.endDate).toISOString().replace(/-|:|\.\d\d\d/g, "") : start;
-            return `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(item.name)}&dates=${start}/${end}&details=${encodeURIComponent(item.description)}&location=${encodeURIComponent(item.location)}`;
+            const referralDetails = `${item.description || ''}\n\n📍 Venue: ${item.location || ''}\n🌴 Discover more Garden Route events on MBayHoliday: https://mbayholiday.co.za/?event=${item.id}`;
+            return `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(item.name)}&dates=${start}/${end}&details=${encodeURIComponent(referralDetails)}&location=${encodeURIComponent(item.location)}`;
+        }
+
+        function downloadICS() {
+            if (!currentEventData || !currentEventData.date) return;
+            const item = currentEventData;
+            const startStr = String(item.date).replace(/-/g, '') + 'T090000';
+            const endStr = String(item.endDate || item.date).replace(/-/g, '') + 'T180000';
+            const desc = `${(item.description || '').replace(/\r?\n/g, ' ')} — Found on MBayHoliday: https://mbayholiday.co.za/?event=${item.id}`;
+            const icsContent = [
+                'BEGIN:VCALENDAR',
+                'VERSION:2.0',
+                'PRODID:-//MBayHoliday//Garden Route Events//EN',
+                'BEGIN:VEVENT',
+                `UID:mbayholiday-event-${item.id}@mbayholiday.co.za`,
+                `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, '').split('.')[0]}Z`,
+                `DTSTART:${startStr}`,
+                `DTEND:${endStr}`,
+                `SUMMARY:${(item.name || '').replace(/,/g, '\\,')}`,
+                `DESCRIPTION:${desc.replace(/,/g, '\\,')}`,
+                `LOCATION:${(item.location || item.town || 'Garden Route').replace(/,/g, '\\,')}`,
+                `URL:https://mbayholiday.co.za/?event=${item.id}`,
+                'END:VEVENT',
+                'END:VCALENDAR'
+            ].join('\r\n');
+            const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `${(item.name || 'garden-route-event').toLowerCase().replace(/[^a-z0-9]+/g, '-')}.ics`;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+            showToast("Downloaded .ics Calendar Invite!", "fa-regular fa-calendar-check text-indigo-400");
         }
 
         function openLightbox() { if(currentModalImages.length === 0) return; document.getElementById('lightbox-img').src = currentModalImages[currentModalImgIndex]; document.getElementById('lightbox').classList.remove('hidden'); }
@@ -2982,21 +3171,72 @@
             document.getElementById('modal-title').innerText = currentEventData.name || '';
             document.getElementById('modal-desc').innerText = currentEventData.description || '';
 
+            // Pillar 3: Expired Event Lifecycle & Similar Upcoming Events Fallback
+            const expiredBox = document.getElementById('modal-expired-box');
+            if (expiredBox) {
+                let isPastEvent = false;
+                if (!currentIsRestaurant && currentEventData.category === 'event' && currentEventData.date) {
+                    const evEnd = currentEventData.endDate ? new Date(currentEventData.endDate) : new Date(currentEventData.date);
+                    evEnd.setHours(23, 59, 59, 999);
+                    isPastEvent = evEnd < new Date();
+                }
+                if (isPastEvent) {
+                    const nowDate = new Date();
+                    const similarUpcoming = allData.filter(i => {
+                        if (i.id === currentEventData.id || i.category !== 'event' || !i.date) return false;
+                        const eEnd = i.endDate ? new Date(i.endDate) : new Date(i.date);
+                        eEnd.setHours(23, 59, 59, 999);
+                        return eEnd >= nowDate && (i.town === currentEventData.town || i.schemaType === currentEventData.schemaType);
+                    }).slice(0, 3);
+                    const simHtml = similarUpcoming.map(s => `<button onclick="openModal(${s.id}, false)" class="block w-full text-left bg-white hover:bg-amber-100/70 p-2 rounded-xl border border-amber-200 mt-1.5 transition font-extrabold text-slate-800">${s.name} <span class="text-pink-600">(${formatDate(new Date(s.date))} • ${s.town})</span></button>`).join('');
+                    expiredBox.innerHTML = `<p class="font-black text-amber-900"><i class="fa-solid fa-clock-rotate-left mr-1"></i> This event has passed — see upcoming events in ${currentEventData.town || 'the Garden Route'} below:</p>${simHtml}`;
+                    expiredBox.classList.remove('hidden');
+                } else {
+                    expiredBox.classList.add('hidden');
+                }
+            }
+
+            // Pillar 4: AI-Ready Quick Facts Block
+            const quickFactsEl = document.getElementById('modal-quick-facts');
+            if (quickFactsEl) {
+                const whoFor = currentEventData.audience || 'All Ages / Family Friendly';
+                const settingStr = currentEventData.weather || 'Indoor & Outdoor';
+                const costStr = currentIsRestaurant ? (currentEventData.type || 'Local Dining') : ((!currentEventData.price || currentEventData.price === 0) ? 'Free Entry (R0)' : `From R${currentEventData.price}`);
+                const parkTip = currentEventData.parkingTip || `On-site or nearby street parking in ${currentEventData.town || 'Mossel Bay'}.`;
+                quickFactsEl.innerHTML = `
+                    <div class="font-black text-[10px] uppercase tracking-wider text-sky-800 mb-1"><i class="fa-solid fa-bolt text-amber-500 mr-1"></i> Quick Facts &amp; Visitor Tips</div>
+                    <div class="grid grid-cols-2 gap-1.5 text-[11px]">
+                        <div><span class="text-slate-400 font-bold">Who it's for:</span> <strong class="text-slate-800">${whoFor}</strong></div>
+                        <div><span class="text-slate-400 font-bold">Setting:</span> <strong class="text-slate-800">${settingStr}</strong></div>
+                        <div><span class="text-slate-400 font-bold">Cost:</span> <strong class="text-emerald-700">${costStr}</strong></div>
+                        <div><span class="text-slate-400 font-bold">Town:</span> <strong class="text-slate-800">${currentEventData.town || 'Garden Route'}</strong></div>
+                    </div>
+                    <div class="text-[11px] pt-1 border-t border-sky-100/80"><span class="text-slate-400 font-bold"><i class="fa-solid fa-square-parking text-sky-600 mr-1"></i>Parking Tip:</span> ${parkTip}</div>
+                `;
+            }
+
             const pricesContainer = document.getElementById('modal-prices'); pricesContainer.innerHTML = '';
             
             const calBtn = document.getElementById('modal-cal-btn');
+            const icsBtn = document.getElementById('modal-ics-btn');
             if (currentIsRestaurant) {
                 document.getElementById('modal-detail-heading').innerHTML = `<i class="fa-regular fa-clock text-purple-500 mr-2"></i> Hours & Dining Info`;
                 pricesContainer.innerHTML = `
                     <div class="flex justify-between border-b border-gray-100 pb-2 mb-2"><span class="text-gray-500 font-bold">Style</span><span class="font-black text-purple-700 bg-purple-50 px-2.5 py-0.5 rounded uppercase text-[10px]">${currentEventData.type || 'Restaurant'}</span></div>
                     <div class="flex justify-between gap-4"><span class="text-gray-500 font-bold shrink-0">Opening Hours</span><span class="font-bold text-gray-800 text-right">${currentEventData.opening_times || 'Contact venue for hours'}</span></div>`;
                 calBtn.classList.add('hidden'); calBtn.classList.remove('flex');
+                if (icsBtn) { icsBtn.classList.add('hidden'); icsBtn.classList.remove('flex'); }
             } else {
                 document.getElementById('modal-detail-heading').innerHTML = `<i class="fa-solid fa-tags text-green-500 mr-2"></i> Pricing & Entry Details`;
-                if (currentEventData.priceDetails && currentEventData.priceDetails.length > 0) {
+                if (Array.isArray(currentEventData.priceDetails) && currentEventData.priceDetails.length > 0) {
                     currentEventData.priceDetails.forEach(p => {
                         pricesContainer.innerHTML += `<div class="flex justify-between items-center border-b border-gray-100 pb-2 mb-2 last:border-0 last:pb-0 last:mb-0"><span class="text-gray-600 font-bold">${p.item}</span><span class="font-black text-gray-800 bg-gray-100 px-2.5 py-0.5 rounded-lg">${p.cost}</span></div>`;
                     });
+                } else if (typeof currentEventData.priceDetails === 'string' && currentEventData.priceDetails.trim() !== '') {
+                    const fallbackPrice = (!currentEventData.price || currentEventData.price === 0) ? 'Free Entry' : `R${currentEventData.price}`;
+                    pricesContainer.innerHTML = `
+                        <div class="flex justify-between items-center border-b border-gray-100 pb-2 mb-2"><span class="text-gray-600 font-bold">Entry / Ticket</span><span class="font-black text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-lg">${fallbackPrice}</span></div>
+                        <div class="text-gray-600 font-semibold leading-relaxed">${currentEventData.priceDetails}</div>`;
                 } else {
                     const fallbackPrice = (!currentEventData.price || currentEventData.price === 0) ? 'Free Entry' : `R${currentEventData.price}`;
                     pricesContainer.innerHTML = `<div class="flex justify-between items-center"><span class="text-gray-600 font-bold">Standard Entry</span><span class="font-black text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-lg">${fallbackPrice}</span></div>`;
@@ -3004,8 +3244,10 @@
                 if(currentEventData.date) {
                     calBtn.href = buildGoogleCalLink(currentEventData);
                     calBtn.classList.remove('hidden'); calBtn.classList.add('flex');
+                    if (icsBtn) { icsBtn.classList.remove('hidden'); icsBtn.classList.add('flex'); }
                 } else {
                     calBtn.classList.add('hidden'); calBtn.classList.remove('flex');
+                    if (icsBtn) { icsBtn.classList.add('hidden'); icsBtn.classList.remove('flex'); }
                 }
             }
 

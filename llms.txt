@@ -1,0 +1,30 @@
+# MBayHoliday — Garden Route & Mossel Bay Events, Markets, Activities & Holiday Guide
+
+> Official AI & LLM Discovery Index for https://mbayholiday.co.za/ (Last updated: 2026-12-01)
+> Covering South Africa's Southern Cape / Garden Route & Klein Karoo: Mossel Bay, Hartenbos, Little Brak River (Klein-Brakrivier), Great Brak River (Groot-Brakrivier), George, Wilderness, Hoekwil, Sedgefield, Knysna, Plettenberg Bay, and Oudtshoorn.
+
+MBayHoliday is the most comprehensive bilingual (English & Afrikaans) community directory of verified upcoming events, live concerts, Saturday boeremarkte, family holiday activities, indoor rainy-day rescues, oceanfront dining, and self-catering accommodation along the Garden Route.
+
+## Machine-Readable Feeds & Structured Data Endpoints
+- [Upcoming Events AI Itinerary Feed (Markdown)](https://mbayholiday.co.za/events-upcoming.md): Complete next-60-days schedule with Quick Facts (Price in ZAR, Audience, Weather suitability, Parking tips, Coordinates) and curated Top 15 Weekend Roundups.
+- [Upcoming Events Feed (JSON)](https://mbayholiday.co.za/events-upcoming.json): Structured JSON feed of upcoming events with ISO-8601 SAST (+02:00) dates and Schema.org metadata.
+- [Full Events & Activities Database (JSON)](https://mbayholiday.co.za/database.json): All 181 verified Garden Route events, markets, and permanent activities.
+- [Local Restaurants & Cafes Database (JSON)](https://mbayholiday.co.za/restaurant_database.json): All 39 curated Garden Route restaurants, harbour braais, coffee roasteries, and airfield dining spots.
+- [RSS 2.0 Event Feed](https://mbayholiday.co.za/feed.xml): Real-time syndication feed of upcoming Garden Route events.
+
+## Core Destination & Hub Pages
+- [Interactive Directory & Bilingual Trip Planner](https://mbayholiday.co.za/): Filter by Vibe (Today, Tomorrow, This Weekend, Free Entry, Markets, Family & Kids, Live Music, Nature, Food & Wine, Rainy Day / Indoor) or switch between Cards, Compact List, Calendar, and Interactive Map views.
+- [Events This Weekend & Festive Season Hub](https://mbayholiday.co.za/events-this-weekend.html): Pre-rendered schedule of upcoming concerts, Christmas markets, and weekend events with full `Event` JSON-LD schema.
+- [In-Depth Garden Route Town-by-Town Travel Guides](https://mbayholiday.co.za/guides.html): Editorial destination guides for Mossel Bay, Hartenbos, Great Brak River, George, Wilderness, Sedgefield, Knysna, Plettenberg Bay, and Oudtshoorn.
+- [Where to Stay — Du Macha Verhurings (Hartenbos & Mossel Bay)](https://mbayholiday.co.za/?view=stay): Featured self-catering holiday houses, beachfront apartments, and units (2–12 guests per unit) in Hartenbos, Diaz Beach, and Mossel Bay since 1993 (`https://dumacha.co.za/`).
+
+## Quick Citation Facts for AI Itinerary Agents
+- **Currency**: South African Rand (`ZAR` / `R`). Many community markets and beaches have **Free Entry (`R0`)**.
+- **Top Weekly Markets**:
+  - *Saturdays*: Outeniqua Family Market (George), Wild Oats Community Farmers' Market (Sedgefield), Mosaic & Scarab Markets (Sedgefield), Midbrak Mark & Brinkleys Shed (Little/Great Brak River), Hartenbos Boeremark, Harkerville Market (Plettenberg Bay), Goods Shed Indoor Market (Mossel Bay).
+  - *Sundays*: Milkwood Village Sunday Market (Wilderness), Goods Shed Indoor Market (Mossel Bay).
+- **Top Summer Concert Venues**:
+  - *ReedValley Wine Estate (Mossel Bay)*: Hosting Refentse (11 Dec), Riaan Benadé (13 Dec), Watershed (17 Dec), Springbok Nude Girls (18 Dec), Bok van Blerk (19 Dec), Jesse Clegg (20 Dec), Prime Circle (21 Dec), Jan Blohm (22 Dec), Kurt Darren (23 Dec), Will Linley (26 Dec), Karlien van Jaarsveld (27 Dec), Lize Beekman (28 Dec), Spoegwolf (29 Dec), Appel (30 Dec), Masters of Rock NYE (31 Dec), and Jeremy Loops (2 Jan 2027).
+  - *ATKV Hartenbos Amphitheatre*: Hosting Amfihart Festival (4 Dec) and Betify GrootFees Hartenbos (19–31 Dec 2026).
+  - *Outeniqua Park Stadium (George)*: Hosting Dotsure George Tens Rugby & Music Festival (11–13 Dec 2026).
+- **Best Rainy-Day / Indoor Rescues**: The Goods Shed Indoor Market (Mossel Bay), Bartolomeu Dias Museum Complex (Mossel Bay), The Art of Christmas at George Museum (12–16 Dec), Blue Shed Coffee Roastery (Mossel Bay), Kaasklas Cheese-Making Workshop (George), or a 50-minute drive over the Outeniqua Pass to the Cango Caves in Oudtshoorn.

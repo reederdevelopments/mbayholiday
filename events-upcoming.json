@@ -1,0 +1,3233 @@
+{
+  "generatedAt": "2026-12-01T08:30:00+02:00",
+  "publisher": "MBayHoliday (https://mbayholiday.co.za/)",
+  "region": "Garden Route & Klein Karoo, Western Cape, South Africa",
+  "count": 72,
+  "events": [
+    {
+      "@type": "Festival",
+      "@id": "https://mbayholiday.co.za/#event-138",
+      "name": "Hart van Harte Kersmark (Hartenbos Christmas Market)",
+      "description": "Traditional Hartenbos summer holiday Christmas market featuring over 100 stalls of home bakes, biltong, beachwear, leatherwork, and festive gifts.",
+      "startDate": "2026-11-27T09:00:00+02:00",
+      "endDate": "2027-01-02T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1512909006721-3d6018887383?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Hartenbos Central, Hartenbos",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Hartenbos Central, Hartenbos",
+          "addressLocality": "Hartenbos",
+          "addressRegion": "Western Cape",
+          "postalCode": "6520",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1235,
+          "longitude": 22.1088
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.visitmosselbay.co.za/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Hart van Harte Kersmark",
+        "url": "https://www.visitmosselbay.co.za/"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-9",
+      "name": "Matriekbaai 2026",
+      "description": "The ultimate matric holiday festival in the Southern Cape. Join thousands of matrics for beach parties, live DJs, and massive stage productions.",
+      "startDate": "2026-11-27T10:00:00T09:00:00+02:00",
+      "endDate": "2026-12-06T23:59:59T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&q=80&w=600"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Diaz Hotel and Resort",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Diaz Hotel and Resort",
+          "addressLocality": "Mossel Bay",
+          "addressRegion": "Western Cape",
+          "postalCode": "6500",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1579,
+          "longitude": 22.1123
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "350",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.howler.co.za/events/matriekbaai-2026-mosselbaai-2dc5"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Mossel Bay Community Host",
+        "url": "https://www.howler.co.za/events/matriekbaai-2026-mosselbaai-2dc5"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-135",
+      "name": "Sunsets & Sangria Ladies Throwback Night",
+      "description": "A vibrant ladies-only throwback dance experience with sangria, coastal sunset vibes, and classic hits at Ilmazzo in Hartenbos.",
+      "startDate": "2026-12-02T09:00:00+02:00",
+      "endDate": "2026-12-02T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Ilmazzo Restaurant, Hartenbos",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Ilmazzo Restaurant, Hartenbos",
+          "addressLocality": "Hartenbos",
+          "addressRegion": "Western Cape",
+          "postalCode": "6520",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1225,
+          "longitude": 22.1095
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "150",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.toodoo.co.za/sunsets-sangria/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Ilmazzo Hartenbos",
+        "url": "https://www.toodoo.co.za/sunsets-sangria/"
+      }
+    },
+    {
+      "@type": "SportsEvent",
+      "@id": "https://mbayholiday.co.za/#event-119",
+      "name": "Wolwedans Dam 8km Guided Hike & Dam Wall Picnic",
+      "description": "Explore the scenic fynbos hills and water vistas above Great Brak River on this 8km guided hike around Wolwedans Dam on Wednesday 2 December at 8:00 AM. Includes ~271m elevation gain over four hours and concludes with a scenic picnic at the dam wall.",
+      "startDate": "2026-12-02T08:00:00T09:00:00+02:00",
+      "endDate": "2026-12-02T08:00:00T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "images/wa-touws-9km-hike-row.jpg"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Wolwedans Dam, Great Brak River",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Wolwedans Dam, Great Brak River",
+          "addressLocality": "Great Brak River",
+          "addressRegion": "Western Cape",
+          "postalCode": "6525",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.0225,
+          "longitude": 22.2285
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "100",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.toodoo.co.za/wolwedans-dam-8km-hike/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Great Brak River Community Host",
+        "url": "https://www.toodoo.co.za/wolwedans-dam-8km-hike/"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-120",
+      "name": "Wild Mongoo Charity Fashion Show & Shaza Live at Fancourt",
+      "description": "An inspiring evening of fashion, live music by local star Shaza, and women's empowerment at Fancourt in George! Showcases collections from Wild Mongoo and Sam's Clothing, complete with welcome drinks, canapés, goodie bags, and lucky draws.",
+      "startDate": "2026-12-02T18:30:00T09:00:00+02:00",
+      "endDate": "2026-12-02T18:30:00T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80&w=600"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Fancourt Estate, Montagu Street, Blanco, George",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Fancourt Estate, Montagu Street, Blanco, George",
+          "addressLocality": "George",
+          "addressRegion": "Western Cape",
+          "postalCode": "6529",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -33.9515,
+          "longitude": 22.4065
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "350",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.toodoo.co.za/wild-mongoo-fashion-show/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "George Community Host",
+        "url": "https://www.toodoo.co.za/wild-mongoo-fashion-show/"
+      }
+    },
+    {
+      "@type": "Festival",
+      "@id": "https://mbayholiday.co.za/#event-136",
+      "name": "Garden Route Festive Gift Market Hartenbos",
+      "description": "Premier holiday pop-up gift market in Hartenbos running throughout December and New Year, showcasing local creators, coastal homeware, artisan deli treats, and handmade Christmas gifts.",
+      "startDate": "2026-12-03T09:00:00+02:00",
+      "endDate": "2027-01-03T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1533900298318-6b8da08a523e?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Cnr Onderbos & Witteboom St, Hartenbos",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Cnr Onderbos & Witteboom St, Hartenbos",
+          "addressLocality": "Hartenbos",
+          "addressRegion": "Western Cape",
+          "postalCode": "6520",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1248,
+          "longitude": 22.1062
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.visitmosselbay.co.za/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Garden Route Gift Market",
+        "url": "https://www.visitmosselbay.co.za/"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-137",
+      "name": "Amfihart Summer Kickoff Festival 2026",
+      "description": "Kick off the Hartenbos summer holiday season at the iconic ATKV Amphitheatre with live performances by Robbie Wessels, Van Pletzen, Barto, Eloff, and Henru Schwabie.",
+      "startDate": "2026-12-04T09:00:00+02:00",
+      "endDate": "2026-12-04T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "ATKV Hartenbos Amphitheatre, Hartenbos",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ATKV Hartenbos Amphitheatre, Hartenbos",
+          "addressLocality": "Hartenbos",
+          "addressRegion": "Western Cape",
+          "postalCode": "6520",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1211,
+          "longitude": 22.1132
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "250",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.visitmosselbay.co.za/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "ATKV Hartenbos Amphitheatre",
+        "url": "https://www.visitmosselbay.co.za/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "Robbie Wessels, Van Pletzen, Barto, Eloff & Henru Schwabie"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-121",
+      "name": "Plett Surfers Ball 2026 at Central Beach",
+      "description": "Beachside glamour meets ocean conservation at the Bikini Beach Tent on Central Beach, Plettenberg Bay! Dress \"Surf Sophisticate\" and enjoy live music, coastal food, and a vibrant party raising funds for Plett Shark Spotters and Adopt a Surfer.",
+      "startDate": "2026-12-04T17:30:00T09:00:00+02:00",
+      "endDate": "2026-12-04T17:30:00T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&q=80&w=600"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Bikini Beach Tent, Central Beach, Plettenberg Bay",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Bikini Beach Tent, Central Beach, Plettenberg Bay",
+          "addressLocality": "Plettenberg Bay",
+          "addressRegion": "Western Cape",
+          "postalCode": "6600",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.0588,
+          "longitude": 23.3772
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "200",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.toodoo.co.za/surfers-ball-2026/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Plettenberg Bay Community Host",
+        "url": "https://www.toodoo.co.za/surfers-ball-2026/"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-142",
+      "name": "Dodo Nyoka Live at ReedValley",
+      "description": "High-energy Afrikaans pop and coastal party vibes as Dodo Nyoka performs live at ReedValley Wine Estate near Mossel Bay. Doors open at 18:00 for dinner and estate wine.",
+      "startDate": "2026-12-05T09:00:00+02:00",
+      "endDate": "2026-12-05T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "ReedValley Wine Estate, R327, Mossel Bay",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ReedValley Wine Estate, R327, Mossel Bay",
+          "addressLocality": "Mossel Bay",
+          "addressRegion": "Western Cape",
+          "postalCode": "6500",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1611,
+          "longitude": 22.0289
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "250",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://reedvalley.com/event/dodo-nyoka/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "ReedValley Wine Estate",
+        "url": "https://reedvalley.com/event/dodo-nyoka/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "Dodo Nyoka"
+      }
+    },
+    {
+      "@type": "Festival",
+      "@id": "https://mbayholiday.co.za/#event-163",
+      "name": "Outeniqua Kersmark 2026 (George Christmas Market)",
+      "description": "Besoek die Outeniqua Kersmark in George van 5–19 Desember vir unieke Kersgeskenke, handgemaakte produkte, feestelike dekor en tuisgebak. Gratis toegang!",
+      "startDate": "2026-12-05T09:00:00+02:00",
+      "endDate": "2026-12-19T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1512909006721-3d6018887383?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "NG Moedergemeente Hall, Courtenay St, George",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "NG Moedergemeente Hall, Courtenay St, George",
+          "addressLocality": "George",
+          "addressRegion": "Western Cape",
+          "postalCode": "6529",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -33.9581,
+          "longitude": 22.4569
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.toodoo.co.za/outeniqua-kersmark-2026-george/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Outeniqua Kersmark",
+        "url": "https://www.toodoo.co.za/outeniqua-kersmark-2026-george/"
+      }
+    },
+    {
+      "@type": "Event",
+      "@id": "https://mbayholiday.co.za/#event-164",
+      "name": "The Wizard of Oz Pantomime at George Arts Theatre",
+      "description": "Follow the Yellow Brick Road in this colourful festive family pantomime of The Wizard of Oz at the historic George Arts Theatre.",
+      "startDate": "2026-12-05T09:00:00+02:00",
+      "endDate": "2026-12-19T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "The George Arts Theatre, 125 York St, George",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "The George Arts Theatre, 125 York St, George",
+          "addressLocality": "George",
+          "addressRegion": "Western Cape",
+          "postalCode": "6529",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -33.9598,
+          "longitude": 22.4589
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "120",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.toodoo.co.za/the-wizard-of-oz-at-the-george-arts-theatre/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "George Arts Theatre",
+        "url": "https://www.toodoo.co.za/the-wizard-of-oz-at-the-george-arts-theatre/"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-122",
+      "name": "The Festive Boma Market at ReedValley (December Edition)",
+      "description": "The Boma Market is back at ReedValley Wine Farm on Saturday 5 December (9:00 AM – 3:00 PM) for a festive summer celebration! Browse dozens of local artisan stalls, handmade Christmas gifts, gourmet food, estate wines, and live music.",
+      "startDate": "2026-12-05T09:00:00T09:00:00+02:00",
+      "endDate": "2026-12-05T09:00:00T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "images/wa-boma-market-nov7.jpg"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "ReedValley Wine Farm, R327, Mossel Bay",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ReedValley Wine Farm, R327, Mossel Bay",
+          "addressLocality": "Mossel Bay",
+          "addressRegion": "Western Cape",
+          "postalCode": "6500",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.162,
+          "longitude": 22.025
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.reedvalley.com"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Mossel Bay Community Host",
+        "url": "https://www.reedvalley.com"
+      }
+    },
+    {
+      "@type": "FoodEvent",
+      "@id": "https://mbayholiday.co.za/#event-123",
+      "name": "Vine & Voyage Knysna: Hop-On Hop-Off Boat Wine Tasting",
+      "description": "Experience Knysna's waterways with a luxury twist! Hop on and off boats travelling between selected private waterfront homes and tasting stations across Thesen Islands, sampling premier South African wine estates.",
+      "startDate": "2026-12-05T11:00:00T09:00:00+02:00",
+      "endDate": "2026-12-05T11:00:00T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&q=80&w=600"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Thesen Islands Waterways, Knysna",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Thesen Islands Waterways, Knysna",
+          "addressLocality": "Knysna",
+          "addressRegion": "Western Cape",
+          "postalCode": "6571",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.0485,
+          "longitude": 23.0482
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "450",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.toodoo.co.za/vine-voyage-knysna/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Knysna Community Host",
+        "url": "https://www.toodoo.co.za/vine-voyage-knysna/"
+      }
+    },
+    {
+      "@type": "Festival",
+      "@id": "https://mbayholiday.co.za/#event-63",
+      "name": "Uncle George Christmas Party at the Magical Castle",
+      "description": "Moms and Dads—book now for a fun-filled family evening out at Step Aside Farm in George! Meet Santa, the Fairy, and all their friends inside a magical illuminated castle from 5 to 20 December (5pm–9pm). Entry R20–R40 pp; limited seats per night!",
+      "startDate": "2026-12-05T17:00:00T09:00:00+02:00",
+      "endDate": "2026-12-20T21:00:00T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "images/wa-uncle-george-christmas.jpg"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Step Aside Farm, Blanco",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Step Aside Farm, Blanco",
+          "addressLocality": "George",
+          "addressRegion": "Western Cape",
+          "postalCode": "6529",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -33.952,
+          "longitude": 22.418
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "20",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://unclegeorgeparty.weebly.com"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "George Community Host",
+        "url": "https://unclegeorgeparty.weebly.com"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-3",
+      "name": "December Beach Party",
+      "description": "Start the December holidays with our annual beach party featuring local DJs.",
+      "startDate": "2026-12-05T18:00:00T09:00:00+02:00",
+      "endDate": "2026-12-05T18:00:00T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1540039155732-d692a15306dd?auto=format&fit=crop&q=80&w=600"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Santos Beach",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Santos Beach",
+          "addressLocality": "Mossel Bay",
+          "addressRegion": "Western Cape",
+          "postalCode": "6500",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1773,
+          "longitude": 22.1419
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "150",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://mbayholiday.co.za/#event-3"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Mossel Bay Community Host",
+        "url": "https://mbayholiday.co.za/"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-165",
+      "name": "Carpe Musicam! O Holy Night Christmas Concert Series",
+      "description": "Magical Christmas symphony and choral concert featuring over 80 local musicians from the Carpe Musicam! Concert Orchestra & Choir performing across Sedgefield, George, and Mossel Bay.",
+      "startDate": "2026-12-06T09:00:00+02:00",
+      "endDate": "2026-12-11T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1465847899084-d164df4dedc6?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Sedgefield NGK (6 Dec 15:30) & Outeniqua High School George (11 Dec 19:00)",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Sedgefield NGK (6 Dec 15:30) & Outeniqua High School George (11 Dec 19:00)",
+          "addressLocality": "George",
+          "addressRegion": "Western Cape",
+          "postalCode": "6529",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -33.9612,
+          "longitude": 22.451
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "200",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.toodoo.co.za/carpe-musicam-o-holy-night-george-2026/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Carpe Musicam!",
+        "url": "https://www.toodoo.co.za/carpe-musicam-o-holy-night-george-2026/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "Carpe Musicam! Concert Orchestra & Choir"
+      }
+    },
+    {
+      "@type": "Festival",
+      "@id": "https://mbayholiday.co.za/#event-173",
+      "name": "Oakhill Christmas Market on Thesen Island",
+      "description": "Beloved Knysna festive market on Thesen Island featuring bespoke handmade decor, Christmas wreaths, gourmet food stalls, and live acoustic music.",
+      "startDate": "2026-12-06T09:00:00+02:00",
+      "endDate": "2026-12-06T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1533900298318-6b8da08a523e?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Thesen Island, Knysna Lagoon",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Thesen Island, Knysna Lagoon",
+          "addressLocality": "Knysna",
+          "addressRegion": "Western Cape",
+          "postalCode": "6571",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.0488,
+          "longitude": 23.0482
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.toodoo.co.za/oakhill-christmas-market/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Oakhill School Knysna",
+        "url": "https://www.toodoo.co.za/oakhill-christmas-market/"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-53",
+      "name": "The Sunday Social Market at Trail Kiosk",
+      "description": "A relaxed first-Sunday-of-the-month outdoor social market at Trail Kiosk in Wilderness (next editions: Sunday 6 December 2026 & Sunday 3 January 2027), bringing together artisan food trucks, speciality coffee, local makers, acoustic music, and trail runners.",
+      "startDate": "2026-12-06T09:00:00T09:00:00+02:00",
+      "endDate": "2026-12-06T09:00:00T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "images/wa-sunday-social-market.jpg",
+        "images/wa-sunday-social-market-dec6.jpg"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Trail Kiosk, Arbour Road",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Trail Kiosk, Arbour Road",
+          "addressLocality": "George",
+          "addressRegion": "Western Cape",
+          "postalCode": "6529",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -33.9485,
+          "longitude": 22.4632
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://mbayholiday.co.za/#event-53"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "George Community Host",
+        "url": "https://mbayholiday.co.za/"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-124",
+      "name": "2nd Annual George Musical Festival: Fill Up Thembalethu",
+      "description": "A full 13-hour summer celebration of live music, local artists, and community unity at Thembalethu Stadium in George on Sunday 6 December 2026.",
+      "startDate": "2026-12-06T10:00:00T09:00:00+02:00",
+      "endDate": "2026-12-06T10:00:00T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&q=80&w=600"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Thembalethu Stadium, George",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Thembalethu Stadium, George",
+          "addressLocality": "George",
+          "addressRegion": "Western Cape",
+          "postalCode": "6529",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -33.9985,
+          "longitude": 22.4765
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "100",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.toodoo.co.za/2nd-annual-george-musical-festival-fill-up-thembalethu/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "George Community Host",
+        "url": "https://www.toodoo.co.za/2nd-annual-george-musical-festival-fill-up-thembalethu/"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-125",
+      "name": "Movies vs Music – The Show! (Angeline's Dance Academy)",
+      "description": "Two days of movie magic and chart-topping choreography at Mossel Bay Town Hall! Angeline's Dance Academy performers aged 3 to 18 bring iconic cinema scenes and hit soundtracks to life on 7 & 8 December at 4:00 PM.",
+      "startDate": "2026-12-07T16:00:00T09:00:00+02:00",
+      "endDate": "2026-12-08T19:00:00T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&q=80&w=600"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Mossel Bay Town Hall (Stadsaal), Marsh Street, Mossel Bay",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Mossel Bay Town Hall (Stadsaal), Marsh Street, Mossel Bay",
+          "addressLocality": "Mossel Bay",
+          "addressRegion": "Western Cape",
+          "postalCode": "6500",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1833,
+          "longitude": 22.1417
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "100",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.toodoo.co.za/movies-vs-music-the-show/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Mossel Bay Community Host",
+        "url": "https://www.toodoo.co.za/movies-vs-music-the-show/"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-126",
+      "name": "Riaan Smit (Crimson House) Live in Wilderness + Open Mic Night",
+      "description": "Frontman Riaan Smit of Crimson House brings his electrifying blend of gravel-voiced blues, swing, ska, cabaret, and roots music to Wilderness Beach House Backpackers on Thursday 10 December, complete with an Open Mic competition for local performers!",
+      "startDate": "2026-12-10T19:00:00T09:00:00+02:00",
+      "endDate": "2026-12-10T19:00:00T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=600"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Wilderness Beach House Backpackers Lodge, Wilderness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Wilderness Beach House Backpackers Lodge, Wilderness",
+          "addressLocality": "Wilderness",
+          "addressRegion": "Western Cape",
+          "postalCode": "6560",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -33.9938,
+          "longitude": 22.5715
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "120",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.toodoo.co.za/riaan-smit-crimson-house-live-in-wilderness/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Wilderness Community Host",
+        "url": "https://www.toodoo.co.za/riaan-smit-crimson-house-live-in-wilderness/"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-143",
+      "name": "Refentse Live at ReedValley",
+      "description": "Experience Refentse live and acoustic at ReedValley Wine Estate, performing beloved hits like Reisiger and Vuil Vanderbijl.",
+      "startDate": "2026-12-11T09:00:00+02:00",
+      "endDate": "2026-12-11T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "ReedValley Wine Estate, R327, Mossel Bay",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ReedValley Wine Estate, R327, Mossel Bay",
+          "addressLocality": "Mossel Bay",
+          "addressRegion": "Western Cape",
+          "postalCode": "6500",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1611,
+          "longitude": 22.0289
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "250",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://reedvalley.com/event/refentse/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "ReedValley Wine Estate",
+        "url": "https://reedvalley.com/event/refentse/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "Refentse"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-174",
+      "name": "PJ Powers Live at Blend Country Restaurant ('Behind the Voice')",
+      "description": "South African music icon PJ Powers ('Thandeka') shares her greatest songs, stories, and memories under the milkwood trees at Blend Country Restaurant in Knysna.",
+      "startDate": "2026-12-11T09:00:00+02:00",
+      "endDate": "2026-12-11T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Blend Country Restaurant & Pub, 18 George Rex Dr, Knysna",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Blend Country Restaurant & Pub, 18 George Rex Dr, Knysna",
+          "addressLocality": "Knysna",
+          "addressRegion": "Western Cape",
+          "postalCode": "6571",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.0545,
+          "longitude": 23.0695
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "240",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.toodoo.co.za/pj-powers-live-at-blend-country-restaurant/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Blend Country Restaurant",
+        "url": "https://www.toodoo.co.za/pj-powers-live-at-blend-country-restaurant/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "PJ Powers"
+      }
+    },
+    {
+      "@type": "Festival",
+      "@id": "https://mbayholiday.co.za/#event-175",
+      "name": "The Gift Fair Knysna (10-Day Christmas Market)",
+      "description": "Ten days of curated Christmas gifting, artisan crafts, specialty coffee, and festive treats in Knysna.",
+      "startDate": "2026-12-11T09:00:00+02:00",
+      "endDate": "2026-12-20T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1512909006721-3d6018887383?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "1 Waenhout Ave, Knysna Industrial",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1 Waenhout Ave, Knysna Industrial",
+          "addressLocality": "Knysna",
+          "addressRegion": "Western Cape",
+          "postalCode": "6571",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.0412,
+          "longitude": 23.0715
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.toodoo.co.za/the-gift-fair-knysna/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "The Gift Fair Knysna",
+        "url": "https://www.toodoo.co.za/the-gift-fair-knysna/"
+      }
+    },
+    {
+      "@type": "Festival",
+      "@id": "https://mbayholiday.co.za/#event-83",
+      "name": "Dotsure George Tens Rugby & Netball Festival 2026",
+      "description": "One of the Garden Route's biggest December summer festivals! The Dotsure George Tens returns to Outeniqua Park Stadium from 11–13 December 2026 with social and competitive Rugby 10s, Fast-5s Netball, massive beer tent entertainment, food villages, and kiddies zones.",
+      "startDate": "2026-12-11T08:00:00T09:00:00+02:00",
+      "endDate": "2026-12-13T22:00:00T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "images/wa-dotsure-george-tens-2026.jpg"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Outeniqua Park Stadium, George",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Outeniqua Park Stadium, George",
+          "addressLocality": "George",
+          "addressRegion": "Western Cape",
+          "postalCode": "6529",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -33.9585,
+          "longitude": 22.4682
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "100",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://georgetens.co.za"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "George Community Host",
+        "url": "https://georgetens.co.za"
+      }
+    },
+    {
+      "@type": "SportsEvent",
+      "@id": "https://mbayholiday.co.za/#event-131",
+      "name": "ProDive Reef Clean-Up & Conservation Dive",
+      "description": "Hands-on marine conservation dive removing abandoned fishing lines, sinkers, and hooks from the Beacon Island reefs. Free entry and 50% off gear hire for qualified divers; newcomers can enquire about the One-Day Scuba Course.",
+      "startDate": "2026-12-12T09:00:00+02:00",
+      "endDate": "2026-12-12T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "ProDive Shop, Beacon Island Resort, Plettenberg Bay",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ProDive Shop, Beacon Island Resort, Plettenberg Bay",
+          "addressLocality": "Plettenberg Bay",
+          "addressRegion": "Western Cape",
+          "postalCode": "6600",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.0592,
+          "longitude": 23.3792
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.toodoo.co.za/prodive-reef-clean-ups-clear-abandoned-fishing-gear-from-rocks/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "ProDive Plettenberg Bay",
+        "url": "https://www.toodoo.co.za/prodive-reef-clean-ups-clear-abandoned-fishing-gear-from-rocks/"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-132",
+      "name": "Lest We Forget – A Choral Celebration (Hospice Plett)",
+      "description": "The Seaside Choristers and Musicians perform an uplifting summer repertoire ranging from Elgar and Mozart to Gershwin, Karl Jenkins, Billy Joel, and Toto in support of Hospice Plett.",
+      "startDate": "2026-12-12T09:00:00+02:00",
+      "endDate": "2026-12-13T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "St Peter's Anglican Church Hall, Plettenberg Bay",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "St Peter's Anglican Church Hall, Plettenberg Bay",
+          "addressLocality": "Plettenberg Bay",
+          "addressRegion": "Western Cape",
+          "postalCode": "6600",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.0535,
+          "longitude": 23.3725
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "150",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.toodoo.co.za/lest-we-forget-a-choral-celebration/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Hospice Plett",
+        "url": "https://www.toodoo.co.za/lest-we-forget-a-choral-celebration/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "The Seaside Choristers and Musicians"
+      }
+    },
+    {
+      "@type": "Festival",
+      "@id": "https://mbayholiday.co.za/#event-133",
+      "name": "Garden Route Rare Plant Festival 2026",
+      "description": "Explore rare and unusual succulents, indigenous orchids, flowering fynbos, and collector botanical specimens at the scenic Garden Route Botanical Garden in George. Free entry to the plant sale area.",
+      "startDate": "2026-12-12T09:00:00+02:00",
+      "endDate": "2026-12-13T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Garden Route Botanical Garden, 49 Caledon St, George",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Garden Route Botanical Garden, 49 Caledon St, George",
+          "addressLocality": "George",
+          "addressRegion": "Western Cape",
+          "postalCode": "6529",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -33.9478,
+          "longitude": 22.4642
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.toodoo.co.za/garden-route-rare-plant-festival-2026/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Garden Route Botanical Garden",
+        "url": "https://www.toodoo.co.za/garden-route-rare-plant-festival-2026/"
+      }
+    },
+    {
+      "@type": "Festival",
+      "@id": "https://mbayholiday.co.za/#event-134",
+      "name": "The Art of Christmas – Art & Makers' Market",
+      "description": "Five-day indoor Christmas art and makers' market at The George Museum featuring original South African artwork, handmade festive gifts, and the Visual Expressions Competition Art Exhibition.",
+      "startDate": "2026-12-12T09:00:00+02:00",
+      "endDate": "2026-12-16T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "The George Museum, Courtenay St, George",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "The George Museum, Courtenay St, George",
+          "addressLocality": "George",
+          "addressRegion": "Western Cape",
+          "postalCode": "6529",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -33.9585,
+          "longitude": 22.4578
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.toodoo.co.za/the-art-of-christmas-george-2026/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "SCAVA & George Museum",
+        "url": "https://www.toodoo.co.za/the-art-of-christmas-george-2026/"
+      }
+    },
+    {
+      "@type": "Festival",
+      "@id": "https://mbayholiday.co.za/#event-166",
+      "name": "Let's Love Local Festive Gift Market at Redberry Farm",
+      "description": "Shop local artisan gifts, summer fashion, and festive treats at Redberry Farm in George while the kids enjoy strawberry picking, the mini train, and the giant hedge maze.",
+      "startDate": "2026-12-12T09:00:00+02:00",
+      "endDate": "2027-01-02T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1533900298318-6b8da08a523e?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Redberry Farm, Geelhoutboom Rd, Blanco, George",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Redberry Farm, Geelhoutboom Rd, Blanco, George",
+          "addressLocality": "George",
+          "addressRegion": "Western Cape",
+          "postalCode": "6529",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -33.9412,
+          "longitude": 22.3985
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.toodoo.co.za/lets-love-local-gift-market-2026/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Redberry Farm",
+        "url": "https://www.toodoo.co.za/lets-love-local-gift-market-2026/"
+      }
+    },
+    {
+      "@type": "SportsEvent",
+      "@id": "https://mbayholiday.co.za/#event-167",
+      "name": "Jakkalberry Extreme Cycle Race 2026 (Redberry to Jakkalsvlei)",
+      "description": "Scenic mountain bike race connecting two Garden Route icons: pedalling from Redberry Farm in Blanco, George across the Outeniqua foothills to finish at Jakkalsvlei Private Cellar near Herbertsdale.",
+      "startDate": "2026-12-12T09:00:00+02:00",
+      "endDate": "2026-12-12T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1541625602330-2277a4c46182?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Start: Redberry Farm (George) to Finish: Jakkalsvlei Winery (Herbertsdale)",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Start: Redberry Farm (George) to Finish: Jakkalsvlei Winery (Herbertsdale)",
+          "addressLocality": "George",
+          "addressRegion": "Western Cape",
+          "postalCode": "6529",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -33.9412,
+          "longitude": 22.3985
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "350",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.toodoo.co.za/jakkalberry-extreme-cycle-race-2026/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Redberry Farm & Jakkalsvlei",
+        "url": "https://www.toodoo.co.za/jakkalberry-extreme-cycle-race-2026/"
+      }
+    },
+    {
+      "@type": "Festival",
+      "@id": "https://mbayholiday.co.za/#event-168",
+      "name": "George Culture, Arts & Sports Festival 2026",
+      "description": "Five-day community celebration of local culture, visual arts, live performances, and summer sports tournaments across George.",
+      "startDate": "2026-12-12T09:00:00+02:00",
+      "endDate": "2026-12-16T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Outeniqua Park, Unity Park & Garden Route Botanical Garden, George",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Outeniqua Park, Unity Park & Garden Route Botanical Garden, George",
+          "addressLocality": "George",
+          "addressRegion": "Western Cape",
+          "postalCode": "6529",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -33.9631,
+          "longitude": 22.4614
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.toodoo.co.za/george-culture-arts-sports-festival-2026/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "George Municipality & Partners",
+        "url": "https://www.toodoo.co.za/george-culture-arts-sports-festival-2026/"
+      }
+    },
+    {
+      "@type": "Festival",
+      "@id": "https://mbayholiday.co.za/#event-127",
+      "name": "George Padel Festival 2026 at Virgin Active Padel Club",
+      "description": "Play. Connect. Enjoy! Part of the George Culture, Art & Sport Festival 2026, the George Padel Festival hosts Beginners Mix Americano (08:00), Intermediate Mix Americano (10:00), and Intermediate Mix Doubles (12:00) at Virgin Active Padel Club.",
+      "startDate": "2026-12-12T08:00:00T09:00:00+02:00",
+      "endDate": "2026-12-12T08:00:00T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&q=80&w=600"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Virgin Active Padel Club, 27 York Street, George",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Virgin Active Padel Club, 27 York Street, George",
+          "addressLocality": "George",
+          "addressRegion": "Western Cape",
+          "postalCode": "6529",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -33.9644,
+          "longitude": 22.4597
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "350",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.toodoo.co.za/george-padel-festival-2026/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "George Community Host",
+        "url": "https://www.toodoo.co.za/george-padel-festival-2026/"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-12",
+      "name": "George Lights Festival",
+      "description": "The annual switching on of the Christmas lights! A massive street festival featuring local vendors, live music, kids entertainment, and a festive parade.",
+      "startDate": "2026-12-12T18:00:00T09:00:00+02:00",
+      "endDate": "2026-12-12T18:00:00T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&q=80&w=600"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "York Street, George",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "York Street, George",
+          "addressLocality": "George",
+          "addressRegion": "Western Cape",
+          "postalCode": "6529",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -33.961,
+          "longitude": 22.458
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://mbayholiday.co.za/#event-12"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "George Community Host",
+        "url": "https://mbayholiday.co.za/"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-144",
+      "name": "Riaan Benadé Live at ReedValley",
+      "description": "Sing along to Spontaan, Vat My Hoër, and all of Riaan Benadé's chart-topping hits live at ReedValley Wine Estate in Mossel Bay.",
+      "startDate": "2026-12-13T09:00:00+02:00",
+      "endDate": "2026-12-13T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "ReedValley Wine Estate, R327, Mossel Bay",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ReedValley Wine Estate, R327, Mossel Bay",
+          "addressLocality": "Mossel Bay",
+          "addressRegion": "Western Cape",
+          "postalCode": "6500",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1611,
+          "longitude": 22.0289
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "250",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://reedvalley.com/event/riaan-benade-2/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "ReedValley Wine Estate",
+        "url": "https://reedvalley.com/event/riaan-benade-2/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "Riaan Benadé"
+      }
+    },
+    {
+      "@type": "SportsEvent",
+      "@id": "https://mbayholiday.co.za/#event-169",
+      "name": "The Equine Reset – Horse Yoga, Tai Chi & Picnic",
+      "description": "Recharge in nature at Anchor Park Equestrian Estate in Wilderness with a guided 75-minute yoga and tai chi session alongside gentle horses, followed by a peaceful 75-minute picnic.",
+      "startDate": "2026-12-13T09:00:00+02:00",
+      "endDate": "2026-12-13T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Anchor Park Equestrian Estate, Wilderness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Anchor Park Equestrian Estate, Wilderness",
+          "addressLocality": "Wilderness",
+          "addressRegion": "Western Cape",
+          "postalCode": "6560",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -33.9885,
+          "longitude": 22.5892
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "550",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.toodoo.co.za/the-equine-reset/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Anchor Park Equestrian Estate",
+        "url": "https://www.toodoo.co.za/the-equine-reset/"
+      }
+    },
+    {
+      "@type": "Event",
+      "@id": "https://mbayholiday.co.za/#event-145",
+      "name": "Mel die Storieverteller Live at ReedValley",
+      "description": "An evening of sharp Afrikaans humour, relatable stories, and festive laughter with Mel die Storieverteller at ReedValley.",
+      "startDate": "2026-12-14T09:00:00+02:00",
+      "endDate": "2026-12-14T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1527224857830-43a7acc85260?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "ReedValley Wine Estate, R327, Mossel Bay",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ReedValley Wine Estate, R327, Mossel Bay",
+          "addressLocality": "Mossel Bay",
+          "addressRegion": "Western Cape",
+          "postalCode": "6500",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1611,
+          "longitude": 22.0289
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "200",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://reedvalley.com/event/mel-die-storieverteller/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "ReedValley Wine Estate",
+        "url": "https://reedvalley.com/event/mel-die-storieverteller/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "Mel die Storieverteller"
+      }
+    },
+    {
+      "@type": "Festival",
+      "@id": "https://mbayholiday.co.za/#event-84",
+      "name": "Festive Family Christmas Market at St Thomas Methodist Church Plett",
+      "description": "Celebrate the public holiday week in Plettenberg Bay at the Festive Family Christmas Market on Tuesday 15 December! Stock up on handmade Christmas gifts, home-baked treats, coastal crafts, pancakes, and family fun.",
+      "startDate": "2026-12-15T09:00:00T09:00:00+02:00",
+      "endDate": "2026-12-15T09:00:00T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "images/wa-st-thomas-christmas-market-plett.jpg"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "St Thomas Methodist Church, 1 Muller Street, Plettenberg Bay",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "St Thomas Methodist Church, 1 Muller Street, Plettenberg Bay",
+          "addressLocality": "Plettenberg Bay",
+          "addressRegion": "Western Cape",
+          "postalCode": "6600",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.0532,
+          "longitude": 23.3712
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://mbayholiday.co.za/#event-84"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Plettenberg Bay Community Host",
+        "url": "https://mbayholiday.co.za/"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-170",
+      "name": "Secret Sunset Silent Disco on Wilderness Common",
+      "description": "Slip on wireless headphones and dance as the sun sets over Wilderness Village during this joyful 90-minute guided silent disco on the Wilderness Common.",
+      "startDate": "2026-12-16T09:00:00+02:00",
+      "endDate": "2026-12-16T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Wilderness Common, Wilderness Village",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Wilderness Common, Wilderness Village",
+          "addressLocality": "Wilderness",
+          "addressRegion": "Western Cape",
+          "postalCode": "6560",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -33.9942,
+          "longitude": 22.5752
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "180",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.toodoo.co.za/secret-sunset-silent-disco-wilderness-common/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Secret Sunrise / Sunset Garden Route",
+        "url": "https://www.toodoo.co.za/secret-sunset-silent-disco-wilderness-common/"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-171",
+      "name": "Jan Blohm Live in Wilderness (Anew Hotel)",
+      "description": "Jan Blohm brings his signature Afrikaans rock, poetry, and personal stories to The Anew Hotel in the heart of Wilderness.",
+      "startDate": "2026-12-16T09:00:00+02:00",
+      "endDate": "2026-12-16T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "The Anew Hotel Wilderness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "The Anew Hotel Wilderness",
+          "addressLocality": "Wilderness",
+          "addressRegion": "Western Cape",
+          "postalCode": "6560",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -33.9938,
+          "longitude": 22.574
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "200",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.toodoo.co.za/jan-blohm-in-wilderness/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "The Anew Hotel Wilderness",
+        "url": "https://www.toodoo.co.za/jan-blohm-in-wilderness/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "Jan Blohm"
+      }
+    },
+    {
+      "@type": "FoodEvent",
+      "@id": "https://mbayholiday.co.za/#event-178",
+      "name": "Barrington's 8th Annual Wine Festival in Plett",
+      "description": "Celebrate the start of the Plettenberg Bay summer holidays at Barrington's 8th Annual Wine Festival showcasing top South African wine estates, craft beer, and artisanal food.",
+      "startDate": "2026-12-16T09:00:00+02:00",
+      "endDate": "2026-12-16T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Barrington's, Piesang Valley Rd, Plettenberg Bay",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Barrington's, Piesang Valley Rd, Plettenberg Bay",
+          "addressLocality": "Plettenberg Bay",
+          "addressRegion": "Western Cape",
+          "postalCode": "6600",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.0598,
+          "longitude": 23.3612
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "550",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.toodoo.co.za/barringtons-wine-festival-in-plett-wednesday-16-december-2026/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Barrington's Plettenberg Bay",
+        "url": "https://www.toodoo.co.za/barringtons-wine-festival-in-plett-wednesday-16-december-2026/"
+      }
+    },
+    {
+      "@type": "Festival",
+      "@id": "https://mbayholiday.co.za/#event-15",
+      "name": "ATKV Kersfees Mark",
+      "description": "A massive festive holiday market featuring handmade gifts, traditional South African bakes, boerewors rolls, and a festive holiday atmosphere right by the beach.",
+      "startDate": "2026-12-16T09:00:00T09:00:00+02:00",
+      "endDate": "2026-12-16T09:00:00T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&q=80&w=600"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "ATKV Hartenbos",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ATKV Hartenbos",
+          "addressLocality": "Hartenbos",
+          "addressRegion": "Western Cape",
+          "postalCode": "6520",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1132,
+          "longitude": 22.1177
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://mbayholiday.co.za/#event-15"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Hartenbos Community Host",
+        "url": "https://mbayholiday.co.za/"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-146",
+      "name": "Watershed Live at ReedValley",
+      "description": "Iconic South African acoustic rock band Watershed performs Indigo Girl, Letters, and Fine Way live at ReedValley Wine Estate.",
+      "startDate": "2026-12-17T09:00:00+02:00",
+      "endDate": "2026-12-17T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "ReedValley Wine Estate, R327, Mossel Bay",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ReedValley Wine Estate, R327, Mossel Bay",
+          "addressLocality": "Mossel Bay",
+          "addressRegion": "Western Cape",
+          "postalCode": "6500",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1611,
+          "longitude": 22.0289
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "320",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://reedvalley.com/event/watershed-2/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "ReedValley Wine Estate",
+        "url": "https://reedvalley.com/event/watershed-2/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "Watershed"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-147",
+      "name": "Springbok Nude Girls Live at ReedValley",
+      "description": "Legendary South African alternative rockers Springbok Nude Girls bring Blue Eyes and Bubblegum on My Boots live to ReedValley.",
+      "startDate": "2026-12-18T09:00:00+02:00",
+      "endDate": "2026-12-18T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "ReedValley Wine Estate, R327, Mossel Bay",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ReedValley Wine Estate, R327, Mossel Bay",
+          "addressLocality": "Mossel Bay",
+          "addressRegion": "Western Cape",
+          "postalCode": "6500",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1611,
+          "longitude": 22.0289
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "300",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://reedvalley.com/event/springbok-nude-girls/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "ReedValley Wine Estate",
+        "url": "https://reedvalley.com/event/springbok-nude-girls/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "Springbok Nude Girls"
+      }
+    },
+    {
+      "@type": "Festival",
+      "@id": "https://mbayholiday.co.za/#event-162",
+      "name": "Float Fest SA – Groot Brak 2026",
+      "description": "Bring your flamingos, lilos, and inflatables to the tranquil Great Brak River lagoon at Suiderkruis Beach for Float Fest SA! Featuring live summer music, food stalls, and family lagoon fun.",
+      "startDate": "2026-12-18T09:00:00+02:00",
+      "endDate": "2026-12-18T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Suiderkruis Beach & Lagoon Picnic Area, Great Brak River",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Suiderkruis Beach & Lagoon Picnic Area, Great Brak River",
+          "addressLocality": "Great Brak River",
+          "addressRegion": "Western Cape",
+          "postalCode": "6525",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.0558,
+          "longitude": 22.2189
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "250",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.toodoo.co.za/float-fest-groot-brak-2026/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Float Fest SA",
+        "url": "https://www.toodoo.co.za/float-fest-groot-brak-2026/"
+      }
+    },
+    {
+      "@type": "Festival",
+      "@id": "https://mbayholiday.co.za/#event-139",
+      "name": "Betify GrootFees Hartenbos 2026 (Summer Concert Series)",
+      "description": "The Garden Route's flagship summer festival at the ATKV Hartenbos Amphitheatre! Highlights include AiG-Buitelug (19 Dec), Alternatief is Groot featuring Spoegwolf (29 Dec), and Groot Jol New Year's Eve with Brendan Peyper (31 Dec).",
+      "startDate": "2026-12-19T09:00:00+02:00",
+      "endDate": "2026-12-31T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "ATKV Hartenbos Amphitheatre, Hartenbos",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ATKV Hartenbos Amphitheatre, Hartenbos",
+          "addressLocality": "Hartenbos",
+          "addressRegion": "Western Cape",
+          "postalCode": "6520",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1211,
+          "longitude": 22.1132
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "250",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.visitmosselbay.co.za/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "GrootFees Hartenbos",
+        "url": "https://www.visitmosselbay.co.za/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "Spoegwolf, Brendan Peyper, Afrikaans is Groot Artists"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-148",
+      "name": "Bok van Blerk Live at ReedValley",
+      "description": "Bok van Blerk performs his biggest Afrikaans anthems live at ReedValley Wine Estate in Mossel Bay.",
+      "startDate": "2026-12-19T09:00:00+02:00",
+      "endDate": "2026-12-19T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "ReedValley Wine Estate, R327, Mossel Bay",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ReedValley Wine Estate, R327, Mossel Bay",
+          "addressLocality": "Mossel Bay",
+          "addressRegion": "Western Cape",
+          "postalCode": "6500",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1611,
+          "longitude": 22.0289
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "290",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://reedvalley.com/event/bok-van-blerk-2/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "ReedValley Wine Estate",
+        "url": "https://reedvalley.com/event/bok-van-blerk-2/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "Bok van Blerk"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-176",
+      "name": "Wet n Wild River Festival at Blackwaters River Lodge",
+      "description": "Outdoor summer river festival featuring vinyl DJs, deep house music, cocktails, and river floaties on the banks of the Goukamma River between Sedgefield and Knysna.",
+      "startDate": "2026-12-19T09:00:00+02:00",
+      "endDate": "2026-12-19T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Blackwaters River Lodge, N2 Goukamma, Knysna",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Blackwaters River Lodge, N2 Goukamma, Knysna",
+          "addressLocality": "Knysna",
+          "addressRegion": "Western Cape",
+          "postalCode": "6571",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.0315,
+          "longitude": 22.9422
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "300",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.toodoo.co.za/wet-n-wild-at-blackwaters-river-lodge/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Blackwaters River Lodge",
+        "url": "https://www.toodoo.co.za/wet-n-wild-at-blackwaters-river-lodge/"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-140",
+      "name": "The Parlotones Live at Glenhoff Stube & Tapas",
+      "description": "South African rock legends The Parlotones perform their biggest anthems live in an intimate summer holiday concert in Mossel Bay.",
+      "startDate": "2026-12-20T09:00:00+02:00",
+      "endDate": "2026-12-20T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Glenhoff Stube & Tapas, Mossel Bay",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Glenhoff Stube & Tapas, Mossel Bay",
+          "addressLocality": "Mossel Bay",
+          "addressRegion": "Western Cape",
+          "postalCode": "6500",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1795,
+          "longitude": 22.1385
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "300",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.webtickets.co.za/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Glenhoff Stube & Tapas",
+        "url": "https://www.webtickets.co.za/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "The Parlotones"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-149",
+      "name": "Jesse Clegg Live at ReedValley",
+      "description": "Platinum-selling singer-songwriter Jesse Clegg performs live at ReedValley Wine Estate as part of his Garden Route summer tour.",
+      "startDate": "2026-12-20T09:00:00+02:00",
+      "endDate": "2026-12-20T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "ReedValley Wine Estate, R327, Mossel Bay",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ReedValley Wine Estate, R327, Mossel Bay",
+          "addressLocality": "Mossel Bay",
+          "addressRegion": "Western Cape",
+          "postalCode": "6500",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1611,
+          "longitude": 22.0289
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "300",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://reedvalley.com/event/jesse-clegg-2/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "ReedValley Wine Estate",
+        "url": "https://reedvalley.com/event/jesse-clegg-2/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "Jesse Clegg"
+      }
+    },
+    {
+      "@type": "SportsEvent",
+      "@id": "https://mbayholiday.co.za/#event-177",
+      "name": "Trail2Sea (T2S) Mountain-to-Sea Trail Run",
+      "description": "Iconic Garden Route mountain-to-sea trail running adventure descending from the indigenous Knysna forests to a festive waterfront finish line on Thesen Island.",
+      "startDate": "2026-12-20T09:00:00+02:00",
+      "endDate": "2026-12-20T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Knysna Forests to Thesen Island Finish Line, Knysna",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Knysna Forests to Thesen Island Finish Line, Knysna",
+          "addressLocality": "Knysna",
+          "addressRegion": "Western Cape",
+          "postalCode": "6571",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.0488,
+          "longitude": 23.0482
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "250",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.visitknysna.co.za/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Trail2Sea Knysna",
+        "url": "https://www.visitknysna.co.za/"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-150",
+      "name": "Prime Circle Live at ReedValley",
+      "description": "South African rock powerhouse Prime Circle performs She Always Gets What She Wants, Breathing, and new hits live at ReedValley.",
+      "startDate": "2026-12-21T09:00:00+02:00",
+      "endDate": "2026-12-21T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "ReedValley Wine Estate, R327, Mossel Bay",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ReedValley Wine Estate, R327, Mossel Bay",
+          "addressLocality": "Mossel Bay",
+          "addressRegion": "Western Cape",
+          "postalCode": "6500",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1611,
+          "longitude": 22.0289
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "320",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://reedvalley.com/event/prime-circle/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "ReedValley Wine Estate",
+        "url": "https://reedvalley.com/event/prime-circle/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "Prime Circle"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-151",
+      "name": "Jan Blohm Live at ReedValley",
+      "description": "Afrikaans blues-rock poet Jan Blohm performs Breyten se Brief, Groen Trui, and Ruby live at ReedValley Wine Estate.",
+      "startDate": "2026-12-22T09:00:00+02:00",
+      "endDate": "2026-12-22T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "ReedValley Wine Estate, R327, Mossel Bay",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ReedValley Wine Estate, R327, Mossel Bay",
+          "addressLocality": "Mossel Bay",
+          "addressRegion": "Western Cape",
+          "postalCode": "6500",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1611,
+          "longitude": 22.0289
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "250",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://reedvalley.com/event/jan-blohm-2/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "ReedValley Wine Estate",
+        "url": "https://reedvalley.com/event/jan-blohm-2/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "Jan Blohm"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-32",
+      "name": "Hartenbos Waterpark Splash Fest",
+      "description": "A massive summer holiday bash at the Hartenbos Waterpark with live DJs, slip-and-slide competitions, and food stalls.",
+      "startDate": "2026-12-22T10:00:00T09:00:00+02:00",
+      "endDate": "2026-12-22T10:00:00T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1582293041079-7814c2f12063?auto=format&fit=crop&q=80&w=600"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Hartenbos",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Hartenbos",
+          "addressLocality": "Hartenbos",
+          "addressRegion": "Western Cape",
+          "postalCode": "6520",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.113,
+          "longitude": 22.117
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "160",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://hartenboswaterpark.co.za"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Hartenbos Community Host",
+        "url": "https://hartenboswaterpark.co.za"
+      }
+    },
+    {
+      "@type": "EducationEvent",
+      "@id": "https://mbayholiday.co.za/#event-141",
+      "name": "Willem Botha Make-Up Masterclass & Summer Tour",
+      "description": "Join celebrity artist and presenter Willem Botha at the Mossel Bay Town Hall for an entertaining live make-up masterclass, beauty tips, and festive morning out.",
+      "startDate": "2026-12-23T09:00:00+02:00",
+      "endDate": "2026-12-23T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Mossel Bay Town Hall, Marsh St, Mossel Bay",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Mossel Bay Town Hall, Marsh St, Mossel Bay",
+          "addressLocality": "Mossel Bay",
+          "addressRegion": "Western Cape",
+          "postalCode": "6500",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1831,
+          "longitude": 22.1461
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "350",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.visitmosselbay.co.za/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Willem Botha Beauty",
+        "url": "https://www.visitmosselbay.co.za/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "Willem Botha"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-152",
+      "name": "Kurt Darren Live at ReedValley",
+      "description": "Celebrate Christmas Eve-Eve with Kaptein Kurt Darren live at ReedValley Wine Estate for a non-stop Afrikaans sokkie and sing-along party.",
+      "startDate": "2026-12-23T09:00:00+02:00",
+      "endDate": "2026-12-23T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "ReedValley Wine Estate, R327, Mossel Bay",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ReedValley Wine Estate, R327, Mossel Bay",
+          "addressLocality": "Mossel Bay",
+          "addressRegion": "Western Cape",
+          "postalCode": "6500",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1611,
+          "longitude": 22.0289
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "250",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://reedvalley.com/event/kurt-darren/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "ReedValley Wine Estate",
+        "url": "https://reedvalley.com/event/kurt-darren/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "Kurt Darren"
+      }
+    },
+    {
+      "@type": "FoodEvent",
+      "@id": "https://mbayholiday.co.za/#event-130",
+      "name": "AV8 Christmas Eve Lunch @ Mossel Bay Airfield",
+      "description": "Festive Christmas Eve lunch at Mossel Bay Airfield! Enjoy roast lamb in rosemary gravy, cherry glazed gammon, traditional sides, and white chocolate mousse while watching light aircraft and skydivers land on the runway.",
+      "startDate": "2026-12-24T09:00:00+02:00",
+      "endDate": "2026-12-24T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "AV8 Restaurant & Bar, Mossel Bay Airfield, R102",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "AV8 Restaurant & Bar, Mossel Bay Airfield, R102",
+          "addressLocality": "Mossel Bay",
+          "addressRegion": "Western Cape",
+          "postalCode": "6500",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1572,
+          "longitude": 22.0614
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "395",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://wa.me/27766005606"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "AV8 Restaurant & Bar",
+        "url": "https://wa.me/27766005606"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-153",
+      "name": "Will Linley Live at ReedValley",
+      "description": "Cape Town pop sensation Will Linley brings Miss Me, Last Call, and infectious summer energy to ReedValley on Boxing Day.",
+      "startDate": "2026-12-26T09:00:00+02:00",
+      "endDate": "2026-12-26T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "ReedValley Wine Estate, R327, Mossel Bay",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ReedValley Wine Estate, R327, Mossel Bay",
+          "addressLocality": "Mossel Bay",
+          "addressRegion": "Western Cape",
+          "postalCode": "6500",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1611,
+          "longitude": 22.0289
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "300",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://reedvalley.com/event/will-linley/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "ReedValley Wine Estate",
+        "url": "https://reedvalley.com/event/will-linley/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "Will Linley"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-154",
+      "name": "Karlien van Jaarsveld Live at ReedValley",
+      "description": "Beloved Afrikaans pop star Karlien van Jaarsveld performs Sing Vir Liefde, Jakkals Trou Met Wolf Se Vrou, and more at ReedValley.",
+      "startDate": "2026-12-27T09:00:00+02:00",
+      "endDate": "2026-12-27T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "ReedValley Wine Estate, R327, Mossel Bay",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ReedValley Wine Estate, R327, Mossel Bay",
+          "addressLocality": "Mossel Bay",
+          "addressRegion": "Western Cape",
+          "postalCode": "6500",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1611,
+          "longitude": 22.0289
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "250",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://reedvalley.com/event/karlien-van-jaarsveld/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "ReedValley Wine Estate",
+        "url": "https://reedvalley.com/event/karlien-van-jaarsveld/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "Karlien van Jaarsveld"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-172",
+      "name": "RAAF Live at Cornerstone Creek (Hoekwil)",
+      "description": "Relaxed Sunday afternoon summer concert with dynamic folk-rock duo RAAF (formerly Bottomless Coffee Band) at Cornerstone Creek in scenic Hoekwil.",
+      "startDate": "2026-12-27T09:00:00+02:00",
+      "endDate": "2026-12-27T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Cornerstone Creek Restaurant, Hoekwil, Wilderness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Cornerstone Creek Restaurant, Hoekwil, Wilderness",
+          "addressLocality": "Wilderness",
+          "addressRegion": "Western Cape",
+          "postalCode": "6560",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -33.9685,
+          "longitude": 22.6254
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "300",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.toodoo.co.za/raaf-hoekwil-cornerstone-creek/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Cornerstone Creek Hoekwil",
+        "url": "https://www.toodoo.co.za/raaf-hoekwil-cornerstone-creek/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "RAAF (Lourens & Esté Rabé)"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-155",
+      "name": "Lize Beekman Live at ReedValley",
+      "description": "Soulful acoustic evening with acclaimed singer-songwriter Lize Beekman at ReedValley Wine Estate.",
+      "startDate": "2026-12-28T09:00:00+02:00",
+      "endDate": "2026-12-28T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "ReedValley Wine Estate, R327, Mossel Bay",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ReedValley Wine Estate, R327, Mossel Bay",
+          "addressLocality": "Mossel Bay",
+          "addressRegion": "Western Cape",
+          "postalCode": "6500",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1611,
+          "longitude": 22.0289
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "220",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://reedvalley.com/event/lize-beekman-2/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "ReedValley Wine Estate",
+        "url": "https://reedvalley.com/event/lize-beekman-2/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "Lize Beekman"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-156",
+      "name": "Spoegwolf Live at ReedValley",
+      "description": "Don't miss Spoegwolf live at ReedValley Wine Estate for one of the most electric rock shows of the Garden Route festive season.",
+      "startDate": "2026-12-29T09:00:00+02:00",
+      "endDate": "2026-12-29T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "ReedValley Wine Estate, R327, Mossel Bay",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ReedValley Wine Estate, R327, Mossel Bay",
+          "addressLocality": "Mossel Bay",
+          "addressRegion": "Western Cape",
+          "postalCode": "6500",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1611,
+          "longitude": 22.0289
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "390",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://reedvalley.com/event/spoegwolf-2/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "ReedValley Wine Estate",
+        "url": "https://reedvalley.com/event/spoegwolf-2/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "Spoegwolf"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-157",
+      "name": "Appel Live at ReedValley",
+      "description": "Sing along to Lei My Na Die Water, Boerloop, and Diana with Appel live at ReedValley Wine Estate.",
+      "startDate": "2026-12-30T09:00:00+02:00",
+      "endDate": "2026-12-30T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "ReedValley Wine Estate, R327, Mossel Bay",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ReedValley Wine Estate, R327, Mossel Bay",
+          "addressLocality": "Mossel Bay",
+          "addressRegion": "Western Cape",
+          "postalCode": "6500",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1611,
+          "longitude": 22.0289
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "250",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://reedvalley.com/event/appel-2/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "ReedValley Wine Estate",
+        "url": "https://reedvalley.com/event/appel-2/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "Appel"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-158",
+      "name": "Masters of Rock New Year's Eve Celebration at ReedValley",
+      "description": "Ring in 2027 at ReedValley Wine Estate with Mark Haze and the Masters of Rock tribute show, estate wines, and a midnight New Year countdown.",
+      "startDate": "2026-12-31T09:00:00+02:00",
+      "endDate": "2026-12-31T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1467810563316-b5476525c0f9?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "ReedValley Wine Estate, R327, Mossel Bay",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ReedValley Wine Estate, R327, Mossel Bay",
+          "addressLocality": "Mossel Bay",
+          "addressRegion": "Western Cape",
+          "postalCode": "6500",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1611,
+          "longitude": 22.0289
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "350",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://reedvalley.com/shows/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "ReedValley Wine Estate",
+        "url": "https://reedvalley.com/shows/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "Mark Haze & Band"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-179",
+      "name": "Get Lucky Summer New Year's Eve Plett 2026",
+      "description": "South Africa's favourite coastal New Year's Eve concert series returns to the Plett Rugby Club with live performances by GoodLuck, guest DJs, food trucks, and a massive countdown under the stars.",
+      "startDate": "2026-12-31T09:00:00+02:00",
+      "endDate": "2026-12-31T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1467810563316-b5476525c0f9?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Plettenberg Bay Rugby Club, Piesang Valley, Plettenberg Bay",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Plettenberg Bay Rugby Club, Piesang Valley, Plettenberg Bay",
+          "addressLocality": "Plettenberg Bay",
+          "addressRegion": "Western Cape",
+          "postalCode": "6600",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.0605,
+          "longitude": 23.3625
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "450",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.plett-tourism.co.za/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Get Lucky Summer",
+        "url": "https://www.plett-tourism.co.za/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "GoodLuck & Special Guests"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-10",
+      "name": "New Year's Eve: Appel Live",
+      "description": "Ring in 2027 with popular South African artist Appel performing live at the iconic Hartenbos Amphitheatre.",
+      "startDate": "2026-12-31T17:00:00T09:00:00+02:00",
+      "endDate": "2026-12-31T17:00:00T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&q=80&w=600"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "ATKV Hartenbos Amphitheatre",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ATKV Hartenbos Amphitheatre",
+          "addressLocality": "Hartenbos",
+          "addressRegion": "Western Cape",
+          "postalCode": "6520",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1134,
+          "longitude": 22.1179
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "250",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://mbayholiday.co.za/#event-10"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Hartenbos Community Host",
+        "url": "https://mbayholiday.co.za/"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-159",
+      "name": "Jeremy Loops Live at ReedValley (New Year Tour)",
+      "description": "Kick off 2027 with international folk-pop loop artist Jeremy Loops performing Down South, Waves, and Gold live at ReedValley.",
+      "startDate": "2027-01-02T09:00:00+02:00",
+      "endDate": "2027-01-02T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "ReedValley Wine Estate, R327, Mossel Bay",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ReedValley Wine Estate, R327, Mossel Bay",
+          "addressLocality": "Mossel Bay",
+          "addressRegion": "Western Cape",
+          "postalCode": "6500",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1611,
+          "longitude": 22.0289
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "390",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://reedvalley.com/event/jeremy-loops/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "ReedValley Wine Estate",
+        "url": "https://reedvalley.com/event/jeremy-loops/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "Jeremy Loops"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-160",
+      "name": "Barto Live at ReedValley",
+      "description": "Rock and Afrikaans powerhouse Barto performs live at ReedValley Wine Estate on the first weekend of January 2027.",
+      "startDate": "2027-01-03T09:00:00+02:00",
+      "endDate": "2027-01-03T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "ReedValley Wine Estate, R327, Mossel Bay",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ReedValley Wine Estate, R327, Mossel Bay",
+          "addressLocality": "Mossel Bay",
+          "addressRegion": "Western Cape",
+          "postalCode": "6500",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1611,
+          "longitude": 22.0289
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "220",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://reedvalley.com/event/barto/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "ReedValley Wine Estate",
+        "url": "https://reedvalley.com/event/barto/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "Barto"
+      }
+    },
+    {
+      "@type": "EducationEvent",
+      "@id": "https://mbayholiday.co.za/#event-180",
+      "name": "Rocks, Docks & Hollyhocks 3-Day Watercolour Workshop",
+      "description": "Three-day immersive watercolour painting workshop in Sedgefield with acclaimed watercolourist Grant Wood, covering coastal landscapes, reflections, and florals. All materials and lunch included.",
+      "startDate": "2027-01-22T09:00:00+02:00",
+      "endDate": "2027-01-24T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Zanne's Small Studio, Sedgefield",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Zanne's Small Studio, Sedgefield",
+          "addressLocality": "Sedgefield",
+          "addressRegion": "Western Cape",
+          "postalCode": "6573",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.0185,
+          "longitude": 22.7992
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "4050",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.toodoo.co.za/rocks-docks-and-hollyhocks-three-day-watercolour-workshop/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Zanne's Small Studio Sedgefield",
+        "url": "https://www.toodoo.co.za/rocks-docks-and-hollyhocks-three-day-watercolour-workshop/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "Grant Wood"
+      }
+    },
+    {
+      "@type": "Event",
+      "@id": "https://mbayholiday.co.za/#event-181",
+      "name": "Incognito – One-Woman Show with Anita Overcomer",
+      "description": "Anita Overcomer brings ten unforgettable characters, sharp humour, and drama to the stage in Incognito at The George Arts Theatre.",
+      "startDate": "2027-02-12T09:00:00+02:00",
+      "endDate": "2027-02-12T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "The George Arts Theatre, 125 York St, George",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "The George Arts Theatre, 125 York St, George",
+          "addressLocality": "George",
+          "addressRegion": "Western Cape",
+          "postalCode": "6529",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -33.9598,
+          "longitude": 22.4589
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "200",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://www.toodoo.co.za/incognito-anita-overcomer-george-2027/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "George Arts Theatre",
+        "url": "https://www.toodoo.co.za/incognito-anita-overcomer-george-2027/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "Anita Overcomer"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-161",
+      "name": "Nianell Valentine's Concert at ReedValley",
+      "description": "Celebrate Valentine's Day at ReedValley Wine Estate with the angelic four-octave voice of Nianell performing Who Painted The Moon and love classics.",
+      "startDate": "2027-02-14T09:00:00+02:00",
+      "endDate": "2027-02-14T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "ReedValley Wine Estate, R327, Mossel Bay",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ReedValley Wine Estate, R327, Mossel Bay",
+          "addressLocality": "Mossel Bay",
+          "addressRegion": "Western Cape",
+          "postalCode": "6500",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1611,
+          "longitude": 22.0289
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "230",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://reedvalley.com/event/nianell/"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "ReedValley Wine Estate",
+        "url": "https://reedvalley.com/event/nianell/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "Nianell"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://mbayholiday.co.za/#event-85",
+      "name": "Cheese and Wine Day Festival at Hart & Bosch Village Farm",
+      "description": "Save the new date! The Hart & Bosch Village Farm Cheese & Wine Day Festival has officially been rescheduled to Saturday 1 May 2027 (Workers' Day long weekend), promising boutique Cape wine estates, artisanal cheeses, live music, and country hospitality.",
+      "startDate": "2027-05-01T10:00:00T09:00:00+02:00",
+      "endDate": "2027-05-01T10:00:00T22:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": [
+        "images/wa-hart-bosch-cheese-wine-2027.jpg"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Hart & Bosch Village Farm, R102, Hartenbos",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Hart & Bosch Village Farm, R102, Hartenbos",
+          "addressLocality": "Hartenbos",
+          "addressRegion": "Western Cape",
+          "postalCode": "6520",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -34.1225,
+          "longitude": 22.1085
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "150",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-01T00:00:00+02:00",
+        "url": "https://mbayholiday.co.za/#event-85"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Hartenbos Community Host",
+        "url": "https://mbayholiday.co.za/"
+      }
+    }
+  ]
+}
