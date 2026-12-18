@@ -1,6 +1,12 @@
 User-agent: *
 Allow: /
 
+User-agent: Mediapartners-Google
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
 User-agent: GPTBot
 Allow: /
 
@@ -21,5 +27,3 @@ Allow: /
 
 Sitemap: https://mbayholiday.co.za/sitemap.xml
 Sitemap: https://mbayholiday.co.za/sitemap-events-upcoming.xml
-Sitemap: https://mbayholiday.co.za/sitemap-venues-towns.xml
-Sitemap: https://mbayholiday.co.za/sitemap-categories.xml

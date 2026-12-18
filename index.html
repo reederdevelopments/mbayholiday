@@ -481,30 +481,29 @@
 
         <!-- EXPLORE / CARDS VIEW -->
         <div id="view-scroll" class="block">
-            <div id="content-container">
-                <!-- Static Pre-Rendered Editorial Content for Search Crawlers & Instant First Paint -->
-                <div class="bg-white/90 rounded-[2rem] p-6 md:p-8 shadow-md border-2 border-white mb-6">
-                    <span class="bg-cyan-100 text-cyan-800 text-[10px] font-black uppercase tracking-widest px-3 py-1 rounded-full">Garden Route &amp; Klein Karoo Guide</span>
-                    <h1 class="text-2xl md:text-3xl font-black text-gray-800 mt-2 mb-2">Discover Authentic Events, Weekend Markets, Activities &amp; Local Dining</h1>
-                    <p class="text-xs md:text-sm text-gray-600 leading-relaxed mb-4">
-                        Welcome to <strong>MBayHoliday</strong>, your curated community guide to what is happening across South Africa's Garden Route—including <strong>Mossel Bay, Hartenbos, Little Brak River, Great Brak River, George, Wilderness, Sedgefield, Knysna, Plettenberg Bay, and Oudtshoorn</strong>. Browse over 100 verified local events, Saturday boeremarkte, family adventures, and oceanfront restaurants below, or read our <a href="guides.html" class="text-blue-600 font-bold underline">In-Depth Destination &amp; Town Guides</a>.
-                    </p>
-                    <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs text-gray-600">
-                        <div class="bg-cyan-50/70 p-3.5 rounded-2xl border border-cyan-100">
-                            <h2 class="font-black text-blue-900 text-sm mb-1">🌊 Coastal &amp; Forest Adventures</h2>
-                            <p>From the Cape St Blaize cliff trail, Seal Island cruises, and world-record over-ocean ziplining in Mossel Bay to Touws River canoeing in Wilderness and Robberg hikes in Plett.</p>
-                        </div>
-                        <div class="bg-amber-50/70 p-3.5 rounded-2xl border border-amber-100">
-                            <h2 class="font-black text-amber-900 text-sm mb-1">🛍️ Weekend Markets &amp; Festivals</h2>
-                            <p>Explore The Goods Shed Indoor Market, Outeniqua Family Market, Midbrak Mark, Hartenbos Boeremark, Milkwood Sunday Market, Dotsure George Tens, and festive summer concerts.</p>
-                        </div>
-                        <div class="bg-purple-50/70 p-3.5 rounded-2xl border border-purple-100">
-                            <h2 class="font-black text-purple-900 text-sm mb-1">🍽️ Harbour Braais &amp; Roasteries</h2>
-                            <p>Experience open-fire seaside braais at Kaai 4, fresh seafood at The Point and Lookout Deck, artisan coffee at Blue Shed, and airfield plane-spotting lunches at AV8.</p>
-                        </div>
+            <!-- Static Pre-Rendered Editorial Content for Search Crawlers & Instant First Paint (Kept outside #content-container so JS never wipes it) -->
+            <div class="bg-white/90 rounded-[2rem] p-6 md:p-8 shadow-md border-2 border-white mb-6">
+                <span class="bg-cyan-100 text-cyan-800 text-[10px] font-black uppercase tracking-widest px-3 py-1 rounded-full">Garden Route &amp; Klein Karoo Guide</span>
+                <h1 class="text-2xl md:text-3xl font-black text-gray-800 mt-2 mb-2">Discover Authentic Events, Weekend Markets, Activities &amp; Local Dining</h1>
+                <p class="text-xs md:text-sm text-gray-600 leading-relaxed mb-4">
+                    Welcome to <strong>MBayHoliday</strong>, your curated community guide to what is happening across South Africa's Garden Route—including <strong>Mossel Bay, Hartenbos, Little Brak River, Great Brak River, George, Wilderness, Sedgefield, Knysna, Plettenberg Bay, and Oudtshoorn</strong>. Browse over 240 verified local events, Saturday boeremarkte, family adventures, and oceanfront restaurants below, or read our <a href="guides.html" class="text-blue-600 font-bold underline">15 In-Depth Destination &amp; Town Guides</a>.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs text-gray-600">
+                    <div class="bg-cyan-50/70 p-3.5 rounded-2xl border border-cyan-100">
+                        <h2 class="font-black text-blue-900 text-sm mb-1"><a href="mossel-bay-travel-guide.html" class="hover:underline">🌊 Coastal &amp; Forest Adventures</a></h2>
+                        <p>From the Cape St Blaize cliff trail, Seal Island cruises, and world-record over-ocean ziplining in Mossel Bay to Touws River canoeing in Wilderness and Robberg hikes in Plett.</p>
+                    </div>
+                    <div class="bg-amber-50/70 p-3.5 rounded-2xl border border-amber-100">
+                        <h2 class="font-black text-amber-900 text-sm mb-1"><a href="garden-route-weekend-markets-guide.html" class="hover:underline">🛍️ Weekend Markets &amp; Festivals</a></h2>
+                        <p>Explore The Goods Shed Indoor Market, Outeniqua Family Market, Midbrak Mark, Hartenbos Boeremark, Milkwood Sunday Market, GrootFees Hartenbos, and festive summer concerts.</p>
+                    </div>
+                    <div class="bg-purple-50/70 p-3.5 rounded-2xl border border-purple-100">
+                        <h2 class="font-black text-purple-900 text-sm mb-1"><a href="hartenbos-family-holiday-guide.html" class="hover:underline">🍽️ Harbour Braais &amp; Holiday Stays</a></h2>
+                        <p>Experience open-fire seaside braais at Kaai 4, fresh seafood at The Point, airfield plane-spotting lunches at AV8, and trusted self-catering stays with Du Macha Verhurings.</p>
                     </div>
                 </div>
             </div>
+            <div id="content-container"></div>
             <div id="no-results-scroll" class="hidden flex-col items-center justify-center mt-12 opacity-80 bg-white/80 rounded-3xl p-8 shadow-sm border border-white max-w-lg mx-auto"></div>
         </div>
 
@@ -747,25 +746,65 @@
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-8 text-xs md:text-sm text-gray-600 leading-relaxed">
                 <div class="bg-gray-50 p-5 rounded-2xl border border-gray-100">
-                    <h3 class="font-black text-gray-800 text-base mb-2"><a href="guides.html#mossel-bay" class="hover:text-blue-600 transition">📍 Mossel Bay, Hartenbos &amp; Great Brak</a></h3>
+                    <h3 class="font-black text-gray-800 text-base mb-2"><a href="mossel-bay-travel-guide.html" class="hover:text-blue-600 transition">📍 Mossel Bay, Hartenbos &amp; Great Brak</a></h3>
                     <p class="mb-3">
                         Known for one of the mildest year-round climates on Earth, <strong>Mossel Bay</strong> combines Blue Flag swimming at Santos and Diaz beaches with the dramatic rock pools and 1.1km over-ocean zipline at The Point. Just up the R102, <strong>Hartenbos</strong> and <strong>Great Brak River</strong> offer tranquil estuaries, historic village bridges, Saturday morning <em>boeremarkte</em>, and malaria-free Big Five game drives at Botlierskop.
                     </p>
-                    <a href="guides.html#mossel-bay" class="text-blue-600 font-black text-xs hover:underline">Read Mossel Bay &amp; Brak River Guide &rarr;</a>
+                    <div class="flex flex-wrap gap-2 text-xs font-black text-blue-600">
+                        <a href="mossel-bay-travel-guide.html" class="hover:underline">Mossel Bay Guide &rarr;</a>
+                        <span>&bull;</span>
+                        <a href="hartenbos-family-holiday-guide.html" class="hover:underline">Hartenbos Guide &rarr;</a>
+                        <span>&bull;</span>
+                        <a href="great-brak-little-brak-guide.html" class="hover:underline">Great Brak Guide &rarr;</a>
+                    </div>
                 </div>
                 <div class="bg-gray-50 p-5 rounded-2xl border border-gray-100">
-                    <h3 class="font-black text-gray-800 text-base mb-2"><a href="guides.html#george" class="hover:text-blue-600 transition">📍 George, Wilderness &amp; Sedgefield</a></h3>
+                    <h3 class="font-black text-gray-800 text-base mb-2"><a href="george-outeniqua-guide.html" class="hover:text-blue-600 transition">📍 George, Wilderness &amp; Sedgefield</a></h3>
                     <p class="mb-3">
-                        Framed by the towering Outeniqua Mountains, <strong>George</strong> is home to Redberry Farm's strawberry fields and giant hedge maze, the 150-stall Outeniqua Family Market, and world-class mountain trails. Ten minutes east, <strong>Wilderness</strong> and Cittaslow town <strong>Sedgefield</strong> invite you to canoe the Touws River to a forest waterfall, visit rescued donkeys in Wilderness Heights, or dance at a Myoli Beach sunset session.
+                        Framed by the towering Outeniqua Mountains, <strong>George</strong> is home to Redberry Farm's strawberry fields and giant hedge maze, the 150-stall Outeniqua Family Market, and world-class mountain trails. Ten minutes east, <strong>Wilderness</strong> and Cittaslow town <strong>Sedgefield</strong> invite you to canoe the Touws River to a forest waterfall, visit rescued donkeys in Wilderness Heights, or snorkel Gericke's Point at low tide.
                     </p>
-                    <a href="guides.html#wilderness-sedgefield" class="text-blue-600 font-black text-xs hover:underline">Read George &amp; Lakes District Guide &rarr;</a>
+                    <div class="flex flex-wrap gap-2 text-xs font-black text-blue-600">
+                        <a href="george-outeniqua-guide.html" class="hover:underline">George Guide &rarr;</a>
+                        <span>&bull;</span>
+                        <a href="wilderness-lakes-guide.html" class="hover:underline">Wilderness Guide &rarr;</a>
+                        <span>&bull;</span>
+                        <a href="sedgefield-slow-town-guide.html" class="hover:underline">Sedgefield Guide &rarr;</a>
+                    </div>
                 </div>
                 <div class="bg-gray-50 p-5 rounded-2xl border border-gray-100">
-                    <h3 class="font-black text-gray-800 text-base mb-2"><a href="guides.html#knysna-plett" class="hover:text-blue-600 transition">📍 Knysna, Plett &amp; Oudtshoorn</a></h3>
+                    <h3 class="font-black text-gray-800 text-base mb-2"><a href="knysna-lagoon-forest-guide.html" class="hover:text-blue-600 transition">📍 Knysna, Plett &amp; Oudtshoorn</a></h3>
                     <p class="mb-3">
                         Explore the sandstone cliffs of the <strong>Knysna Heads</strong>, hike the iconic <strong>Robberg Nature Reserve</strong> peninsula in <strong>Plettenberg Bay</strong> alongside seals and dolphins, or tackle forest e-bike trails at Maple Ranch. Whenever coastal clouds roll in, drive 50 minutes inland over the Outeniqua Pass to sunny <strong>Oudtshoorn</strong> in the Klein Karoo to marvel at the ancient limestone halls of the <strong>Cango Caves</strong>.
                     </p>
-                    <a href="guides.html#knysna-plett" class="text-blue-600 font-black text-xs hover:underline">Read Knysna, Plett &amp; Karoo Guide &rarr;</a>
+                    <div class="flex flex-wrap gap-2 text-xs font-black text-blue-600">
+                        <a href="knysna-lagoon-forest-guide.html" class="hover:underline">Knysna Guide &rarr;</a>
+                        <span>&bull;</span>
+                        <a href="plettenberg-bay-guide.html" class="hover:underline">Plett Guide &rarr;</a>
+                        <span>&bull;</span>
+                        <a href="oudtshoorn-klein-karoo-guide.html" class="hover:underline">Oudtshoorn Guide &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 15-Part Editorial Travel Magazine Library Links -->
+            <div class="mb-8 bg-slate-50 rounded-2xl p-5 border border-slate-200/80">
+                <h3 class="text-sm md:text-base font-black text-slate-800 mb-3"><i class="fa-solid fa-newspaper text-emerald-600 mr-1.5"></i> Complete 15-Part Garden Route Editorial Travel Library</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2.5 text-xs font-bold">
+                    <a href="mossel-bay-travel-guide.html" class="bg-white hover:bg-sky-50 p-2.5 rounded-xl border border-slate-200 text-slate-700 hover:text-sky-700 transition">1. Mossel Bay Complete Travel Guide &rarr;</a>
+                    <a href="hartenbos-family-holiday-guide.html" class="bg-white hover:bg-sky-50 p-2.5 rounded-xl border border-slate-200 text-slate-700 hover:text-sky-700 transition">2. Hartenbos Family Holiday Guide &rarr;</a>
+                    <a href="great-brak-little-brak-guide.html" class="bg-white hover:bg-sky-50 p-2.5 rounded-xl border border-slate-200 text-slate-700 hover:text-sky-700 transition">3. Great Brak &amp; Little Brak River Guide &rarr;</a>
+                    <a href="george-outeniqua-guide.html" class="bg-white hover:bg-sky-50 p-2.5 rounded-xl border border-slate-200 text-slate-700 hover:text-sky-700 transition">4. George &amp; Outeniqua Mountains Guide &rarr;</a>
+                    <a href="wilderness-lakes-guide.html" class="bg-white hover:bg-sky-50 p-2.5 rounded-xl border border-slate-200 text-slate-700 hover:text-sky-700 transition">5. Wilderness, Lakes &amp; Hoekwil Guide &rarr;</a>
+                    <a href="sedgefield-slow-town-guide.html" class="bg-white hover:bg-sky-50 p-2.5 rounded-xl border border-slate-200 text-slate-700 hover:text-sky-700 transition">6. Sedgefield Cittaslow &amp; Markets Guide &rarr;</a>
+                    <a href="knysna-lagoon-forest-guide.html" class="bg-white hover:bg-sky-50 p-2.5 rounded-xl border border-slate-200 text-slate-700 hover:text-sky-700 transition">7. Knysna Heads, Lagoon &amp; Forests Guide &rarr;</a>
+                    <a href="plettenberg-bay-guide.html" class="bg-white hover:bg-sky-50 p-2.5 rounded-xl border border-slate-200 text-slate-700 hover:text-sky-700 transition">8. Plettenberg Bay &amp; Robberg Guide &rarr;</a>
+                    <a href="oudtshoorn-klein-karoo-guide.html" class="bg-white hover:bg-sky-50 p-2.5 rounded-xl border border-slate-200 text-slate-700 hover:text-sky-700 transition">9. Oudtshoorn &amp; Cango Caves Guide &rarr;</a>
+                    <a href="garden-route-weekend-markets-guide.html" class="bg-white hover:bg-sky-50 p-2.5 rounded-xl border border-slate-200 text-slate-700 hover:text-sky-700 transition">10. Weekend Markets &amp; Kersmarkte Guide &rarr;</a>
+                    <a href="garden-route-rainy-day-guide.html" class="bg-white hover:bg-sky-50 p-2.5 rounded-xl border border-slate-200 text-slate-700 hover:text-sky-700 transition">11. 20 Best Rainy-Day &amp; Indoor Rescues &rarr;</a>
+                    <a href="garden-route-family-kids-guide.html" class="bg-white hover:bg-sky-50 p-2.5 rounded-xl border border-slate-200 text-slate-700 hover:text-sky-700 transition">12. Family &amp; Kids Holiday Planning Guide &rarr;</a>
+                    <a href="garden-route-whale-watching-guide.html" class="bg-white hover:bg-sky-50 p-2.5 rounded-xl border border-slate-200 text-slate-700 hover:text-sky-700 transition">13. Whale, Dolphin &amp; Marine Life Guide &rarr;</a>
+                    <a href="garden-route-hiking-trails-guide.html" class="bg-white hover:bg-sky-50 p-2.5 rounded-xl border border-slate-200 text-slate-700 hover:text-sky-700 transition">14. 10 Iconic Coastal &amp; Forest Hikes &rarr;</a>
+                    <a href="events-this-weekend.html" class="bg-pink-50 hover:bg-pink-100 p-2.5 rounded-xl border border-pink-200 text-pink-800 transition">15. What's On This Weekend &amp; Festive Hub &rarr;</a>
                 </div>
             </div>
 

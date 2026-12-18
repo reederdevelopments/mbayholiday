@@ -1,81 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://mbayholiday.co.za/?vibe=today</loc>
+    <loc>https://mbayholiday.co.za/guides.html</loc>
     <lastmod>2026-12-18</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://mbayholiday.co.za/?vibe=tomorrow</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://mbayholiday.co.za/?vibe=weekend</loc>
+    <loc>https://mbayholiday.co.za/events-this-weekend.html</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://mbayholiday.co.za/?vibe=free</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://mbayholiday.co.za/?vibe=markets</loc>
+    <loc>https://mbayholiday.co.za/garden-route-weekend-markets-guide.html</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://mbayholiday.co.za/?vibe=family</loc>
+    <loc>https://mbayholiday.co.za/garden-route-rainy-day-guide.html</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://mbayholiday.co.za/?vibe=music</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://mbayholiday.co.za/?vibe=nature</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mbayholiday.co.za/?vibe=food</loc>
+    <loc>https://mbayholiday.co.za/garden-route-family-kids-guide.html</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://mbayholiday.co.za/?vibe=rainy</loc>
+    <loc>https://mbayholiday.co.za/garden-route-whale-watching-guide.html</loc>
     <lastmod>2026-12-18</lastmod>
-    <changefreq>weekly</changefreq>
+    <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://mbayholiday.co.za/?view=stay</loc>
+    <loc>https://mbayholiday.co.za/garden-route-hiking-trails-guide.html</loc>
     <lastmod>2026-12-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://mbayholiday.co.za/?view=guides</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://mbayholiday.co.za/?view=restaurants</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>weekly</changefreq>
+    <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
 </urlset>
