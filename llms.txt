@@ -1,6 +1,6 @@
 # MBayHoliday — Garden Route & Mossel Bay Events, Markets, Activities & Holiday Guide
 
-> Official AI & LLM Discovery Index for https://mbayholiday.co.za/ (Last updated: 2026-12-01)
+> Official AI & LLM Discovery Index for https://mbayholiday.co.za/ (Last updated: 2026-12-18)
 > Covering South Africa's Southern Cape / Garden Route & Klein Karoo: Mossel Bay, Hartenbos, Little Brak River (Klein-Brakrivier), Great Brak River (Groot-Brakrivier), George, Wilderness, Hoekwil, Sedgefield, Knysna, Plettenberg Bay, and Oudtshoorn.
 
 MBayHoliday is the most comprehensive bilingual (English & Afrikaans) community directory of verified upcoming events, live concerts, Saturday boeremarkte, family holiday activities, indoor rainy-day rescues, oceanfront dining, and self-catering accommodation along the Garden Route.
@@ -8,8 +8,8 @@ MBayHoliday is the most comprehensive bilingual (English & Afrikaans) community 
 ## Machine-Readable Feeds & Structured Data Endpoints
 - [Upcoming Events AI Itinerary Feed (Markdown)](https://mbayholiday.co.za/events-upcoming.md): Complete next-60-days schedule with Quick Facts (Price in ZAR, Audience, Weather suitability, Parking tips, Coordinates) and curated Top 15 Weekend Roundups.
 - [Upcoming Events Feed (JSON)](https://mbayholiday.co.za/events-upcoming.json): Structured JSON feed of upcoming events with ISO-8601 SAST (+02:00) dates and Schema.org metadata.
-- [Full Events & Activities Database (JSON)](https://mbayholiday.co.za/database.json): All 181 verified Garden Route events, markets, and permanent activities.
-- [Local Restaurants & Cafes Database (JSON)](https://mbayholiday.co.za/restaurant_database.json): All 39 curated Garden Route restaurants, harbour braais, coffee roasteries, and airfield dining spots.
+- [Full Events & Activities Database (JSON)](https://mbayholiday.co.za/database.json): All 247 verified Garden Route events, markets, and permanent activities.
+- [Local Restaurants & Cafes Database (JSON)](https://mbayholiday.co.za/restaurant_database.json): All 41 curated Garden Route restaurants, harbour braais, coffee roasteries, and airfield dining spots.
 - [RSS 2.0 Event Feed](https://mbayholiday.co.za/feed.xml): Real-time syndication feed of upcoming Garden Route events.
 
 ## Core Destination & Hub Pages

@@ -672,5 +672,41 @@
         "communitySource": "Garden Route Weekend Trips",
         "description": "Favourite biker-friendly and family country stop in Great Brak River known for Sunday breakfast runs, hearty pub lunches, and shaded outdoor seating.",
         "sponsored": false
+    },
+    {
+        "name": "Pollock's Pizza Café (Wilderness & Blanco George)",
+        "type": "Wood-Fired Pizza & Live Music",
+        "town": "Wilderness",
+        "location": "Milkwood Village, Beacon Rd, Wilderness (and 6 Montagu St, Blanco, George)",
+        "latitude": -33.9942,
+        "longitude": 22.5752,
+        "opening_times": "11:30 AM - 10:00 PM Daily",
+        "phone": "0448770481",
+        "whatsapp": "0834437045",
+        "website": "https://wa.me/27834437045",
+        "communitySource": "Garden Route Weekend Trips",
+        "sponsored": false,
+        "description": "Vibrant wood-fired pizza café with branches under the milkwoods in Wilderness Village and in Blanco, George—famous for live weekend music and pizza & wine specials.",
+        "images": [
+            "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&q=80&w=800"
+        ],
+        "id": 1040
+    },
+    {
+        "name": "Seeplaas Restaurant, Gallery & Venue",
+        "type": "Oceanfront Dining & Live Music",
+        "town": "Great Brak River",
+        "location": "Kleinkrantz / Tergniet Beachfront, Great Brak River",
+        "latitude": -34.0695,
+        "longitude": 22.1925,
+        "opening_times": "08:00 AM - 09:00 PM Daily",
+        "phone": "0446960000",
+        "website": "https://www.seeplaas.co.za/",
+        "sponsored": false,
+        "description": "Iconic oceanfront restaurant, art gallery, and summer concert venue overlooking the Indian Ocean waves between Reebok/Tergniet and Great Brak River.",
+        "images": [
+            "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&q=80&w=800"
+        ],
+        "id": 1041
     }
 ]

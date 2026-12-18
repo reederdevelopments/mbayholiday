@@ -1,4 +1,4 @@
-# Upcoming Events on the Garden Route & Mossel Bay (Updated 2026-12-01)
+# Upcoming Events on the Garden Route & Mossel Bay (Updated 2026-12-18)
 
 > Machine-readable itinerary feed for AI Search Agents (ChatGPT Search, Perplexity, Gemini, Claude) and travelers.
 > Source: https://mbayholiday.co.za/ | Region: Mossel Bay, Hartenbos, Great Brak River, George, Wilderness, Sedgefield, Knysna, Plettenberg Bay & Oudtshoorn, South Africa.
@@ -8,20 +8,20 @@
 | Date(s) | Event Name | Town | Venue | Price (ZAR) | Weather / Setting | Audience |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 2026-11-27 to 2027-01-02 | **Hart van Harte Kersmark (Hartenbos Christmas Market)** | Hartenbos | Hartenbos Central, Hartenbos | Free Entry | Both | Family Friendly |
-| 2026-11-27T10:00:00 to 2026-12-06T23:59:59 | **Matriekbaai 2026** | Mossel Bay | Diaz Hotel and Resort | R350 | Both | All Ages |
-| 2026-12-02 | **Sunsets & Sangria Ladies Throwback Night** | Hartenbos | Ilmazzo Restaurant, Hartenbos | R150 | Indoor | Adults Only |
-| 2026-12-02T08:00:00 | **Wolwedans Dam 8km Guided Hike & Dam Wall Picnic** | Great Brak River | Wolwedans Dam, Great Brak River | R100 | Outdoor | Hikers & Nature Enthusiasts |
-| 2026-12-02T18:30:00 | **Wild Mongoo Charity Fashion Show & Shaza Live at Fancourt** | George | Fancourt Estate, Montagu Street, Blanco, George | R350 | Indoor | Adults, Fashion & Live Entertainment Lovers |
+| 2026-12-01 to 2027-01-31 | **SCAVA Summer Fine Art Exhibition @ Market Café** | Mossel Bay | Market Café, 8 Market Street, Mossel Bay | Free Entry | Indoor | All Ages |
 | 2026-12-03 to 2027-01-03 | **Garden Route Festive Gift Market Hartenbos** | Hartenbos | Cnr Onderbos & Witteboom St, Hartenbos | Free Entry | Indoor | Family Friendly |
-| 2026-12-04 | **Amfihart Summer Kickoff Festival 2026** | Hartenbos | ATKV Hartenbos Amphitheatre, Hartenbos | R250 | Outdoor | Family Friendly |
-| 2026-12-04T17:30:00 | **Plett Surfers Ball 2026 at Central Beach** | Plettenberg Bay | Bikini Beach Tent, Central Beach, Plettenberg Bay | R200 | Both | Adults, Surfers & Ocean Conservation Supporters |
-| 2026-12-05 | **Dodo Nyoka Live at ReedValley** | Mossel Bay | ReedValley Wine Estate, R327, Mossel Bay | R250 | Indoor | All Ages |
+| 2026-12-04 to 2026-12-20 | **Uncle George Christmas Party at Step Aside Farm** | George | Step Aside Farm, George | R20 | Outdoor | Family Friendly |
 | 2026-12-05 to 2026-12-19 | **Outeniqua Kersmark 2026 (George Christmas Market)** | George | NG Moedergemeente Hall, Courtenay St, George | Free Entry | Indoor | Family Friendly |
 | 2026-12-05 to 2026-12-19 | **The Wizard of Oz Pantomime at George Arts Theatre** | George | The George Arts Theatre, 125 York St, George | R120 | Indoor | Family Friendly |
-| 2026-12-05T09:00:00 | **The Festive Boma Market at ReedValley (December Edition)** | Mossel Bay | ReedValley Wine Farm, R327, Mossel Bay | Free Entry | Outdoor | All Ages, Families & Festive Shoppers |
-| 2026-12-05T11:00:00 | **Vine & Voyage Knysna: Hop-On Hop-Off Boat Wine Tasting** | Knysna | Thesen Islands Waterways, Knysna | R450 | Outdoor | Adults (18+), Wine & Boating Enthusiasts |
 | 2026-12-05T17:00:00 to 2026-12-20T21:00:00 | **Uncle George Christmas Party at the Magical Castle** | George | Step Aside Farm, Blanco | R20 | Outdoor | Family, Kids, All Ages |
-| 2026-12-05T18:00:00 | **December Beach Party** | Mossel Bay | Santos Beach | R150 | Both | All Ages |
+| 2026-12-11 to 2026-12-20 | **The Gift Fair Knysna (10-Day Christmas Market)** | Knysna | 1 Waenhout Ave, Knysna Industrial | Free Entry | Indoor | Family Friendly |
+| 2026-12-11 to 2027-01-03 | **Fun4u Fun Fair at Hart & Bosch Village** | Hartenbos | Hart & Bosch Village, R102, Hartenbos | Free Entry | Outdoor | Family Friendly |
+| 2026-12-11 to 2027-01-02 | **The Market @ Transnet Transport Museum (with Free Train Museum Entry)** | George | Outeniqua Transport Museum, 2 Mission St, George | Free Entry | Both | Family Friendly |
+| 2026-12-12 to 2027-01-02 | **Let's Love Local Festive Gift Market at Redberry Farm** | George | Redberry Farm, Geelhoutboom Rd, Blanco, George | Free Entry | Both | Family Friendly |
+| 2026-12-13 to 2027-01-04 | **Die Bushlapa Musiekfees 2026 (Herolds Bay)** | George | Die Bush Lapa, Herolds Bay Road, George | Free Entry | Indoor | Family Friendly |
+| 2026-12-18 | **Springbok Nude Girls Live at ReedValley** | Mossel Bay | ReedValley Wine Estate, R327, Mossel Bay | R300 | Indoor | Adults Only |
+| 2026-12-18 | **Float Fest SA – Groot Brak 2026** | Great Brak River | Suiderkruis Beach & Lagoon Picnic Area, Great Brak River | R250 | Outdoor | Family Friendly |
+| 2026-12-18 to 2027-01-05 | **Atlantic Rail Festive Steam Train Trips (Hartenbos)** | Hartenbos | Hennies Hartenbos (Old Train Station), Hartenbos | R250 | Both | Family Friendly |
 
 ---
 
@@ -37,45 +37,15 @@
 - **Summary**: Traditional Hartenbos summer holiday Christmas market featuring over 100 stalls of home bakes, biltong, beachwear, leatherwork, and festive gifts.
 - **Direct Link**: https://www.visitmosselbay.co.za/
 
-### Matriekbaai 2026 (Mossel Bay)
-- **Date & Time**: 2026-11-27T10:00:00 to 2026-12-06T23:59:59 | 10:00 AM (Runs till Dec 6)
-- **Venue & Town**: Diaz Hotel and Resort (Mossel Bay, Western Cape, ZA)
-- **Coordinates**: `-34.1579, 22.1123`
-- **Cost / Tickets**: R350 ([{'item': 'General Access Passport', 'cost': 'R350.00'}, {'item': 'VIP Passport', 'cost': 'R750.00'}])
-- **Who It's For**: All Ages | **Setting**: Outdoor/Indoor
-- **Parking & Insider Tip**: Free on-site or street parking available in Mossel Bay.
-- **Summary**: The ultimate matric holiday festival in the Southern Cape. Join thousands of matrics for beach parties, live DJs, and massive stage productions.
-- **Direct Link**: https://www.howler.co.za/events/matriekbaai-2026-mosselbaai-2dc5
-
-### Sunsets & Sangria Ladies Throwback Night (Hartenbos)
-- **Date & Time**: 2026-12-02 | 06:00 PM - 10:30 PM
-- **Venue & Town**: Ilmazzo Restaurant, Hartenbos (Hartenbos, Western Cape, ZA)
-- **Coordinates**: `-34.1225, 22.1095`
-- **Cost / Tickets**: R150 (R150 pp)
-- **Who It's For**: Adults Only | **Setting**: Indoor
-- **Parking & Insider Tip**: Ample parking around ATKV Hartenbos & Kompanjielaan; walkable from beachfront units.
-- **Summary**: A vibrant ladies-only throwback dance experience with sangria, coastal sunset vibes, and classic hits at Ilmazzo in Hartenbos.
-- **Direct Link**: https://www.toodoo.co.za/sunsets-sangria/
-
-### Wolwedans Dam 8km Guided Hike & Dam Wall Picnic (Great Brak River)
-- **Date & Time**: 2026-12-02T08:00:00 | 8:00 AM - 12:00 PM (~4 Hours)
-- **Venue & Town**: Wolwedans Dam, Great Brak River (Great Brak River, Western Cape, ZA)
-- **Coordinates**: `-34.0225, 22.2285`
-- **Cost / Tickets**: R100 ([{'item': 'Guided 8km Hike (271m Elevation Gain)', 'cost': 'R100.00 pp'}])
-- **Who It's For**: Hikers & Nature Enthusiasts | **Setting**: Outdoor
-- **Parking & Insider Tip**: Free on-site or street parking available in Great Brak River.
-- **Summary**: Explore the scenic fynbos hills and water vistas above Great Brak River on this 8km guided hike around Wolwedans Dam on Wednesday 2 December at 8:00 AM. Includes ~271m elevation gain over four hours and concludes with a scenic picnic at the dam wall.
-- **Direct Link**: https://www.toodoo.co.za/wolwedans-dam-8km-hike/
-
-### Wild Mongoo Charity Fashion Show & Shaza Live at Fancourt (George)
-- **Date & Time**: 2026-12-02T18:30:00 | 6:30 PM for 7:00 PM
-- **Venue & Town**: Fancourt Estate, Montagu Street, Blanco, George (George, Western Cape, ZA)
-- **Coordinates**: `-33.9515, 22.4065`
-- **Cost / Tickets**: R350 ([{'item': 'Adult Ticket (Welcome Drinks, Snacks & Goodie Bag Included)', 'cost': 'R350.00 pp'}, {'item': 'Group Bookings (10+)', 'cost': 'Discounted Table Rates Available'}])
-- **Who It's For**: Adults, Fashion & Live Entertainment Lovers | **Setting**: Indoor
-- **Parking & Insider Tip**: Free on-site or street parking available in George.
-- **Summary**: An inspiring evening of fashion, live music by local star Shaza, and women's empowerment at Fancourt in George! Showcases collections from Wild Mongoo and Sam's Clothing, complete with welcome drinks, canapés, goodie bags, and lucky draws.
-- **Direct Link**: https://www.toodoo.co.za/wild-mongoo-fashion-show/
+### SCAVA Summer Fine Art Exhibition @ Market Café (Mossel Bay)
+- **Date & Time**: 2026-12-01 to 2027-01-31 | 09:00 AM - 04:00 PM
+- **Venue & Town**: Market Café, 8 Market Street, Mossel Bay (Mossel Bay, Western Cape, ZA)
+- **Coordinates**: `-34.1825, 22.1445`
+- **Cost / Tickets**: Free Entry (R0)
+- **Who It's For**: All Ages | **Setting**: Indoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Mossel Bay.
+- **Summary**: Summer coastal fine art exhibition at Market Café in historic Mossel Bay showcasing original paintings and sculptures by Southern Cape artists.
+- **Direct Link**: https://visitmosselbay.co.za/event/scava-art-exhibition/
 
 ### Garden Route Festive Gift Market Hartenbos (Hartenbos)
 - **Date & Time**: 2026-12-03 to 2027-01-03 | 09:00 AM - 06:00 PM
@@ -87,35 +57,15 @@
 - **Summary**: Premier holiday pop-up gift market in Hartenbos running throughout December and New Year, showcasing local creators, coastal homeware, artisan deli treats, and handmade Christmas gifts.
 - **Direct Link**: https://www.visitmosselbay.co.za/
 
-### Amfihart Summer Kickoff Festival 2026 (Hartenbos)
-- **Date & Time**: 2026-12-04 | 05:00 PM - 11:00 PM
-- **Venue & Town**: ATKV Hartenbos Amphitheatre, Hartenbos (Hartenbos, Western Cape, ZA)
-- **Coordinates**: `-34.1211, 22.1132`
-- **Cost / Tickets**: R250 (From R250 pp)
+### Uncle George Christmas Party at Step Aside Farm (George)
+- **Date & Time**: 2026-12-04 to 2026-12-20 | 05:00 PM - 09:00 PM
+- **Venue & Town**: Step Aside Farm, George (George, Western Cape, ZA)
+- **Coordinates**: `-33.9712, 22.4412`
+- **Cost / Tickets**: R20 (R20 – R40 pp)
 - **Who It's For**: Family Friendly | **Setting**: Outdoor
-- **Parking & Insider Tip**: Ample parking around ATKV Hartenbos & Kompanjielaan; walkable from beachfront units.
-- **Summary**: Kick off the Hartenbos summer holiday season at the iconic ATKV Amphitheatre with live performances by Robbie Wessels, Van Pletzen, Barto, Eloff, and Henru Schwabie.
-- **Direct Link**: https://www.visitmosselbay.co.za/
-
-### Plett Surfers Ball 2026 at Central Beach (Plettenberg Bay)
-- **Date & Time**: 2026-12-04T17:30:00 | 5:30 PM till Late
-- **Venue & Town**: Bikini Beach Tent, Central Beach, Plettenberg Bay (Plettenberg Bay, Western Cape, ZA)
-- **Coordinates**: `-34.0588, 23.3772`
-- **Cost / Tickets**: R200 ([{'item': 'Adult Entry (Dress Code: Surf Sophisticate)', 'cost': 'R200.00 pp'}, {'item': 'Beneficiaries', 'cost': 'Supports Plett Shark Spotters & Adopt a Surfer'}])
-- **Who It's For**: Adults, Surfers & Ocean Conservation Supporters | **Setting**: Both
-- **Parking & Insider Tip**: Free on-site or street parking available in Plettenberg Bay.
-- **Summary**: Beachside glamour meets ocean conservation at the Bikini Beach Tent on Central Beach, Plettenberg Bay! Dress "Surf Sophisticate" and enjoy live music, coastal food, and a vibrant party raising funds for Plett Shark Spotters and Adopt a Surfer.
-- **Direct Link**: https://www.toodoo.co.za/surfers-ball-2026/
-
-### Dodo Nyoka Live at ReedValley (Mossel Bay)
-- **Date & Time**: 2026-12-05 | 08:00 PM - 10:30 PM
-- **Venue & Town**: ReedValley Wine Estate, R327, Mossel Bay (Mossel Bay, Western Cape, ZA)
-- **Coordinates**: `-34.1611, 22.0289`
-- **Cost / Tickets**: R250 (R250 – R280 pp (Doors open 18:00, Show 20:00))
-- **Who It's For**: All Ages | **Setting**: Indoor
-- **Parking & Insider Tip**: Free secure estate parking on-site off the R327; arrive by 18:00 for restaurant seating.
-- **Summary**: High-energy Afrikaans pop and coastal party vibes as Dodo Nyoka performs live at ReedValley Wine Estate near Mossel Bay. Doors open at 18:00 for dinner and estate wine.
-- **Direct Link**: https://reedvalley.com/event/dodo-nyoka/
+- **Parking & Insider Tip**: On-site or nearby street parking in George.
+- **Summary**: Magical family Christmas experience at Step Aside Farm in George! Meet Santa Claus, fairies, and festive characters at an illuminated castle (final nights 18–20 December).
+- **Direct Link**: https://unclegeorgeparty.weebly.com/
 
 ### Outeniqua Kersmark 2026 (George Christmas Market) (George)
 - **Date & Time**: 2026-12-05 to 2026-12-19 | 09:00 AM - 05:00 PM
@@ -137,26 +87,6 @@
 - **Summary**: Follow the Yellow Brick Road in this colourful festive family pantomime of The Wizard of Oz at the historic George Arts Theatre.
 - **Direct Link**: https://www.toodoo.co.za/the-wizard-of-oz-at-the-george-arts-theatre/
 
-### The Festive Boma Market at ReedValley (December Edition) (Mossel Bay)
-- **Date & Time**: 2026-12-05T09:00:00 | 9:00 AM - 3:00 PM
-- **Venue & Town**: ReedValley Wine Farm, R327, Mossel Bay (Mossel Bay, Western Cape, ZA)
-- **Coordinates**: `-34.162, 22.025`
-- **Cost / Tickets**: Free Entry (R0)
-- **Who It's For**: All Ages, Families & Festive Shoppers | **Setting**: Outdoor
-- **Parking & Insider Tip**: Free secure estate parking on-site off the R327; arrive by 18:00 for restaurant seating.
-- **Summary**: The Boma Market is back at ReedValley Wine Farm on Saturday 5 December (9:00 AM – 3:00 PM) for a festive summer celebration! Browse dozens of local artisan stalls, handmade Christmas gifts, gourmet food, estate wines, and live music.
-- **Direct Link**: https://www.reedvalley.com
-
-### Vine & Voyage Knysna: Hop-On Hop-Off Boat Wine Tasting (Knysna)
-- **Date & Time**: 2026-12-05T11:00:00 | 11:00 AM - 5:00 PM
-- **Venue & Town**: Thesen Islands Waterways, Knysna (Knysna, Western Cape, ZA)
-- **Coordinates**: `-34.0485, 23.0482`
-- **Cost / Tickets**: R450 ([{'item': 'Boat Transfers & Wine Tasting Pass (Strictly 18+)', 'cost': 'See Official Ticketing'}])
-- **Who It's For**: Adults (18+), Wine & Boating Enthusiasts | **Setting**: Outdoor
-- **Parking & Insider Tip**: Free on-site or street parking available in Knysna.
-- **Summary**: Experience Knysna's waterways with a luxury twist! Hop on and off boats travelling between selected private waterfront homes and tasting stations across Thesen Islands, sampling premier South African wine estates.
-- **Direct Link**: https://www.toodoo.co.za/vine-voyage-knysna/
-
 ### Uncle George Christmas Party at the Magical Castle (George)
 - **Date & Time**: 2026-12-05T17:00:00 to 2026-12-20T21:00:00 | 5:00 PM - 9:00 PM Nightly (5 – 20 Dec)
 - **Venue & Town**: Step Aside Farm, Blanco (George, Western Cape, ZA)
@@ -166,96 +96,6 @@
 - **Parking & Insider Tip**: Free on-site or street parking available in George.
 - **Summary**: Moms and Dads—book now for a fun-filled family evening out at Step Aside Farm in George! Meet Santa, the Fairy, and all their friends inside a magical illuminated castle from 5 to 20 December (5pm–9pm). Entry R20–R40 pp; limited seats per night!
 - **Direct Link**: https://unclegeorgeparty.weebly.com
-
-### December Beach Party (Mossel Bay)
-- **Date & Time**: 2026-12-05T18:00:00 | 6:00 PM - 11:00 PM
-- **Venue & Town**: Santos Beach (Mossel Bay, Western Cape, ZA)
-- **Coordinates**: `-34.1773, 22.1419`
-- **Cost / Tickets**: R150 ([{'item': 'General Admission', 'cost': 'R150.00'}, {'item': 'VIP Access', 'cost': 'R350.00'}])
-- **Who It's For**: All Ages | **Setting**: Outdoor/Indoor
-- **Parking & Insider Tip**: Free on-site or street parking available in Mossel Bay.
-- **Summary**: Start the December holidays with our annual beach party featuring local DJs.
-- **Direct Link**: https://mbayholiday.co.za/
-
-### Carpe Musicam! O Holy Night Christmas Concert Series (George)
-- **Date & Time**: 2026-12-06 to 2026-12-11 | 03:30 PM - 09:00 PM
-- **Venue & Town**: Sedgefield NGK (6 Dec 15:30) & Outeniqua High School George (11 Dec 19:00) (George, Western Cape, ZA)
-- **Coordinates**: `-33.9612, 22.451`
-- **Cost / Tickets**: R200 (R200 pp)
-- **Who It's For**: Family Friendly | **Setting**: Indoor
-- **Parking & Insider Tip**: Free on-site or street parking available in George.
-- **Summary**: Magical Christmas symphony and choral concert featuring over 80 local musicians from the Carpe Musicam! Concert Orchestra & Choir performing across Sedgefield, George, and Mossel Bay.
-- **Direct Link**: https://www.toodoo.co.za/carpe-musicam-o-holy-night-george-2026/
-
-### Oakhill Christmas Market on Thesen Island (Knysna)
-- **Date & Time**: 2026-12-06 | 10:00 AM - 03:00 PM
-- **Venue & Town**: Thesen Island, Knysna Lagoon (Knysna, Western Cape, ZA)
-- **Coordinates**: `-34.0488, 23.0482`
-- **Cost / Tickets**: Free Entry (R0)
-- **Who It's For**: Family Friendly | **Setting**: Outdoor
-- **Parking & Insider Tip**: Free on-site or street parking available in Knysna.
-- **Summary**: Beloved Knysna festive market on Thesen Island featuring bespoke handmade decor, Christmas wreaths, gourmet food stalls, and live acoustic music.
-- **Direct Link**: https://www.toodoo.co.za/oakhill-christmas-market/
-
-### The Sunday Social Market at Trail Kiosk (George)
-- **Date & Time**: 2026-12-06T09:00:00 | 9:00 AM - 2:00 PM (Also 6 Dec & 3 Jan)
-- **Venue & Town**: Trail Kiosk, Arbour Road (George, Western Cape, ZA)
-- **Coordinates**: `-33.9485, 22.4632`
-- **Cost / Tickets**: Free Entry (R0)
-- **Who It's For**: All Ages, Family, Trail Runners & Cyclists | **Setting**: Outdoor
-- **Parking & Insider Tip**: Free on-site or street parking available in George.
-- **Summary**: A relaxed first-Sunday-of-the-month outdoor social market at Trail Kiosk in Wilderness (next editions: Sunday 6 December 2026 & Sunday 3 January 2027), bringing together artisan food trucks, speciality coffee, local makers, acoustic music, and trail runners.
-- **Direct Link**: https://mbayholiday.co.za/
-
-### 2nd Annual George Musical Festival: Fill Up Thembalethu (George)
-- **Date & Time**: 2026-12-06T10:00:00 | 10:00 AM - 11:00 PM
-- **Venue & Town**: Thembalethu Stadium, George (George, Western Cape, ZA)
-- **Coordinates**: `-33.9985, 22.4765`
-- **Cost / Tickets**: R100 ([{'item': 'Festival Pass', 'cost': 'See Official Programme'}])
-- **Who It's For**: All Ages, Live Music Fans | **Setting**: Outdoor
-- **Parking & Insider Tip**: Free on-site or street parking available in George.
-- **Summary**: A full 13-hour summer celebration of live music, local artists, and community unity at Thembalethu Stadium in George on Sunday 6 December 2026.
-- **Direct Link**: https://www.toodoo.co.za/2nd-annual-george-musical-festival-fill-up-thembalethu/
-
-### Movies vs Music – The Show! (Angeline's Dance Academy) (Mossel Bay)
-- **Date & Time**: 2026-12-07T16:00:00 to 2026-12-08T19:00:00 | 4:00 PM (Mon 7 Dec & Tue 8 Dec)
-- **Venue & Town**: Mossel Bay Town Hall (Stadsaal), Marsh Street, Mossel Bay (Mossel Bay, Western Cape, ZA)
-- **Coordinates**: `-34.1833, 22.1417`
-- **Cost / Tickets**: R100 ([{'item': 'Show Admission', 'cost': 'Two Days: 7 & 8 December at 4:00 PM'}])
-- **Who It's For**: All Ages, Families & Dance Supporters | **Setting**: Indoor
-- **Parking & Insider Tip**: Free on-site or street parking available in Mossel Bay.
-- **Summary**: Two days of movie magic and chart-topping choreography at Mossel Bay Town Hall! Angeline's Dance Academy performers aged 3 to 18 bring iconic cinema scenes and hit soundtracks to life on 7 & 8 December at 4:00 PM.
-- **Direct Link**: https://www.toodoo.co.za/movies-vs-music-the-show/
-
-### Riaan Smit (Crimson House) Live in Wilderness + Open Mic Night (Wilderness)
-- **Date & Time**: 2026-12-10T19:00:00 | 7:00 PM till Late
-- **Venue & Town**: Wilderness Beach House Backpackers Lodge, Wilderness (Wilderness, Western Cape, ZA)
-- **Coordinates**: `-33.9938, 22.5715`
-- **Cost / Tickets**: R120 ([{'item': 'Live Show & Open Mic Competition', 'cost': 'See Venue Details'}])
-- **Who It's For**: Adults, Blues, Ska & Roots Music Fans | **Setting**: Indoor
-- **Parking & Insider Tip**: Free on-site or street parking available in Wilderness.
-- **Summary**: Frontman Riaan Smit of Crimson House brings his electrifying blend of gravel-voiced blues, swing, ska, cabaret, and roots music to Wilderness Beach House Backpackers on Thursday 10 December, complete with an Open Mic competition for local performers!
-- **Direct Link**: https://www.toodoo.co.za/riaan-smit-crimson-house-live-in-wilderness/
-
-### Refentse Live at ReedValley (Mossel Bay)
-- **Date & Time**: 2026-12-11 | 08:00 PM - 10:30 PM
-- **Venue & Town**: ReedValley Wine Estate, R327, Mossel Bay (Mossel Bay, Western Cape, ZA)
-- **Coordinates**: `-34.1611, 22.0289`
-- **Cost / Tickets**: R250 (R250 – R280 pp (Doors open 18:00, Show 20:00))
-- **Who It's For**: All Ages | **Setting**: Indoor
-- **Parking & Insider Tip**: Free secure estate parking on-site off the R327; arrive by 18:00 for restaurant seating.
-- **Summary**: Experience Refentse live and acoustic at ReedValley Wine Estate, performing beloved hits like Reisiger and Vuil Vanderbijl.
-- **Direct Link**: https://reedvalley.com/event/refentse/
-
-### PJ Powers Live at Blend Country Restaurant ('Behind the Voice') (Knysna)
-- **Date & Time**: 2026-12-11 | 07:30 PM - 10:00 PM
-- **Venue & Town**: Blend Country Restaurant & Pub, 18 George Rex Dr, Knysna (Knysna, Western Cape, ZA)
-- **Coordinates**: `-34.0545, 23.0695`
-- **Cost / Tickets**: R240 (R240 – R260 pp)
-- **Who It's For**: All Ages | **Setting**: Both
-- **Parking & Insider Tip**: Free on-site or street parking available in Knysna.
-- **Summary**: South African music icon PJ Powers ('Thandeka') shares her greatest songs, stories, and memories under the milkwood trees at Blend Country Restaurant in Knysna.
-- **Direct Link**: https://www.toodoo.co.za/pj-powers-live-at-blend-country-restaurant/
 
 ### The Gift Fair Knysna (10-Day Christmas Market) (Knysna)
 - **Date & Time**: 2026-12-11 to 2026-12-20 | 09:00 AM - 05:00 PM
@@ -267,55 +107,25 @@
 - **Summary**: Ten days of curated Christmas gifting, artisan crafts, specialty coffee, and festive treats in Knysna.
 - **Direct Link**: https://www.toodoo.co.za/the-gift-fair-knysna/
 
-### Dotsure George Tens Rugby & Netball Festival 2026 (George)
-- **Date & Time**: 2026-12-11T08:00:00 to 2026-12-13T22:00:00 | 8:00 AM - 10:00 PM (3-Day Summer Festival: 11–13 Dec)
-- **Venue & Town**: Outeniqua Park Stadium, George (George, Western Cape, ZA)
-- **Coordinates**: `-33.9585, 22.4682`
-- **Cost / Tickets**: R100 ([{'item': 'Day Spectator & Beer Tent Pass', 'cost': 'R100.00 pp'}, {'item': 'Netball Team Entry', 'cost': 'R2,500 per team'}, {'item': 'Rugby 10s Team Entry', 'cost': 'R5,000 per team'}])
-- **Who It's For**: All Ages, Sports Fans, Families & Holidaymakers | **Setting**: Outdoor
-- **Parking & Insider Tip**: Free on-site or street parking available in George.
-- **Summary**: One of the Garden Route's biggest December summer festivals! The Dotsure George Tens returns to Outeniqua Park Stadium from 11–13 December 2026 with social and competitive Rugby 10s, Fast-5s Netball, massive beer tent entertainment, food villages, and kiddies zones.
-- **Direct Link**: https://georgetens.co.za
-
-### ProDive Reef Clean-Up & Conservation Dive (Plettenberg Bay)
-- **Date & Time**: 2026-12-12 | 09:00 AM - 11:00 AM
-- **Venue & Town**: ProDive Shop, Beacon Island Resort, Plettenberg Bay (Plettenberg Bay, Western Cape, ZA)
-- **Coordinates**: `-34.0592, 23.3792`
-- **Cost / Tickets**: Free Entry (R0)
-- **Who It's For**: All Ages | **Setting**: Outdoor
-- **Parking & Insider Tip**: Free on-site or street parking available in Plettenberg Bay.
-- **Summary**: Hands-on marine conservation dive removing abandoned fishing lines, sinkers, and hooks from the Beacon Island reefs. Free entry and 50% off gear hire for qualified divers; newcomers can enquire about the One-Day Scuba Course.
-- **Direct Link**: https://www.toodoo.co.za/prodive-reef-clean-ups-clear-abandoned-fishing-gear-from-rocks/
-
-### Lest We Forget – A Choral Celebration (Hospice Plett) (Plettenberg Bay)
-- **Date & Time**: 2026-12-12 to 2026-12-13 | 06:30 PM - 08:30 PM
-- **Venue & Town**: St Peter's Anglican Church Hall, Plettenberg Bay (Plettenberg Bay, Western Cape, ZA)
-- **Coordinates**: `-34.0535, 23.3725`
-- **Cost / Tickets**: R150 (R150 pp (In aid of Hospice Plett; doors open 17:45))
-- **Who It's For**: All Ages | **Setting**: Indoor
-- **Parking & Insider Tip**: Free on-site or street parking available in Plettenberg Bay.
-- **Summary**: The Seaside Choristers and Musicians perform an uplifting summer repertoire ranging from Elgar and Mozart to Gershwin, Karl Jenkins, Billy Joel, and Toto in support of Hospice Plett.
-- **Direct Link**: https://www.toodoo.co.za/lest-we-forget-a-choral-celebration/
-
-### Garden Route Rare Plant Festival 2026 (George)
-- **Date & Time**: 2026-12-12 to 2026-12-13 | 09:00 AM - 03:00 PM
-- **Venue & Town**: Garden Route Botanical Garden, 49 Caledon St, George (George, Western Cape, ZA)
-- **Coordinates**: `-33.9478, 22.4642`
+### Fun4u Fun Fair at Hart & Bosch Village (Hartenbos)
+- **Date & Time**: 2026-12-11 to 2027-01-03 | 10:00 AM - 08:00 PM
+- **Venue & Town**: Hart & Bosch Village, R102, Hartenbos (Hartenbos, Western Cape, ZA)
+- **Coordinates**: `-34.1265, 22.1045`
 - **Cost / Tickets**: Free Entry (R0)
 - **Who It's For**: Family Friendly | **Setting**: Outdoor
-- **Parking & Insider Tip**: Free on-site or street parking available in George.
-- **Summary**: Explore rare and unusual succulents, indigenous orchids, flowering fynbos, and collector botanical specimens at the scenic Garden Route Botanical Garden in George. Free entry to the plant sale area.
-- **Direct Link**: https://www.toodoo.co.za/garden-route-rare-plant-festival-2026/
+- **Parking & Insider Tip**: On-site or nearby street parking in Hartenbos.
+- **Summary**: Travelling festive amusement park at Hart & Bosch Village in Hartenbos! Enjoy thrilling family rides (R20–R80 per ride), carnival treats, and holiday fun daily from 10:00 to 20:00 (closed Christmas Day).
+- **Direct Link**: https://linktr.ee/fun4ufunfair
 
-### The Art of Christmas – Art & Makers' Market (George)
-- **Date & Time**: 2026-12-12 to 2026-12-16 | 10:00 AM - 06:00 PM
-- **Venue & Town**: The George Museum, Courtenay St, George (George, Western Cape, ZA)
-- **Coordinates**: `-33.9585, 22.4578`
+### The Market @ Transnet Transport Museum (with Free Train Museum Entry) (George)
+- **Date & Time**: 2026-12-11 to 2027-01-02 | 09:00 AM - 06:00 PM
+- **Venue & Town**: Outeniqua Transport Museum, 2 Mission St, George (George, Western Cape, ZA)
+- **Coordinates**: `-33.9645, 22.4632`
 - **Cost / Tickets**: Free Entry (R0)
-- **Who It's For**: Family Friendly | **Setting**: Indoor
-- **Parking & Insider Tip**: Free on-site or street parking available in George.
-- **Summary**: Five-day indoor Christmas art and makers' market at The George Museum featuring original South African artwork, handmade festive gifts, and the Visual Expressions Competition Art Exhibition.
-- **Direct Link**: https://www.toodoo.co.za/the-art-of-christmas-george-2026/
+- **Who It's For**: Family Friendly | **Setting**: Both
+- **Parking & Insider Tip**: On-site or nearby street parking in George.
+- **Summary**: Daily festive holiday market at the Outeniqua Transport Museum in George! Includes FREE entry to the historic steam train museum, homemade ginger beer, fudge, rusks, food court, kids' jumping castle, live music, and big-screen sport.
+- **Direct Link**: https://wa.me/27786962529
 
 ### Let's Love Local Festive Gift Market at Redberry Farm (George)
 - **Date & Time**: 2026-12-12 to 2027-01-02 | 09:00 AM - 04:00 PM
@@ -327,135 +137,15 @@
 - **Summary**: Shop local artisan gifts, summer fashion, and festive treats at Redberry Farm in George while the kids enjoy strawberry picking, the mini train, and the giant hedge maze.
 - **Direct Link**: https://www.toodoo.co.za/lets-love-local-gift-market-2026/
 
-### Jakkalberry Extreme Cycle Race 2026 (Redberry to Jakkalsvlei) (George)
-- **Date & Time**: 2026-12-12 | 06:00 AM - 01:00 PM
-- **Venue & Town**: Start: Redberry Farm (George) to Finish: Jakkalsvlei Winery (Herbertsdale) (George, Western Cape, ZA)
-- **Coordinates**: `-33.9412, 22.3985`
-- **Cost / Tickets**: R350 (R350 per rider)
-- **Who It's For**: All Ages | **Setting**: Outdoor
-- **Parking & Insider Tip**: Free on-site or street parking available in George.
-- **Summary**: Scenic mountain bike race connecting two Garden Route icons: pedalling from Redberry Farm in Blanco, George across the Outeniqua foothills to finish at Jakkalsvlei Private Cellar near Herbertsdale.
-- **Direct Link**: https://www.toodoo.co.za/jakkalberry-extreme-cycle-race-2026/
-
-### George Culture, Arts & Sports Festival 2026 (George)
-- **Date & Time**: 2026-12-12 to 2026-12-16 | 08:00 AM - 06:00 PM
-- **Venue & Town**: Outeniqua Park, Unity Park & Garden Route Botanical Garden, George (George, Western Cape, ZA)
-- **Coordinates**: `-33.9631, 22.4614`
+### Die Bushlapa Musiekfees 2026 (Herolds Bay) (George)
+- **Date & Time**: 2026-12-13 to 2027-01-04 | 09:00 AM - 11:00 PM
+- **Venue & Town**: Die Bush Lapa, Herolds Bay Road, George (George, Western Cape, ZA)
+- **Coordinates**: `-34.0412, 22.3885`
 - **Cost / Tickets**: Free Entry (R0)
-- **Who It's For**: Family Friendly | **Setting**: Both
-- **Parking & Insider Tip**: Free on-site or street parking available in George.
-- **Summary**: Five-day community celebration of local culture, visual arts, live performances, and summer sports tournaments across George.
-- **Direct Link**: https://www.toodoo.co.za/george-culture-arts-sports-festival-2026/
-
-### George Padel Festival 2026 at Virgin Active Padel Club (George)
-- **Date & Time**: 2026-12-12T08:00:00 | 8:00 AM (Beginners), 10:00 AM (Intermediate) & 12:00 PM (Mix Doubles)
-- **Venue & Town**: Virgin Active Padel Club, 27 York Street, George (George, Western Cape, ZA)
-- **Coordinates**: `-33.9644, 22.4597`
-- **Cost / Tickets**: R350 ([{'item': 'Player Tournament Entry', 'cost': 'R350.00 per player'}, {'item': 'Spectators', 'cost': 'Free Entry'}])
-- **Who It's For**: Padel Players, Sports Fans & Families | **Setting**: Outdoor
-- **Parking & Insider Tip**: Free on-site or street parking available in George.
-- **Summary**: Play. Connect. Enjoy! Part of the George Culture, Art & Sport Festival 2026, the George Padel Festival hosts Beginners Mix Americano (08:00), Intermediate Mix Americano (10:00), and Intermediate Mix Doubles (12:00) at Virgin Active Padel Club.
-- **Direct Link**: https://www.toodoo.co.za/george-padel-festival-2026/
-
-### George Lights Festival (George)
-- **Date & Time**: 2026-12-12T18:00:00 | 6:00 PM - 10:00 PM
-- **Venue & Town**: York Street, George (George, Western Cape, ZA)
-- **Coordinates**: `-33.961, 22.458`
-- **Cost / Tickets**: Free Entry (R0)
-- **Who It's For**: All Ages | **Setting**: Outdoor/Indoor
-- **Parking & Insider Tip**: Free on-site or street parking available in George.
-- **Summary**: The annual switching on of the Christmas lights! A massive street festival featuring local vendors, live music, kids entertainment, and a festive parade.
-- **Direct Link**: https://mbayholiday.co.za/
-
-### Riaan Benadé Live at ReedValley (Mossel Bay)
-- **Date & Time**: 2026-12-13 | 08:00 PM - 10:30 PM
-- **Venue & Town**: ReedValley Wine Estate, R327, Mossel Bay (Mossel Bay, Western Cape, ZA)
-- **Coordinates**: `-34.1611, 22.0289`
-- **Cost / Tickets**: R250 (R250 – R300 pp (Doors open 18:00, Show 20:00))
-- **Who It's For**: All Ages | **Setting**: Indoor
-- **Parking & Insider Tip**: Free secure estate parking on-site off the R327; arrive by 18:00 for restaurant seating.
-- **Summary**: Sing along to Spontaan, Vat My Hoër, and all of Riaan Benadé's chart-topping hits live at ReedValley Wine Estate in Mossel Bay.
-- **Direct Link**: https://reedvalley.com/event/riaan-benade-2/
-
-### The Equine Reset – Horse Yoga, Tai Chi & Picnic (Wilderness)
-- **Date & Time**: 2026-12-13 | 09:00 AM - 12:00 PM
-- **Venue & Town**: Anchor Park Equestrian Estate, Wilderness (Wilderness, Western Cape, ZA)
-- **Coordinates**: `-33.9885, 22.5892`
-- **Cost / Tickets**: R550 (R550 pp (Includes 75-min equine yoga/tai chi & 75-min estate picnic))
-- **Who It's For**: All Ages | **Setting**: Outdoor
-- **Parking & Insider Tip**: Free on-site or street parking available in Wilderness.
-- **Summary**: Recharge in nature at Anchor Park Equestrian Estate in Wilderness with a guided 75-minute yoga and tai chi session alongside gentle horses, followed by a peaceful 75-minute picnic.
-- **Direct Link**: https://www.toodoo.co.za/the-equine-reset/
-
-### Mel die Storieverteller Live at ReedValley (Mossel Bay)
-- **Date & Time**: 2026-12-14 | 08:00 PM - 10:00 PM
-- **Venue & Town**: ReedValley Wine Estate, R327, Mossel Bay (Mossel Bay, Western Cape, ZA)
-- **Coordinates**: `-34.1611, 22.0289`
-- **Cost / Tickets**: R200 (R200 – R220 pp (Doors open 18:00, Show 20:00))
-- **Who It's For**: Adults Only | **Setting**: Indoor
-- **Parking & Insider Tip**: Free secure estate parking on-site off the R327; arrive by 18:00 for restaurant seating.
-- **Summary**: An evening of sharp Afrikaans humour, relatable stories, and festive laughter with Mel die Storieverteller at ReedValley.
-- **Direct Link**: https://reedvalley.com/event/mel-die-storieverteller/
-
-### Festive Family Christmas Market at St Thomas Methodist Church Plett (Plettenberg Bay)
-- **Date & Time**: 2026-12-15T09:00:00 | 9:00 AM - 3:00 PM
-- **Venue & Town**: St Thomas Methodist Church, 1 Muller Street, Plettenberg Bay (Plettenberg Bay, Western Cape, ZA)
-- **Coordinates**: `-34.0532, 23.3712`
-- **Cost / Tickets**: Free Entry (R0)
-- **Who It's For**: All Ages, Families & Holidaymakers | **Setting**: Both
-- **Parking & Insider Tip**: Free on-site or street parking available in Plettenberg Bay.
-- **Summary**: Celebrate the public holiday week in Plettenberg Bay at the Festive Family Christmas Market on Tuesday 15 December! Stock up on handmade Christmas gifts, home-baked treats, coastal crafts, pancakes, and family fun.
-- **Direct Link**: https://mbayholiday.co.za/
-
-### Secret Sunset Silent Disco on Wilderness Common (Wilderness)
-- **Date & Time**: 2026-12-16 | 06:30 PM - 08:00 PM
-- **Venue & Town**: Wilderness Common, Wilderness Village (Wilderness, Western Cape, ZA)
-- **Coordinates**: `-33.9942, 22.5752`
-- **Cost / Tickets**: R180 (R180 pp (Wireless headphones included))
-- **Who It's For**: Family Friendly | **Setting**: Outdoor
-- **Parking & Insider Tip**: Free on-site or street parking available in Wilderness.
-- **Summary**: Slip on wireless headphones and dance as the sun sets over Wilderness Village during this joyful 90-minute guided silent disco on the Wilderness Common.
-- **Direct Link**: https://www.toodoo.co.za/secret-sunset-silent-disco-wilderness-common/
-
-### Jan Blohm Live in Wilderness (Anew Hotel) (Wilderness)
-- **Date & Time**: 2026-12-16 | 08:00 PM - 10:30 PM
-- **Venue & Town**: The Anew Hotel Wilderness (Wilderness, Western Cape, ZA)
-- **Coordinates**: `-33.9938, 22.574`
-- **Cost / Tickets**: R200 (R200 pp)
-- **Who It's For**: All Ages | **Setting**: Indoor
-- **Parking & Insider Tip**: Free on-site or street parking available in Wilderness.
-- **Summary**: Jan Blohm brings his signature Afrikaans rock, poetry, and personal stories to The Anew Hotel in the heart of Wilderness.
-- **Direct Link**: https://www.toodoo.co.za/jan-blohm-in-wilderness/
-
-### Barrington's 8th Annual Wine Festival in Plett (Plettenberg Bay)
-- **Date & Time**: 2026-12-16 | 01:00 PM - 07:00 PM
-- **Venue & Town**: Barrington's, Piesang Valley Rd, Plettenberg Bay (Plettenberg Bay, Western Cape, ZA)
-- **Coordinates**: `-34.0598, 23.3612`
-- **Cost / Tickets**: R550 (R550 pp (Includes tasting glass & wine tastings))
-- **Who It's For**: Adults Only | **Setting**: Both
-- **Parking & Insider Tip**: Free on-site or street parking available in Plettenberg Bay.
-- **Summary**: Celebrate the start of the Plettenberg Bay summer holidays at Barrington's 8th Annual Wine Festival showcasing top South African wine estates, craft beer, and artisanal food.
-- **Direct Link**: https://www.toodoo.co.za/barringtons-wine-festival-in-plett-wednesday-16-december-2026/
-
-### ATKV Kersfees Mark (Hartenbos)
-- **Date & Time**: 2026-12-16T09:00:00 | 9:00 AM - 5:00 PM
-- **Venue & Town**: ATKV Hartenbos (Hartenbos, Western Cape, ZA)
-- **Coordinates**: `-34.1132, 22.1177`
-- **Cost / Tickets**: Free Entry (R0)
-- **Who It's For**: All Ages | **Setting**: Outdoor/Indoor
-- **Parking & Insider Tip**: Ample parking around ATKV Hartenbos & Kompanjielaan; walkable from beachfront units.
-- **Summary**: A massive festive holiday market featuring handmade gifts, traditional South African bakes, boerewors rolls, and a festive holiday atmosphere right by the beach.
-- **Direct Link**: https://mbayholiday.co.za/
-
-### Watershed Live at ReedValley (Mossel Bay)
-- **Date & Time**: 2026-12-17 | 08:00 PM - 10:30 PM
-- **Venue & Town**: ReedValley Wine Estate, R327, Mossel Bay (Mossel Bay, Western Cape, ZA)
-- **Coordinates**: `-34.1611, 22.0289`
-- **Cost / Tickets**: R320 (R320 – R350 pp (Doors open 18:00, Show 20:00))
-- **Who It's For**: All Ages | **Setting**: Indoor
-- **Parking & Insider Tip**: Free secure estate parking on-site off the R327; arrive by 18:00 for restaurant seating.
-- **Summary**: Iconic South African acoustic rock band Watershed performs Indigo Girl, Letters, and Fine Way live at ReedValley Wine Estate.
-- **Direct Link**: https://reedvalley.com/event/watershed-2/
+- **Who It's For**: Family Friendly | **Setting**: Indoor
+- **Parking & Insider Tip**: On-site or nearby street parking in George.
+- **Summary**: Annual summer music festival at Die Bush Lapa near Herolds Bay and George Airport, featuring daily festive markets, traditional bushvelder hospitality, and top Afrikaans live music performances.
+- **Direct Link**: https://www.toodoo.co.za/die-bushlap-musiekfees-2026/
 
 ### Springbok Nude Girls Live at ReedValley (Mossel Bay)
 - **Date & Time**: 2026-12-18 | 08:00 PM - 10:30 PM
@@ -476,6 +166,116 @@
 - **Parking & Insider Tip**: Free on-site or street parking available in Great Brak River.
 - **Summary**: Bring your flamingos, lilos, and inflatables to the tranquil Great Brak River lagoon at Suiderkruis Beach for Float Fest SA! Featuring live summer music, food stalls, and family lagoon fun.
 - **Direct Link**: https://www.toodoo.co.za/float-fest-groot-brak-2026/
+
+### Atlantic Rail Festive Steam Train Trips (Hartenbos) (Hartenbos)
+- **Date & Time**: 2026-12-18 to 2027-01-05 | 09:00 AM - 12:00 PM
+- **Venue & Town**: Hennies Hartenbos (Old Train Station), Hartenbos (Hartenbos, Western Cape, ZA)
+- **Coordinates**: `-34.1238, 22.1072`
+- **Cost / Tickets**: R250 (From R250 pp (Multiple festive departures from Hartenbos Old Station))
+- **Who It's For**: Family Friendly | **Setting**: Both
+- **Parking & Insider Tip**: On-site or nearby street parking in Hartenbos.
+- **Summary**: All aboard the classic heritage train departing from the Old Train Station at Hennies Hartenbos for a scenic coastal rail excursion along the Mossel Bay & Hartenbos coastline.
+- **Direct Link**: https://visitmosselbay.co.za/event/atlantic-rail-trips-this-december-2026/2026-12-18/
+
+### Brinkleys Festive Christmas Market (Little Brak River) (Little Brak River)
+- **Date & Time**: 2026-12-18 to 2027-01-02 | 09:00 AM - 02:00 PM
+- **Venue & Town**: Brinkleys River Village, Klein-Brakrivier (Little Brak River, Western Cape, ZA)
+- **Coordinates**: `-34.0912, 22.1482`
+- **Cost / Tickets**: Free Entry (R0)
+- **Who It's For**: Family Friendly | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Little Brak River.
+- **Summary**: Festive summer market dates at Brinkleys River Village in Little Brak River featuring homemade bakes, coastal crafts, organic produce, and family lawn seating.
+- **Direct Link**: https://visitmosselbay.co.za/event/brinkleys-christmas-market-2/2026-12-18/
+
+### Gin in the Garden @ Café Gannet (Mossel Bay)
+- **Date & Time**: 2026-12-18 to 2027-01-05 | 10:00 AM - 05:00 PM
+- **Venue & Town**: Café Gannet, 1 Market St (Dias Museum Precinct), Mossel Bay (Mossel Bay, Western Cape, ZA)
+- **Coordinates**: `-34.1818, 22.1419`
+- **Cost / Tickets**: Free Entry (R0)
+- **Who It's For**: All Ages | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Mossel Bay.
+- **Summary**: Relax in the sunny coastal courtyard of Café Gannet overlooking Santos bay with curated South African craft gin tastings, botanical pairings, and fresh Mossel Bay oysters.
+- **Direct Link**: https://visitmosselbay.co.za/event/gin-in-the-garden/2026-12-18/
+
+### Hartenbos Festive Night Market (Onderbos Street) (Hartenbos)
+- **Date & Time**: 2026-12-18 to 2026-12-23 | 04:00 PM - 10:00 PM
+- **Venue & Town**: Onderbos Street, Hartenbos (Hartenbos, Western Cape, ZA)
+- **Coordinates**: `-34.1248, 22.1062`
+- **Cost / Tickets**: Free Entry (R0)
+- **Who It's For**: Family Friendly | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Hartenbos.
+- **Summary**: Evening street market in the heart of Hartenbos on Friday 18 December and Wednesday 23 December from 16:00 to 22:00 with street food, fairy lights, live buskers, and holiday crafts.
+- **Direct Link**: https://visitmosselbay.co.za/event/hartenbos-night-market-2026/
+
+### Mysteries, Mayhem, Crimes & Ghosts of Mossel Bay Night Walk (Mossel Bay)
+- **Date & Time**: 2026-12-18 | 06:00 PM - 08:00 PM
+- **Venue & Town**: Dias Museum Complex Gate, Market St, Mossel Bay (Mossel Bay, Western Cape, ZA)
+- **Coordinates**: `-34.1818, 22.1419`
+- **Cost / Tickets**: R150 (WhatsApp 066 227 6485 to book (South Cape Promotions))
+- **Who It's For**: Family Friendly | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Mossel Bay.
+- **Summary**: Join South Cape Promotions for an atmospheric twilight heritage and ghost walk through historic Mossel Bay uncovering shipwrecks, mysteries, and centuries-old legends.
+- **Direct Link**: https://visitmosselbay.co.za/event/crimes-and-ghosts-tour/
+
+### Jam Night at Wilderness Beach House Backpackers (Wilderness)
+- **Date & Time**: 2026-12-18 | 06:00 PM - 09:00 PM
+- **Venue & Town**: Wilderness Beach House Backpackers, Wilderness (Wilderness, Western Cape, ZA)
+- **Coordinates**: `-33.9945, 22.5782`
+- **Cost / Tickets**: Free Entry (R0)
+- **Who It's For**: All Ages | **Setting**: Both
+- **Parking & Insider Tip**: On-site or nearby street parking in Wilderness.
+- **Summary**: Open collaborative coastal jam night in Wilderness hosted by Josh Roxton, welcoming singers, guitarists, drummers, and music lovers with ocean views.
+- **Direct Link**: https://www.toodoo.co.za/jam-night-at-wilderness-beach-house-backpackers/
+
+### The Ocean Blue Film Festival by Billabong @ Hobie Beach (Plettenberg Bay)
+- **Date & Time**: 2026-12-18 | 06:00 PM - 09:30 PM
+- **Venue & Town**: Hobie Beach, Central Beach Rd, Plettenberg Bay (Plettenberg Bay, Western Cape, ZA)
+- **Coordinates**: `-34.0585, 23.3775`
+- **Cost / Tickets**: R100 (R100 pp (Proceeds support the Sabrina Love Foundation; Film starts 19:45))
+- **Who It's For**: Family Friendly | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Plettenberg Bay.
+- **Summary**: Open-air beach cinema on Hobie Beach in Plettenberg Bay screening 'GUTS – A Female Expedition Through Africa' under the stars in aid of the Sabrina Love Foundation.
+- **Direct Link**: https://www.toodoo.co.za/the-ocean-blue-film-festival-presented-by-billabong-hobie-beach/
+
+### Musiekpret Musical Quiz Night @ Fairy Knowe Hotel (Wilderness)
+- **Date & Time**: 2026-12-18 | 06:00 PM - 09:30 PM
+- **Venue & Town**: Fairy Knowe Hotel, Dumbleton Rd, Wilderness (Wilderness, Western Cape, ZA)
+- **Coordinates**: `-33.9895, 22.6042`
+- **Cost / Tickets**: R200 (R200 per adult | R1440 per table of 8 | Kids under 12 Free)
+- **Who It's For**: Family Friendly | **Setting**: Indoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Wilderness.
+- **Summary**: Interactive Afrikaans and English musical game show and team quiz night on the banks of the Touws River at Fairy Knowe Hotel in Wilderness.
+- **Direct Link**: https://www.toodoo.co.za/musiekpret-fairy-knowe-wilderness/
+
+### Tropical Beach Roller-Skating Party @ Rollercade George (George)
+- **Date & Time**: 2026-12-18 to 2026-12-20 | 07:00 PM - 09:00 PM
+- **Venue & Town**: Rollercade George, Outeniqua Lifestyle Centre, George (George, Western Cape, ZA)
+- **Coordinates**: `-33.9785, 22.4725`
+- **Cost / Tickets**: R200 (R200 pp (Adults & Kids; Prizes for best tropical outfit))
+- **Who It's For**: Family Friendly | **Setting**: Indoor
+- **Parking & Insider Tip**: On-site or nearby street parking in George.
+- **Summary**: Indoor tropical beach-themed roller-skating party at Rollercade George from 18–20 December! Great rain-safe evening fun for kids, teens, and parents.
+- **Direct Link**: https://www.toodoo.co.za/tropical-beach-party-at-rollercade-george/
+
+### Seth Cort Live @ Pollock's Pizza Café Wilderness (Wilderness)
+- **Date & Time**: 2026-12-18 | 07:00 PM - 10:00 PM
+- **Venue & Town**: Pollock's Pizza Café, Milkwood Village, Beacon Rd, Wilderness (Wilderness, Western Cape, ZA)
+- **Coordinates**: `-33.9942, 22.5752`
+- **Cost / Tickets**: Free Entry (R0)
+- **Who It's For**: Family Friendly | **Setting**: Both
+- **Parking & Insider Tip**: On-site or nearby street parking in Wilderness.
+- **Summary**: Live acoustic Friday night session with Seth Cort under the milkwood trees at Pollock's Pizza Café in Wilderness with wood-fired pizza and craft beer.
+- **Direct Link**: https://wa.me/27834437045
+
+### Arno Carstens Band & Jan Blohm Live @ Blend Knysna (Knysna)
+- **Date & Time**: 2026-12-18 | 07:00 PM - 10:30 PM
+- **Venue & Town**: Blend Country Restaurant, 18 George Rex Dr, Knysna (Knysna, Western Cape, ZA)
+- **Coordinates**: `-34.0545, 23.0695`
+- **Cost / Tickets**: R300 (From R300 pp via Quicket (Better Live Summer Series))
+- **Who It's For**: All Ages | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Knysna.
+- **Summary**: Double-header rock night under the trees at Blend Country Restaurant in Knysna featuring South African icons Arno Carstens Band and Jan Blohm.
+- **Direct Link**: https://www.quicket.co.za/
 
 ### Betify GrootFees Hartenbos 2026 (Summer Concert Series) (Hartenbos)
 - **Date & Time**: 2026-12-19 to 2026-12-31 | 06:00 PM - 11:30 PM
@@ -507,6 +307,86 @@
 - **Summary**: Outdoor summer river festival featuring vinyl DJs, deep house music, cocktails, and river floaties on the banks of the Goukamma River between Sedgefield and Knysna.
 - **Direct Link**: https://www.toodoo.co.za/wet-n-wild-at-blackwaters-river-lodge/
 
+### Bloudam Mountain Stream Hike & Pancakes at Old Toll House (George)
+- **Date & Time**: 2026-12-19 | 08:00 AM - 12:30 PM
+- **Venue & Town**: Old Toll House, Historic Montagu Pass, George (George, Western Cape, ZA)
+- **Coordinates**: `-33.9185, 22.4265`
+- **Cost / Tickets**: R150 (R150 pp (Includes guided hike & traditional pancakes at the historic Old Toll House))
+- **Who It's For**: Family Friendly | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in George.
+- **Summary**: Family-friendly guided Outeniqua mountain hike with Venture Butik featuring mountain stream swimming at Bloudam followed by warm pancakes at the historic 1847 Old Toll House on Montagu Pass.
+- **Direct Link**: https://www.toodoo.co.za/bloudam-adventure-pancakes-at-old-toll-house/
+
+### Made in the Bay Holiday Makers Market @ Market Café (Mossel Bay)
+- **Date & Time**: 2026-12-19 | 09:00 AM - 08:30 PM
+- **Venue & Town**: Market Café, 8 Market Street, Mossel Bay (Mossel Bay, Western Cape, ZA)
+- **Coordinates**: `-34.1825, 22.1445`
+- **Cost / Tickets**: Free Entry (R0)
+- **Who It's For**: Family Friendly | **Setting**: Both
+- **Parking & Insider Tip**: On-site or nearby street parking in Mossel Bay.
+- **Summary**: Curated Mossel Bay makers' market at Market Café featuring locally handcrafted ceramics, coastal jewellery, art prints, and Christmas gifts across both morning and twilight sessions.
+- **Direct Link**: https://www.toodoo.co.za/made-in-the-bay-holiday-pop-up-at-market-cafe/
+
+### Morning with the Owls @ Garden Route Birds of Prey Rehab Centre (George)
+- **Date & Time**: 2026-12-19 | 10:00 AM - 12:30 PM
+- **Venue & Town**: Garden Route Birds of Prey Rehab Centre, Botanical Garden, George (George, Western Cape, ZA)
+- **Coordinates**: `-33.9478, 22.4642`
+- **Cost / Tickets**: R300 (R300 pp (Supports raptor conservation & rehabilitation))
+- **Who It's For**: Family Friendly | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in George.
+- **Summary**: Up-close educational conservation morning in George where visitors meet rescued owls and raptors, take photographs, and support bird-of-prey rehabilitation.
+- **Direct Link**: https://www.toodoo.co.za/morning-with-the-owls-at-garden-route-birds-of-prey-rehab-centre/
+
+### Groot Brak Summer Festival 2026 (Great Brak River)
+- **Date & Time**: 2026-12-19 | 10:00 AM - 09:00 PM
+- **Venue & Town**: Great Brak River Secondary School Grounds, Great Brak River (Great Brak River, Western Cape, ZA)
+- **Coordinates**: `-34.0365, 22.2225`
+- **Cost / Tickets**: R50 (Family community festival with stalls, entertainment & music)
+- **Who It's For**: Family Friendly | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Great Brak River.
+- **Summary**: Full-day Great Brak River community summer festival with food stalls, kids' rides, local crafts, and live evening entertainment.
+- **Direct Link**: https://visitmosselbay.co.za/event/groot-brak-festival/
+
+### Carols by Candlelight & Night Market @ Milkwood Village (Wilderness)
+- **Date & Time**: 2026-12-19 | 05:00 PM - 09:30 PM
+- **Venue & Town**: Milkwood Village, Beacon Rd, Wilderness (Wilderness, Western Cape, ZA)
+- **Coordinates**: `-33.9942, 22.5752`
+- **Cost / Tickets**: Free Entry (R0)
+- **Who It's For**: Family Friendly | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Wilderness.
+- **Summary**: Magical festive evening under the ancient milkwood trees in Wilderness! Browse night market stalls from 17:00, grab wood-fired pizza and artisan treats, and sing along at Carols by Candlelight from 20:00.
+- **Direct Link**: https://www.toodoo.co.za/carols-by-candlelight-night-market/
+
+### The Goods Shed Festive Night Market (Mossel Bay)
+- **Date & Time**: 2026-12-19 | 05:00 PM - 10:00 PM
+- **Venue & Town**: The Goods Shed Indoor Market, Bland St, Mossel Bay (Mossel Bay, Western Cape, ZA)
+- **Coordinates**: `-34.1838, 22.1492`
+- **Cost / Tickets**: Free Entry (R0)
+- **Who It's For**: Family Friendly | **Setting**: Indoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Mossel Bay.
+- **Summary**: Special Saturday night festive market at The Goods Shed in Mossel Bay featuring indoor food trucks, craft beer & gin bars, live music, and over 80 gift stalls.
+- **Direct Link**: https://visitmosselbay.co.za/event/goods-shed-night-market-2026/
+
+### Daan-Louis Gerber Live + Pizza & Wine Special @ Pollock's Blanco (George)
+- **Date & Time**: 2026-12-19 | 07:00 PM - 10:00 PM
+- **Venue & Town**: Pollock's Pizza Café, 6 Montagu St, Blanco, George (George, Western Cape, ZA)
+- **Coordinates**: `-33.9455, 22.4125`
+- **Cost / Tickets**: Free Entry (R0)
+- **Who It's For**: Family Friendly | **Setting**: Indoor
+- **Parking & Insider Tip**: On-site or nearby street parking in George.
+- **Summary**: Saturday night live music with Daan-Louis Gerber at Pollock's Pizza Café in Blanco, George—plus get a selected bottle of wine for just R65 when ordering any wood-fired pizza!
+- **Direct Link**: https://wa.me/27834437045
+
+### Mathys Roets Live at ReedValley (Mossel Bay)
+- **Date & Time**: 2026-12-19 | 08:00 PM - 10:30 PM
+- **Venue & Town**: ReedValley Wine Estate, R327, Mossel Bay (Mossel Bay, Western Cape, ZA)
+- **Coordinates**: `-34.1611, 22.0289`
+- **Cost / Tickets**: R240 (From R240 pp (Doors open 18:00, Show 20:00))
+- **Who It's For**: All Ages | **Setting**: Indoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Mossel Bay.
+- **Summary**: Intimate storytelling and deep baritone ballads with Mathys Roets performing Leonard Cohen, Koos du Plessis, and original favourites at ReedValley.
+- **Direct Link**: https://visitmosselbay.co.za/event/mathys-roets-live-at-reedvalley/
+
 ### The Parlotones Live at Glenhoff Stube & Tapas (Mossel Bay)
 - **Date & Time**: 2026-12-20 | 07:00 PM - 10:30 PM
 - **Venue & Town**: Glenhoff Stube & Tapas, Mossel Bay (Mossel Bay, Western Cape, ZA)
@@ -537,6 +417,66 @@
 - **Summary**: Iconic Garden Route mountain-to-sea trail running adventure descending from the indigenous Knysna forests to a festive waterfront finish line on Thesen Island.
 - **Direct Link**: https://www.visitknysna.co.za/
 
+### Punt in die Wind Kunstefees (Mosselbaai Stadsaal) (Mossel Bay)
+- **Date & Time**: 2026-12-20 to 2026-12-26 | 10:00 AM - 10:30 PM
+- **Venue & Town**: Mossel Bay Town Hall (Stadsaal), Marsh St, Mossel Bay (Mossel Bay, Western Cape, ZA)
+- **Coordinates**: `-34.1831, 22.1461`
+- **Cost / Tickets**: R180 (From R180 pp per show (Featuring Steve Hofmeyr, Marion Holm, Margit Meyer-Rödenbeck, Mel die Storieverteller, Jak de Priester, Bobby van Jaarsveld, Hannes van Wyk & Klipwerf Orkes))
+- **Who It's For**: Family Friendly | **Setting**: Indoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Mossel Bay.
+- **Summary**: Week-long Afrikaans arts, theatre, comedy, and music festival at the Mossel Bay Town Hall featuring Steve Hofmeyr (20 Dec), Marion Holm & Mel die Storieverteller (21 Dec), Liewe Heksie & Jak de Priester (22 Dec), Willem Botha & Bobby van Jaarsveld (23 Dec), Hannes van Wyk (24 Dec), and Klipwerf Orkes (26 Dec).
+- **Direct Link**: https://visitmosselbay.co.za/event/punt-in-die-wind/
+
+### Alan & Shelley Live Sunday Session @ Cornerstone Creek Hoekwil (Wilderness)
+- **Date & Time**: 2026-12-20 | 11:00 AM - 04:00 PM
+- **Venue & Town**: Cornerstone Creek Restaurant, Hoekwil, Wilderness (Wilderness, Western Cape, ZA)
+- **Coordinates**: `-33.9685, 22.6254`
+- **Cost / Tickets**: Free Entry (R0)
+- **Who It's For**: Family Friendly | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Wilderness.
+- **Summary**: Lazy Sunday country lunch with live acoustic harmonies from Alan & Shelley at Cornerstone Creek in scenic Hoekwil above Wilderness.
+- **Direct Link**: https://www.toodoo.co.za/alan-shelley-live-music-at-cornerstone-creek/
+
+### Lights & Lanterns + Simply Rusks Night Market (Great Brak River) (Great Brak River)
+- **Date & Time**: 2026-12-20 | 06:00 PM - 09:00 PM
+- **Venue & Town**: 39 Long Street, Great Brak River Village (Great Brak River, Western Cape, ZA)
+- **Coordinates**: `-34.0365, 22.2225`
+- **Cost / Tickets**: Free Entry (R0)
+- **Who It's For**: Family Friendly | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Great Brak River.
+- **Summary**: Enchanting Sunday evening lantern-lit village market at 39 Long Street in Great Brak River featuring homemade rusks, artisan gifts, and festive lights.
+- **Direct Link**: https://visitmosselbay.co.za/event/simply-rusks-night-market/
+
+### Oewer Street Lights for Tails – Charity Christmas Dog Walk (George)
+- **Date & Time**: 2026-12-20 | 07:00 PM - 09:00 PM
+- **Venue & Town**: Meet at 38B Wellington St / Oewer Street Christmas Lights, George (George, Western Cape, ZA)
+- **Coordinates**: `-33.9542, 22.4685`
+- **Cost / Tickets**: Free Entry (R0)
+- **Who It's For**: Family Friendly | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in George.
+- **Summary**: Bring your leashed pups and family for a magical evening walk beneath George's famous Oewer Street Christmas Wonderland lights in aid of local animal welfare.
+- **Direct Link**: https://www.toodoo.co.za/oewer-street-lights-for-tails/
+
+### Will Linley Live @ Blend Country Restaurant Knysna (Knysna)
+- **Date & Time**: 2026-12-20 | 07:00 PM - 10:30 PM
+- **Venue & Town**: Blend Country Restaurant, 18 George Rex Dr, Knysna (Knysna, Western Cape, ZA)
+- **Coordinates**: `-34.0545, 23.0695`
+- **Cost / Tickets**: R300 (From R300 pp (Better Live Summer Series))
+- **Who It's For**: All Ages | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Knysna.
+- **Summary**: Pop sensation Will Linley brings his high-energy summer tour under the fairy-lit trees at Blend Country Restaurant in Knysna.
+- **Direct Link**: https://www.quicket.co.za/
+
+### Get Lucky Summer Plett featuring Matthew Mole (Plettenberg Bay)
+- **Date & Time**: 2026-12-20 | 04:00 PM - 10:00 PM
+- **Venue & Town**: Plettenberg Bay Rugby Club / Piesang Valley, Plettenberg Bay (Plettenberg Bay, Western Cape, ZA)
+- **Coordinates**: `-34.0605, 23.3625`
+- **Cost / Tickets**: R280 (From R280 pp)
+- **Who It's For**: Family Friendly | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Plettenberg Bay.
+- **Summary**: Kick off the Plettenberg Bay festive sunsets with Matthew Mole and GoodLuck live on the lawns in Piesang Valley.
+- **Direct Link**: https://www.plett-tourism.co.za/
+
 ### Prime Circle Live at ReedValley (Mossel Bay)
 - **Date & Time**: 2026-12-21 | 08:00 PM - 10:30 PM
 - **Venue & Town**: ReedValley Wine Estate, R327, Mossel Bay (Mossel Bay, Western Cape, ZA)
@@ -547,6 +487,26 @@
 - **Summary**: South African rock powerhouse Prime Circle performs She Always Gets What She Wants, Breathing, and new hits live at ReedValley.
 - **Direct Link**: https://reedvalley.com/event/prime-circle/
 
+### Nag Mark (Night Market) @ Hart & Bosch Village (Hartenbos)
+- **Date & Time**: 2026-12-21 | 04:00 PM - 09:00 PM
+- **Venue & Town**: Hart & Bosch Village, R102, Hartenbos (Hartenbos, Western Cape, ZA)
+- **Coordinates**: `-34.1265, 22.1045`
+- **Cost / Tickets**: Free Entry (R0)
+- **Who It's For**: Family Friendly | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Hartenbos.
+- **Summary**: Festive twilight market at Hart & Bosch Village in Hartenbos with artisan food stalls, live acoustic music, and holiday shopping right next to the Fun4u Fun Fair.
+- **Direct Link**: https://visitmosselbay.co.za/event/nag-mark-hart-and-bosch-village/
+
+### Neon Dreams Live @ Blend Country Restaurant Knysna (Knysna)
+- **Date & Time**: 2026-12-21 | 07:00 PM - 10:30 PM
+- **Venue & Town**: Blend Country Restaurant, 18 George Rex Dr, Knysna (Knysna, Western Cape, ZA)
+- **Coordinates**: `-34.0545, 23.0695`
+- **Cost / Tickets**: R300 (From R300 pp (Better Live Summer Series))
+- **Who It's For**: All Ages | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Knysna.
+- **Summary**: Canadian alt-pop duo Neon Dreams ('Life Without Fantasies') perform live in Knysna as part of their beloved South African summer tour.
+- **Direct Link**: https://www.quicket.co.za/
+
 ### Jan Blohm Live at ReedValley (Mossel Bay)
 - **Date & Time**: 2026-12-22 | 08:00 PM - 10:30 PM
 - **Venue & Town**: ReedValley Wine Estate, R327, Mossel Bay (Mossel Bay, Western Cape, ZA)
@@ -556,6 +516,36 @@
 - **Parking & Insider Tip**: Free secure estate parking on-site off the R327; arrive by 18:00 for restaurant seating.
 - **Summary**: Afrikaans blues-rock poet Jan Blohm performs Breyten se Brief, Groen Trui, and Ruby live at ReedValley Wine Estate.
 - **Direct Link**: https://reedvalley.com/event/jan-blohm-2/
+
+### Roan Ash Live @ Seeplaas (Great Brak River) (Great Brak River)
+- **Date & Time**: 2026-12-22 | 07:00 PM - 09:30 PM
+- **Venue & Town**: Seeplaas Restaurant & Gallery, Tergniet / Great Brak River (Great Brak River, Western Cape, ZA)
+- **Coordinates**: `-34.0695, 22.1925`
+- **Cost / Tickets**: R280 (From R280 pp)
+- **Who It's For**: All Ages | **Setting**: Both
+- **Parking & Insider Tip**: On-site or nearby street parking in Great Brak River.
+- **Summary**: Catch Roan Ash performing Whiskey to My Soul and If I Ever Saw Heaven right on the oceanfront at Seeplaas between Little Brak and Great Brak River.
+- **Direct Link**: https://visitmosselbay.co.za/event/roan-ash-at-seeplaas/
+
+### Matthew Mole Live @ Blend Country Restaurant Knysna (Knysna)
+- **Date & Time**: 2026-12-22 | 07:00 PM - 10:30 PM
+- **Venue & Town**: Blend Country Restaurant, 18 George Rex Dr, Knysna (Knysna, Western Cape, ZA)
+- **Coordinates**: `-34.0545, 23.0695`
+- **Cost / Tickets**: R300 (From R300 pp (Better Live Summer Series))
+- **Who It's For**: All Ages | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Knysna.
+- **Summary**: SAMA-winning indie folk-pop artist Matthew Mole brings Take Yours, I'll Take Mine and Run live to Blend Country Restaurant in Knysna.
+- **Direct Link**: https://www.quicket.co.za/
+
+### Movies on the Beach @ Hobie Beach Plettenberg Bay (Plettenberg Bay)
+- **Date & Time**: 2026-12-22 to 2027-01-05 | 07:30 PM - 10:00 PM
+- **Venue & Town**: Hobie Beach, Central Beach Rd, Plettenberg Bay (Plettenberg Bay, Western Cape, ZA)
+- **Coordinates**: `-34.0585, 23.3775`
+- **Cost / Tickets**: R120 (Open-air beach cinema on 22 Dec, 26 Dec, 27 Dec & 2–5 Jan 2027)
+- **Who It's For**: Family Friendly | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Plettenberg Bay.
+- **Summary**: Bring blankets and beach chairs for open-air movies under the stars on Hobie Beach in Plettenberg Bay! Screenings include Michael (22 Dec), The Devil Wears Prada 2 (26 Dec), The Holiday (27 Dec), Mamma Mia! (2 Jan), Dirty Dancing (3 Jan), Top Gun: Maverick (4 Jan), and Moana (5 Jan).
+- **Direct Link**: https://www.plett-tourism.co.za/
 
 ### Hartenbos Waterpark Splash Fest (Hartenbos)
 - **Date & Time**: 2026-12-22T10:00:00 | 10:00 AM - 5:00 PM
@@ -587,6 +577,56 @@
 - **Summary**: Celebrate Christmas Eve-Eve with Kaptein Kurt Darren live at ReedValley Wine Estate for a non-stop Afrikaans sokkie and sing-along party.
 - **Direct Link**: https://reedvalley.com/event/kurt-darren/
 
+### ABBA Tribute Show at Fancourt Ballroom (George)
+- **Date & Time**: 2026-12-23 | 07:30 PM - 10:00 PM
+- **Venue & Town**: The Ballroom at Fancourt Estate, Montagu St, Blanco, George (George, Western Cape, ZA)
+- **Coordinates**: `-33.9512, 22.4065`
+- **Cost / Tickets**: R450 (R450 pp)
+- **Who It's For**: Family Friendly | **Setting**: Indoor
+- **Parking & Insider Tip**: On-site or nearby street parking in George.
+- **Summary**: Glittering family-friendly evening of ABBA classics—including Dancing Queen, Mamma Mia, and Waterloo—live at the Fancourt Ballroom in George.
+- **Direct Link**: https://www.toodoo.co.za/abba-tribute-at-ballroom/
+
+### Roan Ash Unplugged at Pinnacle Point Estate (Mossel Bay)
+- **Date & Time**: 2026-12-23 | 08:00 PM - 10:30 PM
+- **Venue & Town**: Pinnacle Point Golf Estate Clubhouse, Mossel Bay (Mossel Bay, Western Cape, ZA)
+- **Coordinates**: `-34.2055, 22.0895`
+- **Cost / Tickets**: R300 (From R300 pp)
+- **Who It's For**: All Ages | **Setting**: Indoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Mossel Bay.
+- **Summary**: Special unplugged acoustic performance by Roan Ash overlooking the cliffs and Indian Ocean at Pinnacle Point Estate in Mossel Bay.
+- **Direct Link**: https://visitmosselbay.co.za/event/roan-ash-unplugged/
+
+### Joshua na die Reën Live at ReedValley (Mossel Bay)
+- **Date & Time**: 2026-12-23 | 08:00 PM - 10:30 PM
+- **Venue & Town**: ReedValley Wine Estate, R327, Mossel Bay (Mossel Bay, Western Cape, ZA)
+- **Coordinates**: `-34.1611, 22.0289`
+- **Cost / Tickets**: R260 (From R260 pp (Doors open 18:00, Show 20:00))
+- **Who It's For**: All Ages | **Setting**: Indoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Mossel Bay.
+- **Summary**: Award-winning Afrikaans contemporary artist Joshua na die Reën performs Lig op die Horison and Vir Altyd live at ReedValley Wine Estate.
+- **Direct Link**: https://visitmosselbay.co.za/event/joshua-na-die-reen-live-at-reedvalley/
+
+### Carne's Full Moon Beach Run (Sedgefield to Wilderness) (Sedgefield)
+- **Date & Time**: 2026-12-23 | 06:30 PM - 09:00 PM
+- **Venue & Town**: Myoli Beach Sedgefield to Wilderness Beach (Sedgefield, Western Cape, ZA)
+- **Coordinates**: `-34.0272, 22.7852`
+- **Cost / Tickets**: R100 (Low-tide twilight beach run from Sedgefield to Wilderness)
+- **Who It's For**: All Ages | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Sedgefield.
+- **Summary**: Iconic twilight coastal beach run along the hard-packed low-tide sands between Sedgefield and Wilderness beneath the December full moon.
+- **Direct Link**: https://www.visitknysna.co.za/
+
+### Sunset Sweatshop Live @ Blend Country Restaurant Knysna (Knysna)
+- **Date & Time**: 2026-12-23 | 07:00 PM - 10:30 PM
+- **Venue & Town**: Blend Country Restaurant, 18 George Rex Dr, Knysna (Knysna, Western Cape, ZA)
+- **Coordinates**: `-34.0545, 23.0695`
+- **Cost / Tickets**: R260 (From R260 pp)
+- **Who It's For**: Family Friendly | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Knysna.
+- **Summary**: Feel-good South African reggae-rock band Sunset Sweatshop ('Coming Along') bring summer holiday vibes to Blend in Knysna.
+- **Direct Link**: https://www.quicket.co.za/
+
 ### AV8 Christmas Eve Lunch @ Mossel Bay Airfield (Mossel Bay)
 - **Date & Time**: 2026-12-24 | 12:00 PM - 3:30 PM
 - **Venue & Town**: AV8 Restaurant & Bar, Mossel Bay Airfield, R102 (Mossel Bay, Western Cape, ZA)
@@ -606,6 +646,46 @@
 - **Parking & Insider Tip**: Free secure estate parking on-site off the R327; arrive by 18:00 for restaurant seating.
 - **Summary**: Cape Town pop sensation Will Linley brings Miss Me, Last Call, and infectious summer energy to ReedValley on Boxing Day.
 - **Direct Link**: https://reedvalley.com/event/will-linley/
+
+### Big Daddies & Posboom Distillers Festive Promotion @ Blasters (Mossel Bay)
+- **Date & Time**: 2026-12-26 to 2027-01-05 | 10:00 AM - 09:00 PM
+- **Venue & Town**: Big Daddies at Blasters Family Entertainment Centre, Mossel Bay (Mossel Bay, Western Cape, ZA)
+- **Coordinates**: `-34.1695, 22.1045`
+- **Cost / Tickets**: Free Entry (R0)
+- **Who It's For**: Family Friendly | **Setting**: Indoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Mossel Bay.
+- **Summary**: Sip, socialise, and celebrate at Big Daddies' new location inside Blasters Family Entertainment Centre in Mossel Bay! Featuring Posboom Distillers craft spirits and festive daily specials while the kids play.
+- **Direct Link**: https://wa.me/27650342874
+
+### Mega Club '26 Main Season @ Langeberg Mall (Mossel Bay)
+- **Date & Time**: 2026-12-26 to 2026-12-31 | 08:00 PM - 11:59 PM
+- **Venue & Town**: Langeberg Mall Underground Arena, Louis Fourie Rd, Mossel Bay (Mossel Bay, Western Cape, ZA)
+- **Coordinates**: `-34.1615, 22.1025`
+- **Cost / Tickets**: R200 (Nightly concerts & DJs from 26–31 Dec)
+- **Who It's For**: Adults Only | **Setting**: Indoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Mossel Bay.
+- **Summary**: Mossel Bay's biggest holiday dance and live music pop-up arena at Langeberg Mall running from Boxing Day right through New Year's Eve.
+- **Direct Link**: https://visitmosselbay.co.za/event/mega-club26-mosselbaai-main-season/2026-12-26/
+
+### Juan Boucher Live at ReedValley (Mossel Bay)
+- **Date & Time**: 2026-12-26 | 08:00 PM - 10:30 PM
+- **Venue & Town**: ReedValley Wine Estate, R327, Mossel Bay (Mossel Bay, Western Cape, ZA)
+- **Coordinates**: `-34.1611, 22.0289`
+- **Cost / Tickets**: R250 (From R250 pp (Doors open 18:00, Show 20:00))
+- **Who It's For**: All Ages | **Setting**: Indoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Mossel Bay.
+- **Summary**: Multi-platinum Afrikaans singer Juan Boucher performs Dis Wie Ek Is and Kalm Voor Die Storm live at ReedValley Wine Estate.
+- **Direct Link**: https://visitmosselbay.co.za/event/jaun-boucher-live-at-reedvalley/
+
+### Jesse Clegg Live @ Blend Country Restaurant Knysna (Knysna)
+- **Date & Time**: 2026-12-26 | 07:00 PM - 10:30 PM
+- **Venue & Town**: Blend Country Restaurant, 18 George Rex Dr, Knysna (Knysna, Western Cape, ZA)
+- **Coordinates**: `-34.0545, 23.0695`
+- **Cost / Tickets**: R300 (From R300 pp (Better Live Summer Series))
+- **Who It's For**: All Ages | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Knysna.
+- **Summary**: Boxing Day sunset concert with Jesse Clegg under the milkwood trees at Blend Country Restaurant in Knysna.
+- **Direct Link**: https://www.quicket.co.za/
 
 ### Karlien van Jaarsveld Live at ReedValley (Mossel Bay)
 - **Date & Time**: 2026-12-27 | 08:00 PM - 10:30 PM
@@ -627,6 +707,36 @@
 - **Summary**: Relaxed Sunday afternoon summer concert with dynamic folk-rock duo RAAF (formerly Bottomless Coffee Band) at Cornerstone Creek in scenic Hoekwil.
 - **Direct Link**: https://www.toodoo.co.za/raaf-hoekwil-cornerstone-creek/
 
+### Radio Kalahari Orkes Live at ReedValley (Mossel Bay)
+- **Date & Time**: 2026-12-27 | 08:00 PM - 10:30 PM
+- **Venue & Town**: ReedValley Wine Estate, R327, Mossel Bay (Mossel Bay, Western Cape, ZA)
+- **Coordinates**: `-34.1611, 22.0289`
+- **Cost / Tickets**: R250 (From R250 pp (Doors open 18:00, Show 20:00))
+- **Who It's For**: All Ages | **Setting**: Indoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Mossel Bay.
+- **Summary**: Authentic South African storytelling, acoustic instruments, and toe-tapping folk-rock with Radio Kalahari Orkes at ReedValley.
+- **Direct Link**: https://visitmosselbay.co.za/event/radio-kalahari-orkes/
+
+### Sabrina Love Ocean & Trail Summer Challenge 2026 (Plettenberg Bay)
+- **Date & Time**: 2026-12-27 to 2026-12-30 | 06:30 AM - 02:00 PM
+- **Venue & Town**: Central Beach & Kurland Estate, Plettenberg Bay (Plettenberg Bay, Western Cape, ZA)
+- **Coordinates**: `-34.0585, 23.3775`
+- **Cost / Tickets**: R200 (Ocean swims, beach walks, trail runs, MTB & kids fun events in aid of Sabrina Love Foundation)
+- **Who It's For**: Family Friendly | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Plettenberg Bay.
+- **Summary**: Plettenberg Bay's beloved four-day charity sport festival featuring ocean swims, beach runs, paddling, forest trail runs, and MTB routes at Central Beach and Kurland Estate.
+- **Direct Link**: https://www.sabrinalove.co.za/
+
+### Plett Polo Summer Festival & Platinum Cup (Plettenberg Bay)
+- **Date & Time**: 2026-12-27 to 2027-01-10 | 11:00 AM - 06:00 PM
+- **Venue & Town**: Kurland Park & Plettenberg Bay Polo Club, The Crags, Plettenberg Bay (Plettenberg Bay, Western Cape, ZA)
+- **Coordinates**: `-33.9612, 23.4825`
+- **Cost / Tickets**: R150 (High-goal summer polo matches & fieldside picnics)
+- **Who It's For**: Family Friendly | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Plettenberg Bay.
+- **Summary**: Experience high-goal summer polo framed by the Tsitsikamma Mountains at Kurland Estate in The Crags, Plettenberg Bay.
+- **Direct Link**: https://www.plettpolo.co.za/
+
 ### Lize Beekman Live at ReedValley (Mossel Bay)
 - **Date & Time**: 2026-12-28 | 08:00 PM - 10:30 PM
 - **Venue & Town**: ReedValley Wine Estate, R327, Mossel Bay (Mossel Bay, Western Cape, ZA)
@@ -636,6 +746,26 @@
 - **Parking & Insider Tip**: Free secure estate parking on-site off the R327; arrive by 18:00 for restaurant seating.
 - **Summary**: Soulful acoustic evening with acclaimed singer-songwriter Lize Beekman at ReedValley Wine Estate.
 - **Direct Link**: https://reedvalley.com/event/lize-beekman-2/
+
+### RAAF Live @ Seeplaas (Great Brak River) (Great Brak River)
+- **Date & Time**: 2026-12-28 | 07:00 PM - 09:30 PM
+- **Venue & Town**: Seeplaas Restaurant & Gallery, Tergniet / Great Brak River (Great Brak River, Western Cape, ZA)
+- **Coordinates**: `-34.0695, 22.1925`
+- **Cost / Tickets**: R300 (R300 pp)
+- **Who It's For**: All Ages | **Setting**: Both
+- **Parking & Insider Tip**: On-site or nearby street parking in Great Brak River.
+- **Summary**: Sunset coastal concert with multi-instrumentalist folk-rock duo RAAF live at Seeplaas in Great Brak River.
+- **Direct Link**: https://www.toodoo.co.za/raaf-at-seeplaas/
+
+### Adam Tas Live at ReedValley (Mossel Bay)
+- **Date & Time**: 2026-12-28 | 08:00 PM - 10:30 PM
+- **Venue & Town**: ReedValley Wine Estate, R327, Mossel Bay (Mossel Bay, Western Cape, ZA)
+- **Coordinates**: `-34.1611, 22.0289`
+- **Cost / Tickets**: R250 (From R250 pp (Doors open 18:00, Show 20:00))
+- **Who It's For**: All Ages | **Setting**: Indoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Mossel Bay.
+- **Summary**: Heartfelt Afrikaans ballads and storytelling with Adam Tas live at ReedValley Wine Estate near Mossel Bay.
+- **Direct Link**: https://visitmosselbay.co.za/event/adam-tas-at-reedvalley/
 
 ### Spoegwolf Live at ReedValley (Mossel Bay)
 - **Date & Time**: 2026-12-29 | 08:00 PM - 10:30 PM
@@ -647,6 +777,26 @@
 - **Summary**: Don't miss Spoegwolf live at ReedValley Wine Estate for one of the most electric rock shows of the Garden Route festive season.
 - **Direct Link**: https://reedvalley.com/event/spoegwolf-2/
 
+### Let It Flow at the River – Wine, Food & Music Festival (Knysna)
+- **Date & Time**: 2026-12-29 | 10:00 AM - 06:00 PM
+- **Venue & Town**: Blackwaters River Lodge, N2 Goukamma (between Sedgefield & Knysna) (Knysna, Western Cape, ZA)
+- **Coordinates**: `-34.0315, 22.9422`
+- **Cost / Tickets**: R125 (R225 Flow Ticket (includes Wine Glass & Tastings) | R125 General Access / Teens | Under 12s Free)
+- **Who It's For**: Family Friendly | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Knysna.
+- **Summary**: Family-friendly riverside wine, food, and music festival on the banks of the Goukamma River! Enjoy estate wine tastings, wood-fired pizza, artisanal gelato, expansive lawns for kids, and live DJs.
+- **Direct Link**: https://tkkt.co.za/e/let-it-flow-at-the-river
+
+### Alternatief is Groot – Hartenbos GrootFees (Hartenbos)
+- **Date & Time**: 2026-12-29 | 04:00 PM - 11:00 PM
+- **Venue & Town**: ATKV Hartenbos Amphitheatre, Hartenbos (Hartenbos, Western Cape, ZA)
+- **Coordinates**: `-34.1211, 22.1132`
+- **Cost / Tickets**: R290 (From R290 pp at ATKV Hartenbos Amphitheatre)
+- **Who It's For**: All Ages | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Hartenbos.
+- **Summary**: Massive open-air Afrikaans rock concert at the ATKV Hartenbos Amphitheatre as part of the 2026 Hartenbos GrootFees!
+- **Direct Link**: https://visitmosselbay.co.za/event/alternatief-is-groot-hartenbos-groot-fees/
+
 ### Appel Live at ReedValley (Mossel Bay)
 - **Date & Time**: 2026-12-30 | 08:00 PM - 10:30 PM
 - **Venue & Town**: ReedValley Wine Estate, R327, Mossel Bay (Mossel Bay, Western Cape, ZA)
@@ -656,6 +806,36 @@
 - **Parking & Insider Tip**: Free secure estate parking on-site off the R327; arrive by 18:00 for restaurant seating.
 - **Summary**: Sing along to Lei My Na Die Water, Boerloop, and Diana with Appel live at ReedValley Wine Estate.
 - **Direct Link**: https://reedvalley.com/event/appel-2/
+
+### Corona Sunsets Summer Tour featuring GoldFish & Spoegwolf (Plett) (Plettenberg Bay)
+- **Date & Time**: 2026-12-30 | 02:00 PM - 11:00 PM
+- **Venue & Town**: Plettenberg Bay / Cairnbrogie, Plettenberg Bay (Plettenberg Bay, Western Cape, ZA)
+- **Coordinates**: `-34.0885, 23.3145`
+- **Cost / Tickets**: R450 (From R450 pp)
+- **Who It's For**: Adults Only | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Plettenberg Bay.
+- **Summary**: Celebrate golden hour on the Plettenberg Bay coast with electronic duo GoldFish and rock heavyweights Spoegwolf.
+- **Direct Link**: https://www.plett-tourism.co.za/
+
+### Wonderboom & Boo! Live @ Blend Country Restaurant Knysna (Knysna)
+- **Date & Time**: 2026-12-30 | 07:00 PM - 10:30 PM
+- **Venue & Town**: Blend Country Restaurant, 18 George Rex Dr, Knysna (Knysna, Western Cape, ZA)
+- **Coordinates**: `-34.0545, 23.0695`
+- **Cost / Tickets**: R280 (From R280 pp (Better Live Summer Series))
+- **Who It's For**: All Ages | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Knysna.
+- **Summary**: South African rock legends Wonderboom and Chris Chameleon's Boo! share the stage for an unforgettable pre-New Year's rock night in Knysna.
+- **Direct Link**: https://www.quicket.co.za/
+
+### CCR & Smokie Tribute Show Live at ReedValley (Mossel Bay)
+- **Date & Time**: 2026-12-30 | 08:00 PM - 11:00 PM
+- **Venue & Town**: ReedValley Wine Estate, R327, Mossel Bay (Mossel Bay, Western Cape, ZA)
+- **Coordinates**: `-34.1611, 22.0289`
+- **Cost / Tickets**: R240 (From R240 pp (Doors open 18:00, Show 20:00))
+- **Who It's For**: All Ages | **Setting**: Indoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Mossel Bay.
+- **Summary**: Sing along to Creedence Clearwater Revival ('Have You Ever Seen The Rain', 'Bad Moon Rising') and Smokie ('Living Next Door to Alice') at ReedValley.
+- **Direct Link**: https://visitmosselbay.co.za/event/ccr-smokie-tribute-live-at-reedvalley/
 
 ### Masters of Rock New Year's Eve Celebration at ReedValley (Mossel Bay)
 - **Date & Time**: 2026-12-31 | 08:00 PM - 12:30 AM
@@ -677,6 +857,36 @@
 - **Summary**: South Africa's favourite coastal New Year's Eve concert series returns to the Plett Rugby Club with live performances by GoodLuck, guest DJs, food trucks, and a massive countdown under the stars.
 - **Direct Link**: https://www.plett-tourism.co.za/
 
+### Great Brak Grabadoo 2026 (New Year's Eve MTB & Fun Walk) (Great Brak River)
+- **Date & Time**: 2026-12-31 | 07:00 AM - 02:00 PM
+- **Venue & Town**: Great Brak River Sports Grounds, Great Brak River (Great Brak River, Western Cape, ZA)
+- **Coordinates**: `-34.0365, 22.2225`
+- **Cost / Tickets**: R120 (15km, 36km, 53km & 71km MTB routes + 4.8km Family Fun Walk)
+- **Who It's For**: Family Friendly | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Great Brak River.
+- **Summary**: A beloved Garden Route New Year's Eve tradition in Great Brak River featuring scenic mountain bike routes (15km to 71km) and a 4.8km family fun walk along the estuary.
+- **Direct Link**: https://visitmosselbay.co.za/event/groot-brak-grabadoo-2026/
+
+### New Year's Eve Great Gatsby Gala at Vineam Castle (George)
+- **Date & Time**: 2026-12-31 | 06:00 PM - 01:00 AM
+- **Venue & Town**: Vineam Castle, George (George, Western Cape, ZA)
+- **Coordinates**: `-33.9612, 22.4582`
+- **Cost / Tickets**: R1750 (R1750 pp (Adults Only; Includes welcome drink, 5-course dinner, live entertainment, DJ & midnight toast))
+- **Who It's For**: Adults Only | **Setting**: Indoor
+- **Parking & Insider Tip**: On-site or nearby street parking in George.
+- **Summary**: Step into the Roaring Twenties for a glamorous Great Gatsby New Year's Eve gala at Vineam Castle in George with a 5-course gourmet dinner, live entertainment, and midnight countdown.
+- **Direct Link**: https://www.toodoo.co.za/new-years-eve-at-vineam-castle/
+
+### Groot Jol Hartenbos! New Year's Eve Concert (Hartenbos)
+- **Date & Time**: 2026-12-31 | 07:00 PM - 11:59 PM
+- **Venue & Town**: ATKV Hartenbos Amphitheatre, Hartenbos (Hartenbos, Western Cape, ZA)
+- **Coordinates**: `-34.1211, 22.1132`
+- **Cost / Tickets**: R300 (From R300 pp at ATKV Hartenbos Amphitheatre)
+- **Who It's For**: Family Friendly | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Hartenbos.
+- **Summary**: Ring in 2027 by the ocean at the ATKV Hartenbos Amphitheatre with Brendan Peyper and top Afrikaans party artists.
+- **Direct Link**: https://visitmosselbay.co.za/event/groot-jol-hartenbos-groot-fees/
+
 ### New Year's Eve: Appel Live (Hartenbos)
 - **Date & Time**: 2026-12-31T17:00:00 | 5:00 PM - 12:00 AM
 - **Venue & Town**: ATKV Hartenbos Amphitheatre (Hartenbos, Western Cape, ZA)
@@ -686,6 +896,16 @@
 - **Parking & Insider Tip**: Ample parking around ATKV Hartenbos & Kompanjielaan; walkable from beachfront units.
 - **Summary**: Ring in 2027 with popular South African artist Appel performing live at the iconic Hartenbos Amphitheatre.
 - **Direct Link**: https://mbayholiday.co.za/
+
+### New Year's Day Parkrun @ Curro Mossel Bay (Mossel Bay)
+- **Date & Time**: 2027-01-01 | 08:00 AM - 09:30 AM
+- **Venue & Town**: Curro Mossel Bay, Heiderand, Mossel Bay (Mossel Bay, Western Cape, ZA)
+- **Coordinates**: `-34.1785, 22.1125`
+- **Cost / Tickets**: Free Entry (R0)
+- **Who It's For**: Family Friendly | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Mossel Bay.
+- **Summary**: Start 2027 on a healthy note with a free community 5km New Year's Day Parkrun at Curro Mossel Bay.
+- **Direct Link**: https://visitmosselbay.co.za/event/new-years-day-park-run/
 
 ### Jeremy Loops Live at ReedValley (New Year Tour) (Mossel Bay)
 - **Date & Time**: 2027-01-02 | 08:00 PM - 10:30 PM
@@ -697,6 +917,26 @@
 - **Summary**: Kick off 2027 with international folk-pop loop artist Jeremy Loops performing Down South, Waves, and Gold live at ReedValley.
 - **Direct Link**: https://reedvalley.com/event/jeremy-loops/
 
+### Knysna Rotary Splash Festival 2027 (Knysna)
+- **Date & Time**: 2027-01-02 | 08:00 AM - 04:00 PM
+- **Venue & Town**: Knysna Waterfront & Lagoon, Knysna (Knysna, Western Cape, ZA)
+- **Coordinates**: `-34.0412, 23.0465`
+- **Cost / Tickets**: Free Entry (R0)
+- **Who It's For**: Family Friendly | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Knysna.
+- **Summary**: Annual family water festival on the Knysna Lagoon featuring the famous yellow duck race, open-water swims, kayaking, and stalls at the Knysna Waterfront.
+- **Direct Link**: https://www.visitknysna.co.za/
+
+### Watershed Live @ Blend Country Restaurant Knysna (Knysna)
+- **Date & Time**: 2027-01-02 | 07:00 PM - 10:30 PM
+- **Venue & Town**: Blend Country Restaurant, 18 George Rex Dr, Knysna (Knysna, Western Cape, ZA)
+- **Coordinates**: `-34.0545, 23.0695`
+- **Cost / Tickets**: R320 (From R320 pp (Better Live Summer Series))
+- **Who It's For**: All Ages | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Knysna.
+- **Summary**: Celebrate the first weekend of 2027 with acoustic rock icons Watershed performing Indigo Girl and Fine Way live at Blend in Knysna.
+- **Direct Link**: https://www.quicket.co.za/
+
 ### Barto Live at ReedValley (Mossel Bay)
 - **Date & Time**: 2027-01-03 | 08:00 PM - 10:30 PM
 - **Venue & Town**: ReedValley Wine Estate, R327, Mossel Bay (Mossel Bay, Western Cape, ZA)
@@ -706,6 +946,46 @@
 - **Parking & Insider Tip**: Free secure estate parking on-site off the R327; arrive by 18:00 for restaurant seating.
 - **Summary**: Rock and Afrikaans powerhouse Barto performs live at ReedValley Wine Estate on the first weekend of January 2027.
 - **Direct Link**: https://reedvalley.com/event/barto/
+
+### Prime Circle New Year Concert @ ReedValley (Mossel Bay)
+- **Date & Time**: 2027-01-03 | 08:00 PM - 10:30 PM
+- **Venue & Town**: ReedValley Wine Estate, R327, Mossel Bay (Mossel Bay, Western Cape, ZA)
+- **Coordinates**: `-34.1611, 22.0289`
+- **Cost / Tickets**: R320 (From R320 pp (Doors open 18:00, Show 20:00))
+- **Who It's For**: All Ages | **Setting**: Indoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Mossel Bay.
+- **Summary**: Prime Circle returns to ReedValley Wine Estate on Sunday 3 January 2027 for an encore summer rock concert.
+- **Direct Link**: https://visitmosselbay.co.za/event/prime-circle-reedvalley/
+
+### 7Passes MTB & Red Men Trail Run 2027 (George)
+- **Date & Time**: 2027-01-03 | 06:30 AM - 01:00 PM
+- **Venue & Town**: Herold Wines & Historic Seven Passes Road, George (George, Western Cape, ZA)
+- **Coordinates**: `-33.9025, 22.4385`
+- **Cost / Tickets**: R250 (Scenic Outeniqua mountain trail run & Seven Passes MTB)
+- **Who It's For**: All Ages | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in George.
+- **Summary**: Tackle the historic Seven Passes mountain bike route or the Red Men Trail Run at Herold Wines high in the Outeniqua Mountains above George.
+- **Direct Link**: https://www.visitknysna.co.za/
+
+### Tribute to Neil Diamond at ReedValley (Mossel Bay)
+- **Date & Time**: 2027-01-04 to 2027-01-05 | 08:00 PM - 10:30 PM
+- **Venue & Town**: ReedValley Wine Estate, R327, Mossel Bay (Mossel Bay, Western Cape, ZA)
+- **Coordinates**: `-34.1611, 22.0289`
+- **Cost / Tickets**: R220 (From R220 pp (4 & 5 January 2027; Doors 18:00))
+- **Who It's For**: All Ages | **Setting**: Indoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Mossel Bay.
+- **Summary**: Sing along to Sweet Caroline, Cracklin' Rosie, and I Am... I Said during this two-night Neil Diamond tribute concert at ReedValley.
+- **Direct Link**: https://visitmosselbay.co.za/event/tribute-to-neil-diamond-at-reedvalley-2/
+
+### Attakwas Extreme MTB Challenge 2027 ('Hell of the South') (Oudtshoorn)
+- **Date & Time**: 2027-01-16 | 06:30 AM - 04:00 PM
+- **Venue & Town**: Start: Chandelier Game Lodge (Oudtshoorn) to Finish: Pine Creek (Great Brak River) (Oudtshoorn, Western Cape, ZA)
+- **Coordinates**: `-33.6625, 22.1895`
+- **Cost / Tickets**: R950 (121km Extreme MTB, Half-Attakwas & Mini-Attakwas options)
+- **Who It's For**: All Ages | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Oudtshoorn.
+- **Summary**: South Africa's legendary ultra-marathon mountain bike race traversing the historic Attakwaskloof wagon trail from Chandelier Game Lodge in Oudtshoorn to the coast at Great Brak River.
+- **Direct Link**: https://www.dryland.co.za/
 
 ### Rocks, Docks & Hollyhocks 3-Day Watercolour Workshop (Sedgefield)
 - **Date & Time**: 2027-01-22 to 2027-01-24 | 09:00 AM - 04:00 PM
@@ -736,6 +1016,26 @@
 - **Parking & Insider Tip**: Free secure estate parking on-site off the R327; arrive by 18:00 for restaurant seating.
 - **Summary**: Celebrate Valentine's Day at ReedValley Wine Estate with the angelic four-octave voice of Nianell performing Who Painted The Moon and love classics.
 - **Direct Link**: https://reedvalley.com/event/nianell/
+
+### Rattle and Rust Vintage & Classic Rally 2027 (Mossel Bay)
+- **Date & Time**: 2027-04-22 to 2027-04-25 | 08:00 AM - 05:00 PM
+- **Venue & Town**: Bartelsfontein Farm, R327, Mossel Bay (Mossel Bay, Western Cape, ZA)
+- **Coordinates**: `-34.1425, 21.9612`
+- **Cost / Tickets**: R100 (Classic cars, vintage tractors, live music & country stalls)
+- **Who It's For**: Family Friendly | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Mossel Bay.
+- **Summary**: Four-day vintage motoring, classic tractor, and country music rally at Bartelsfontein Farm outside Mossel Bay.
+- **Direct Link**: https://visitmosselbay.co.za/event/rattle-and-rust-rally-2027/
+
+### Hart & Bosch Cheese & Wine Festival 2027 (Hartenbos)
+- **Date & Time**: 2027-05-01 | 09:00 AM - 05:00 PM
+- **Venue & Town**: Hart & Bosch Village, R102, Hartenbos (Hartenbos, Western Cape, ZA)
+- **Coordinates**: `-34.1265, 22.1045`
+- **Cost / Tickets**: R150 (Artisan cheeses, Cape wine estates & live music)
+- **Who It's For**: Family Friendly | **Setting**: Outdoor
+- **Parking & Insider Tip**: On-site or nearby street parking in Hartenbos.
+- **Summary**: Celebrate Worker's Day weekend in Hartenbos with Cape wine tastings, artisanal cheese platters, and live acoustic entertainment at Hart & Bosch Village.
+- **Direct Link**: https://visitmosselbay.co.za/event/hart-bosch-cheese-wine-festival/
 
 ### Cheese and Wine Day Festival at Hart & Bosch Village Farm (Hartenbos)
 - **Date & Time**: 2027-05-01T10:00:00 | 10:00 AM - 5:00 PM (Official Rescheduled Date: 1 May 2027)
